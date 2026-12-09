@@ -17,7 +17,7 @@
 <style>
   :root{
     --bg:#ffffff; --ink:#141414; --soft:#5f5f5b; --faint:#8b8b86; --rule:#e4e3df; --tint:#f4f3f0;
-    --blue:#1f3fd8;
+    --blue:#2340d6; --sand:#f1eee7; --night:#121314;
     --f:"Schibsted Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -122,43 +122,62 @@
   .new .phone .e strong{font-size:clamp(9px,1.05vw,13px)}
   .new .phone .go{background:#231d17;color:#fff;text-align:center;border-radius:3px;padding:5px 0;margin-top:5px;font-weight:600}
 
-  .two{display:grid;grid-template-columns:4fr 8fr;gap:60px}
-  .prose{columns:2;column-gap:44px;color:var(--soft)}
-  .prose p{break-inside:avoid;margin-bottom:18px}
-  .prose b{color:var(--ink);font-weight:600}
+  .band{padding:120px 0}
+  .band.sand{background:var(--sand)}
+  .band-head{margin-bottom:60px}
+  .band-head h3{font-size:clamp(30px,3.4vw,48px);line-height:1.1;letter-spacing:-.022em;max-width:820px}
 
-  .prices{border-top:1px solid var(--ink)}
-  .row{display:grid;grid-template-columns:4fr 3fr 5fr;gap:40px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
-  .row{transition:background .3s,padding .3s}
-  .row:hover{background:var(--tint);padding-left:14px;padding-right:14px}
-  .row.sub h4,.row.sub .amt{color:var(--soft)}
-  .row h4{font-size:20px;font-weight:600}
-  .row .amt{font-size:28px;font-weight:500;letter-spacing:-.01em}
-  .row .amt small{display:block;font-size:15px;color:var(--soft);font-weight:400;letter-spacing:0}
-  .row p{color:var(--soft);font-size:16px}
-  .incl{color:var(--soft);margin-top:26px;max-width:860px}
-  .incl b{color:var(--ink);font-weight:600}
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:40px;border-top:2px solid var(--ink)}
+  .steps li{position:relative;padding-top:34px}
+  .steps li:before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px var(--sand)}
+  .steps .when{display:block;font-size:15px;font-weight:600;color:var(--blue);margin-bottom:12px;font-variant-numeric:tabular-nums}
+  .steps p{color:var(--soft);font-size:16.5px}
+  .steps p b{display:block;color:var(--ink);font-size:21px;font-weight:600;line-height:1.25;margin-bottom:8px}
 
-  .qa{display:grid;grid-template-columns:1fr 1fr;gap:34px 60px}
-  .qa h4{font-size:18px;font-weight:600;margin-bottom:6px}
+  .plans{border-top:2px solid var(--ink)}
+  .plan{display:grid;grid-template-columns:6fr 5fr;gap:40px;padding:38px 0;border-bottom:1px solid #cfcdc6;align-items:end;transition:background .35s,color .35s,padding .35s}
+  .plan h4{font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.015em}
+  .plan p{color:var(--soft);margin-top:10px;max-width:540px;transition:color .35s}
+  .plan .price{text-align:right}
+  .plan .price strong{display:block;font-size:clamp(48px,6.2vw,88px);font-weight:500;letter-spacing:-.035em;line-height:1;font-variant-numeric:tabular-nums}
+  .plan .price small{display:block;color:var(--soft);font-size:15px;margin-top:12px;transition:color .35s}
+  .plan:hover{background:var(--blue);color:#fff;padding-left:28px;padding-right:28px}
+  .plan:hover p,.plan:hover small{color:rgba(255,255,255,.82)}
+  .plan.sub{padding:26px 0}
+  .plan.sub:hover{padding-left:28px;padding-right:28px}
+  .plan.sub h4{font-size:21px}
+  .plan.sub .price strong{font-size:clamp(28px,2.8vw,38px);letter-spacing:-.02em}
+  .incl{margin-top:34px;padding-left:18px;border-left:3px solid var(--blue);max-width:760px}
+
+  .qa{display:grid;grid-template-columns:1fr 1fr;gap:44px 64px}
+  .qa > div{border-top:1px solid var(--ink);padding-top:22px}
+  .qa h4{font-size:20px;font-weight:600;margin-bottom:8px}
   .qa p{color:var(--soft);font-size:16.5px}
 
-  .contact{padding:140px 0 120px;display:grid;grid-template-columns:5fr 7fr;gap:60px}
-  .contact .mail{font-size:clamp(26px,3vw,42px);font-weight:500;letter-spacing:-.02em;display:inline-block;margin-top:18px}
-  .contact p{color:var(--soft);margin-top:18px;max-width:420px}
-  form{display:grid;gap:22px;align-content:start}
-  .fields{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-  label{display:block;font-size:14px;color:var(--faint);margin-bottom:4px}
-  input,textarea{width:100%;border:0;border-bottom:1px solid #bdbcb7;background:transparent;font:18px var(--f);color:var(--ink);padding:8px 0;border-radius:0}
-  input:focus,textarea:focus{outline:none;border-bottom-color:var(--blue)}
+  .band.blue{background:var(--blue);color:#fff}
+  .band.blue .label{color:rgba(255,255,255,.72)}
+  .band.blue a{color:#fff}
+  .band.blue :focus-visible{outline-color:#fff}
+  .contact{display:grid;grid-template-columns:5fr 7fr;gap:72px}
+  .contact h3{font-size:clamp(30px,3.4vw,48px);line-height:1.1;letter-spacing:-.022em}
+  .contact .mail{font-size:clamp(28px,3.4vw,50px);font-weight:500;letter-spacing:-.025em;display:inline-block;margin-top:30px;text-decoration-thickness:2px;text-underline-offset:6px}
+  .contact p{color:rgba(255,255,255,.8);margin-top:20px;max-width:420px}
+  form{display:grid;gap:24px;align-content:start}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  label{display:block;font-size:14px;color:rgba(255,255,255,.72);margin-bottom:4px}
+  input,textarea{width:100%;border:0;border-bottom:1px solid rgba(255,255,255,.5);background:transparent;font:18px var(--f);color:#fff;padding:8px 0;border-radius:0}
+  input:focus,textarea:focus{outline:none;border-bottom-color:#fff}
   textarea{min-height:84px;resize:vertical}
-  button{justify-self:start;font:600 17px var(--f);background:var(--ink);color:#fff;border:0;padding:15px 24px;border-radius:3px;cursor:pointer}
-  button:hover{background:var(--blue)}
+  button{justify-self:start;font:600 17px var(--f);background:#fff;color:var(--blue);border:0;padding:16px 26px;border-radius:3px;cursor:pointer;transition:background .25s,color .25s}
+  button:hover{background:var(--ink);color:#fff}
+  .band.blue .small{color:rgba(255,255,255,.62)}
 
-  footer{border-top:1px solid var(--rule);padding:26px 0 40px;font-size:14px;color:var(--faint);display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-  footer details{max-width:620px}
-  footer summary{cursor:pointer}
-  footer details p{margin-top:8px}
+  .foot{background:var(--night);color:rgba(255,255,255,.55);font-size:14px}
+  .foot .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-top:30px;padding-bottom:40px}
+  .foot b{color:#fff;font-weight:600}
+  .foot details{max-width:620px}
+  .foot summary{cursor:pointer;color:rgba(255,255,255,.8)}
+  .foot details p{margin-top:8px}
 
 
   /* animations : le contenu reste visible sans JavaScript (classe .js posée par le script) */
@@ -167,7 +186,7 @@
   html.js .d2{animation-delay:.12s} html.js .d3{animation-delay:.28s}
   html.js .up{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
   html.js .up.in{opacity:1;transform:none}
-  html.js .prose .up:nth-child(2){transition-delay:.08s} html.js .prose .up:nth-child(3){transition-delay:.16s} html.js .prose .up:nth-child(4){transition-delay:.24s}
+  html.js .steps .up:nth-child(2){transition-delay:.1s} html.js .steps .up:nth-child(3){transition-delay:.2s} html.js .steps .up:nth-child(4){transition-delay:.3s}
   html.js .qa .up:nth-child(2n){transition-delay:.1s}
   html.js .work .shot{clip-path:inset(100% 0 0 0);transition:clip-path 1.15s cubic-bezier(.7,0,.2,1)}
   html.js .work .shot img{transform:scale(1.1);transition:transform 1.7s cubic-bezier(.2,.7,.2,1)}
@@ -196,13 +215,16 @@
     .work .cap p{grid-row:2}
     .work .cap a{grid-row:3;grid-column:2}
     .note{padding-left:0}
-    section{padding-top:84px}
-    .ba-grid,.two,.contact{grid-template-columns:1fr;gap:28px}
-    .prose{columns:1}
-    .row{grid-template-columns:1fr;gap:8px}
+    .band{padding:80px 0}
+    .band-head{margin-bottom:36px}
+    .steps{grid-template-columns:1fr;gap:30px;border-top:0;border-left:2px solid var(--ink);padding-left:24px}
+    .steps li{padding-top:0}
+    .steps li:before{top:5px;left:-32px}
+    .plan{grid-template-columns:1fr;gap:14px}
+    .plan .price{text-align:left}
+    .contact{grid-template-columns:1fr;gap:44px}
     .qa{grid-template-columns:1fr;gap:26px}
     .fields{grid-template-columns:1fr}
-    .contact{padding:90px 0 80px}
   }
 </style>
 </head>
@@ -213,8 +235,10 @@
   <a class="name" href="../en/">DBWeb <span>— websites for craftspeople</span></a>
   <nav aria-label="Menu"><a href="#travaux">Work</a><a href="#tarifs">Pricing</a><a href="#ecrire">Contact</a><span class="langs"><a href="../" lang="fr" title="Français">FR</a> <a href="../en/" lang="en" title="English" aria-current="page">EN</a> <a href="../es/" lang="es" title="Español">ES</a> <a href="../de/" lang="de" title="Deutsch">DE</a> <a href="../it/" lang="it" title="Italiano">IT</a></span></nav>
 </header>
+</div>
 
 <main>
+<div class="wrap">
 <div class="intro">
   <div class="intro-tx">
     <h1 class="rise">I build websites for craftspeople and independent shops. <span class="g">Websites that bring in quote requests, bookings and orders.</span></h1>
@@ -274,41 +298,40 @@
   </article>
 </div>
 <p class="note">These businesses are made up, but the sites really work (they’re in French). Open them on your phone.</p>
+</div>
 
 
-<section>
-  <div class="two">
-    <div class="up"><div class="label">How it works</div><h3>You see it before you decide.</h3></div>
-    <div class="prose">
-      <p class="up"><b>I look at your website and your Google listing.</b> What brings customers in, and what sends them away: a form that won’t take photos, opening hours nobody can find, a site that’s unreadable on a phone.</p>
-      <p class="up"><b>I send you a mock-up</b> of your homepage, on desktop and mobile, with your real services. Within 48 hours, no strings attached.</p>
-      <p class="up"><b>We talk for twenty minutes.</b> I reuse your texts and photos; you don’t have to write a thing.</p>
-      <p class="up"><b>Your site is live within two weeks,</b> first on a test address. It moves to yours once you’re happy with it, and that’s the only point at which you pay.</p>
-    </div>
+<section class="band sand" id="methode"><div class="wrap">
+  <div class="band-head up"><div class="label">How it works</div><h3>You see it before you decide.</h3></div>
+  <ol class="steps">
+    <li class="up"><span class="when">Day 1</span><p><b>I look at your website and your Google listing.</b> What brings customers in, and what sends them away: a form that won’t take photos, opening hours nobody can find, a site that’s unreadable on a phone.</p></li>
+    <li class="up"><span class="when">Within 48 h</span><p><b>I send you a mock-up</b> of your homepage, on desktop and mobile, with your real services. Within 48 hours, no strings attached.</p></li>
+    <li class="up"><span class="when">20 minutes</span><p><b>We talk for twenty minutes.</b> I reuse your texts and photos; you don’t have to write a thing.</p></li>
+    <li class="up"><span class="when">Within 2 weeks</span><p><b>Your site is live within two weeks,</b> first on a test address. It moves to yours once you’re happy with it: a 30% deposit to start, the balance when it goes live.</p></li>
+  </ol>
+</div></section>
+
+<section class="band" id="tarifs"><div class="wrap">
+  <div class="band-head up"><div class="label">Pricing</div><h3>Two options, one fixed price each.</h3></div>
+  <div class="plans">
+    <div class="plan up"><div><h4>One-page site</h4><p>One polished page with the essentials: your services, photos, reviews, opening hours and a button to contact you or ask for a quote.</p></div><div class="price"><strong>€490</strong><small>30% deposit to start, balance when it goes live</small></div></div>
+    <div class="plan up"><div><h4>Custom website</h4><p>Up to five pages and a feature built for your trade: quote requests with photos, table booking on a floor plan, a configurator, a filterable menu… like the examples above.</p></div><div class="price"><strong>€1,000</strong><small>30% deposit to start, balance when it goes live</small></div></div>
+    <div class="plan sub up"><div><h4>Then, the subscription</h4><p>Hosting, domain name, backups, an up-to-date Google listing and changes by simple email. No commitment after the first year.</p></div><div class="price"><strong>€49 a month</strong><small>for both options</small></div></div>
   </div>
-</section>
+  <p class="incl up">If the site still isn’t right after two rounds of changes, you don’t pay the balance and your current site stays online.</p>
+</div></section>
 
-<section id="tarifs">
-  <div class="label up">Pricing</div>
-  <div class="prices">
-    <div class="row up"><h4>One-page site</h4><div class="amt">€490<small>one-off, when it goes live</small></div><p>One polished page with the essentials: your services, photos, reviews, opening hours and a button to contact you or ask for a quote.</p></div>
-    <div class="row up"><h4>Custom website</h4><div class="amt">€1,000<small>one-off, when it goes live</small></div><p>Up to five pages and a feature built for your trade: quote requests with photos, table booking on a floor plan, a configurator, a filterable menu… like the examples above.</p></div>
-    <div class="row up sub"><h4>Then, the subscription</h4><div class="amt">€49 a month<small>for both options</small></div><p>Hosting, domain name, backups, an up-to-date Google listing and changes by simple email. No commitment after the first year.</p></div>
-  </div>
-  <p class="incl up">You only pay once you’ve approved the site. If it still isn’t right after two rounds of changes, you owe nothing and your current site stays online.</p>
-</section>
-
-<section>
-  <div class="label up">Questions</div>
+<section class="band sand"><div class="wrap">
+  <div class="band-head up"><div class="label">Questions</div><h3>What people often ask me.</h3></div>
   <div class="qa">
     <div class="up"><h4>Why a subscription?</h4><p>A website has to stay online, secure and up to date. Email me “closed on the 24th” and it’s done the same day, without you ever logging in to anything.</p></div>
     <div class="up"><h4>Do I own the site?</h4><p>Yes. The domain name is in your name, and your texts and photos remain yours. If you stop, I hand over the files.</p></div>
     <div class="up"><h4>I already have a website.</h4><p>We keep what works: your texts, photos and address. The old site stays online until you’re happy with the new one.</p></div>
     <div class="up"><h4>I’m not comfortable with computers.</h4><p>Neither are most of the craftspeople I work with. One call, a few photos by email, and I take care of the rest.</p></div>
   </div>
-</section>
+</div></section>
 
-<div class="contact" id="ecrire">
+<section class="band blue" id="ecrire"><div class="wrap contact">
   <div class="up">
     <div class="label">Contact</div>
     <h3>Tell me the name of your business, and I’ll send you your mock-up.</h3>
@@ -325,14 +348,13 @@
     <button type="submit">Get my mock-up</button>
     <span class="small">Your email app opens with the message ready to send.</span>
   </form>
-</div>
+</div></section>
 </main>
 
-<footer>
-  <span>DBWeb · 2026</span>
+<footer class="foot"><div class="wrap">
+  <span><b>DBWeb</b> · 2026</span>
   <details><summary>Legal notice</summary><p>Publisher: DBWeb, sole trader, France — contact: dbweb@ebertic.com. Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. The example sites feature fictional businesses.</p></details>
-</footer>
-</div>
+</div></footer>
 
 <script>
   document.documentElement.classList.add("js");
