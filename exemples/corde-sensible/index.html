@@ -1,0 +1,2055 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corde Sensible — Luthier guitares &amp; basses à Toulouse</title>
+<meta name="description" content="Corde Sensible, atelier de lutherie à Toulouse Saint-Cyprien : réglages, refrettage, électronique, réparations de casse et guitares sur commande. Diagnostic en ligne et prise de rendez-vous de dépôt.">
+<meta name="theme-color" content="#110c09">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23110c09' stroke='%23c9a24a' stroke-width='3'/%3E%3Ccircle cx='24' cy='24' r='12' fill='none' stroke='%23ecd18a' stroke-width='2' stroke-dasharray='2 2'/%3E%3Cpath d='M20 4v40M28 4v40' stroke='%23f4ead8' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nuit:#110c09; --ebene:#17100c; --noyer:#211812; --noyer-2:#2c2018; --ligne:rgba(233,211,168,.14);
+  --creme:#f4ead8; --creme-2:#d3c4ab; --creme-3:#a8977d;
+  --laiton:#c9a24a; --laiton-clair:#ecd18a; --laiton-fonce:#7a5a1c;
+  --lampe:#ff9d42;
+  --papier:#f2e8d5; --papier-2:#e6d9bf; --encre:#2a1d14; --encre-2:#5a4636;
+  --tapis:#15201b;
+  --f-display:"Fraunces","Iowan Old Style",Georgia,serif;
+  --f-texte:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --laiton-grad:linear-gradient(120deg,#8a6623 0%,#e9cf86 26%,#b8903f 48%,#f6e3a6 70%,#9a742b 100%);
+  --wrap:1240px;
+  --pad:clamp(16px,4vw,40px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{
+  margin:0;color:var(--creme);font-family:var(--f-texte);font-size:1.0625rem;line-height:1.6;
+  background:
+    radial-gradient(1100px 700px at 85% -5%,rgba(255,150,60,.13),transparent 62%),
+    radial-gradient(900px 600px at -10% 40%,rgba(120,60,25,.10),transparent 60%),
+    var(--nuit);
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+}
+body::before{ /* grain */
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .92 0 0 0 0 .8 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+p{margin:0 0 1em}
+ul,ol{margin:0;padding:0;list-style:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+::selection{background:rgba(236,209,138,.35);color:#fff}
+:focus-visible{outline:2px solid var(--laiton-clair);outline-offset:3px;border-radius:2px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--laiton-clair);color:#1d1408;padding:.6em 1em;border-radius:3px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:min(100% - 2*var(--pad),var(--wrap));margin-inline:auto}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* ---------- Typo ---------- */
+h1,h2,h3,h4{margin:0;font-family:var(--f-display);font-weight:380;letter-spacing:-.012em;line-height:1.04;font-variation-settings:"SOFT" 40,"WONK" 0}
+h1 em,h2 em{font-style:italic;font-weight:360;font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--laiton-clair)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  h1 em,h2 em{background:linear-gradient(100deg,#d9b25a 0%,#f8e7b2 34%,#cfa24c 60%,#f3dc9a 85%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
+}
+.eyebrow{display:flex;align-items:center;gap:.8em;margin:0 0 1.4rem;font:500 .78rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--laiton)}
+.eyebrow span{display:inline-grid;place-items:center;min-width:2.4em;height:2.4em;padding:0 .4em;border:1px solid rgba(201,162,74,.55);border-radius:50%;letter-spacing:0;color:var(--laiton-clair)}
+.sec{position:relative;padding-block:clamp(80px,11vw,150px)}
+.sec-head{max-width:760px;margin-bottom:clamp(40px,6vw,72px)}
+.sec-head h2{font-size:clamp(2.3rem,5.2vw,4.3rem)}
+.sec-lead{margin:1.4rem 0 0;font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--creme-2);max-width:62ch}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:50px;padding:.8em 1.5em;border-radius:3px;border:1px solid transparent;font:600 1rem/1.2 var(--f-texte);letter-spacing:.01em;text-decoration:none;text-align:center;transition:background-position .5s ease,box-shadow .25s ease,background-color .25s ease,border-color .25s ease,transform .25s ease}
+.btn-brass{background:var(--laiton-grad);background-size:180% 100%;background-position:0 0;color:#1d1408;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(0,0,0,.25),0 10px 30px -12px rgba(220,170,70,.65)}
+.btn-brass:hover{background-position:100% 0;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(0,0,0,.25),0 14px 36px -10px rgba(240,180,80,.75)}
+.btn-ghost{color:var(--creme);border-color:rgba(236,209,138,.45);background:rgba(255,240,210,.02)}
+.btn-ghost:hover{border-color:var(--laiton-clair);background:rgba(236,209,138,.08)}
+.btn-sm{min-height:42px;padding:.55em 1.1em;font-size:.92rem;white-space:nowrap}
+.btn .arr{transition:transform .25s ease}
+.btn:hover .arr{transform:translateX(3px)}
+
+.sound-btn{display:inline-flex;align-items:center;gap:.55em;min-height:42px;padding:.45em .9em .45em .7em;border-radius:999px;border:1px solid rgba(236,209,138,.35);background:rgba(20,14,10,.6);color:var(--creme-2);font:500 .8rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;transition:border-color .2s,color .2s,background-color .2s}
+.sound-btn:hover{border-color:var(--laiton-clair);color:var(--creme)}
+.sound-btn svg{width:18px;height:18px;flex:none}
+.sound-btn .w{opacity:0;transition:opacity .2s}
+.sound-btn .x{opacity:1;transition:opacity .2s}
+.sound-btn[aria-pressed="true"]{color:var(--creme);border-color:var(--laiton);background:rgba(201,162,74,.14)}
+.sound-btn[aria-pressed="true"] .w{opacity:1}
+.sound-btn[aria-pressed="true"] .x{opacity:0}
+.sound-led{width:7px;height:7px;border-radius:50%;background:#4a3a2a;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4);flex:none}
+.sound-btn[aria-pressed="true"] .sound-led{background:#ffb35c;box-shadow:0 0 8px 2px rgba(255,150,60,.7)}
+.sound-btn.nudge{animation:nudge 1.4s ease}
+@keyframes nudge{0%,100%{box-shadow:0 0 0 0 rgba(236,209,138,0)}25%,60%{box-shadow:0 0 0 4px rgba(236,209,138,.35);border-color:var(--laiton-clair);color:var(--creme)}}
+
+/* ---------- En-tête ---------- */
+.top{position:sticky;top:0;z-index:50;transition:background-color .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.top.is-scrolled{background:rgba(17,12,9,.86);border-bottom-color:var(--ligne);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.top-in{display:flex;align-items:center;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-name{display:block;font:420 1.32rem/1 var(--f-display);letter-spacing:-.01em;font-variation-settings:"SOFT" 60,"WONK" 0}
+.brand-name i{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--laiton-clair)}
+.brand-sub{display:block;margin-top:5px;font:400 .66rem/1 var(--f-mono);letter-spacing:.2em;text-transform:uppercase;color:var(--creme-3)}
+.nav ul{display:flex;gap:4px}
+.nav a{display:block;padding:.6em .8em;font-size:.95rem;white-space:nowrap;text-decoration:none;color:var(--creme-2);border-radius:3px;transition:color .2s}
+.nav a:hover{color:var(--creme)}
+.nav a::after{content:"";display:block;height:1px;margin-top:3px;background:var(--laiton);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
+.nav a:hover::after{transform:scaleX(1)}
+.top-actions{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;min-height:42px;padding:.4em .9em;border:1px solid rgba(236,209,138,.35);border-radius:3px;background:transparent;font:500 .8rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:1100px){
+  .menu-btn{display:inline-flex;align-items:center}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#130e0b;border-bottom:1px solid var(--ligne);box-shadow:0 24px 40px -20px #000;display:none}
+  .nav.is-open{display:block}
+  .nav ul{flex-direction:column;padding:8px var(--pad) 18px}
+  .nav a{padding:.85em 0;font-size:1.05rem;border-bottom:1px solid var(--ligne)}
+  .nav a::after{display:none}
+  .top.menu-open{background:#130e0b}
+}
+@media (max-width:620px){
+  .top-in{gap:8px;min-height:64px}
+  .brand-mark{width:36px;height:36px}
+  .brand-name{font-size:1.12rem}
+  .brand-sub{font-size:.58rem;letter-spacing:.16em}
+  .top .btn-sm{display:none}
+  .top .sound-btn .sb-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .top .sound-btn{padding:.45em .7em}
+}
+
+/* ---------- Héros ---------- */
+.hero{position:relative;padding-top:clamp(16px,2.4vw,28px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.62fr);gap:clamp(24px,4vw,64px);align-items:center}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:.4em .9em;margin:0 0 1.3rem;font:500 .78rem/1.4 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--laiton)}
+.kicker::before{content:"";width:34px;height:1px;background:var(--laiton)}
+.hero h1{font-size:clamp(2.75rem,6vw,5.5rem);font-weight:330;line-height:.98;letter-spacing:-.025em;max-width:13ch}
+.hero-lead{margin:1.5rem 0 0;max-width:56ch;font-size:clamp(1.05rem,1.35vw,1.2rem);color:var(--creme-2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.7rem}
+.hero-facts{display:flex;flex-wrap:wrap;gap:.5em 1.6em;margin-top:1.4rem;font:400 .8rem/1.4 var(--f-mono);letter-spacing:.04em;color:var(--creme-3)}
+.hero-facts li{display:flex;align-items:center;gap:.6em}
+.hero-facts li::before{content:"";width:6px;height:6px;transform:rotate(45deg);background:var(--laiton);flex:none}
+.hero-side{position:relative;display:flex;flex-direction:column;align-items:center;gap:22px}
+.tube-wrap{position:relative;width:min(100%,210px)}
+.tube-halo{position:absolute;left:50%;top:46%;width:520px;height:520px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(255,160,70,.42),rgba(255,120,40,.16) 45%,rgba(255,110,30,0) 100%);pointer-events:none;animation:flicker 7s infinite}
+.tube{position:relative;width:100%;height:auto}
+@keyframes flicker{0%,100%{opacity:.92}7%{opacity:.84}11%{opacity:.98}33%{opacity:.9}51%{opacity:1}68%{opacity:.87}84%{opacity:.96}}
+.pilot{position:relative;display:flex;align-items:center;gap:14px;padding:14px 18px 14px 16px;border-radius:4px;background:linear-gradient(180deg,#2a2017,#1b140f);border:1px solid rgba(201,162,74,.35);box-shadow:inset 0 1px 0 rgba(255,235,190,.08),0 18px 40px -20px #000;min-width:min(100%,260px)}
+.pilot::before,.pilot::after{content:"";position:absolute;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--laiton-grad)}
+.pilot::before{left:6px}.pilot::after{right:6px}
+.pilot-jewel{width:22px;height:22px;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe7bf,#ff9133 34%,#b43b0e 70%,#3c1004);box-shadow:0 0 0 3px #22180f,0 0 0 4px var(--laiton),0 0 20px 5px rgba(255,140,50,.5)}
+.pilot.is-off .pilot-jewel{background:radial-gradient(circle at 35% 30%,#7a4a2e,#4a200e 45%,#1e0904);box-shadow:0 0 0 3px #22180f,0 0 0 4px var(--laiton-fonce)}
+.pilot-state{margin:0;font:500 .78rem/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--creme)}
+.pilot-sub{margin:2px 0 0;font-size:.85rem;color:var(--creme-3)}
+
+.band-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-top:clamp(24px,3vw,32px);padding-bottom:10px}
+.band-hint{display:flex;align-items:center;gap:.7em;margin:0;font:400 .8rem/1.4 var(--f-mono);letter-spacing:.06em;color:var(--creme-3)}
+.band-hint b{font-weight:500;color:var(--creme-2)}
+.band-hint svg{width:22px;height:22px;flex:none;color:var(--laiton)}
+.hint-touch{display:none}
+@media (hover:none){.hint-desk{display:none}.hint-touch{display:inline}}
+.band-btns{display:flex;flex-wrap:wrap;gap:8px}
+.chip-btn{display:inline-flex;align-items:center;gap:.5em;min-height:42px;padding:.45em 1em;border-radius:999px;border:1px solid rgba(236,209,138,.35);background:rgba(20,14,10,.6);color:var(--creme-2);font:500 .8rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;transition:border-color .2s,color .2s}
+.chip-btn:hover{border-color:var(--laiton-clair);color:var(--creme)}
+.band{position:relative;height:clamp(150px,17vw,250px);touch-action:pan-y;cursor:crosshair;-webkit-user-select:none;user-select:none}
+.band svg{position:absolute;inset:0;width:100%;height:100%}
+.band-strings{pointer-events:none;will-change:transform}
+.band-art{will-change:transform}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(17,12,9,0) 70%,rgba(17,12,9,.55));}
+
+/* cordes (communes) */
+.str-sh{stroke:rgba(0,0,0,.5);fill:none;stroke-linecap:round}
+.str-core{stroke:#d9d2c4;fill:none;stroke-linecap:round}
+.str[data-wound] .str-core{stroke:#b9ab92}
+.str-wind{fill:none;stroke:#5d5142;stroke-dasharray:1.1 1.3;opacity:.85}
+.g-strings .str-wind{stroke-dasharray:.5 .55}
+.str-hi{stroke:#fffaf0;fill:none;opacity:.75;stroke-linecap:round}
+.str.is-live .str-core{stroke:#efe6d4}
+.str.is-flash .str-core,.str.is-flash .str-hi{stroke:#ffd27a}
+
+/* ---------- Filet de rosace ---------- */
+.rosette-band{height:18px;background:
+  linear-gradient(#e9dcc0,#e9dcc0) 0 0/100% 1px no-repeat,
+  linear-gradient(#0d0907,#0d0907) 0 1px/100% 2px no-repeat,
+  repeating-linear-gradient(45deg,#c9a24a 0 3px,#2a1d14 3px 6px) 0 3px/100% 6px no-repeat,
+  repeating-linear-gradient(-45deg,#c9a24a 0 3px,#2a1d14 3px 6px) 0 9px/100% 6px no-repeat,
+  linear-gradient(#0d0907,#0d0907) 0 15px/100% 2px no-repeat,
+  linear-gradient(#e9dcc0,#e9dcc0) 0 17px/100% 1px no-repeat;
+  opacity:.9}
+
+/* ---------- Diagnostic ---------- */
+.diag{background:linear-gradient(180deg,rgba(23,16,12,0),var(--ebene) 18%,var(--ebene) 82%,rgba(23,16,12,0))}
+.diag-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(32px,5vw,72px);align-items:start}
+.diag-figure{position:relative;aspect-ratio:740/1000;border-radius:6px;isolation:isolate}
+.diag-figure::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:6px;
+  background-color:var(--tapis);
+  background-image:
+    radial-gradient(60% 45% at 50% 40%,rgba(255,190,110,.10),transparent 70%),
+    linear-gradient(rgba(210,232,214,.11) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(210,232,214,.11) 1px,transparent 1px),
+    linear-gradient(rgba(210,232,214,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(210,232,214,.045) 1px,transparent 1px);
+  background-size:100% 100%,100px 100px,100px 100px,20px 20px,20px 20px;
+  background-position:0 0,-1px -1px,-1px -1px,-1px -1px,-1px -1px;
+  box-shadow:inset 0 0 0 1px rgba(210,232,214,.12),inset 0 0 120px rgba(0,0,0,.55),0 30px 60px -30px #000}
+.mat-ruler{position:absolute;left:10px;top:12px;bottom:12px;width:16px;pointer-events:none;
+  background:repeating-linear-gradient(180deg,rgba(210,232,214,.35) 0 1px,transparent 1px 10px);
+  -webkit-mask:linear-gradient(90deg,#000 40%,transparent 41%);mask:linear-gradient(90deg,#000 40%,transparent 41%)}
+.mat-label{position:absolute;right:14px;bottom:12px;margin:0;font:400 .66rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(210,232,214,.45)}
+.leaders{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.leaders line{stroke:rgba(236,209,138,.5);stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:3 3;transition:stroke .25s}
+.leaders circle{fill:var(--laiton-clair);transition:r .25s}
+.leaders .is-on line{stroke:var(--laiton-clair);stroke-dasharray:none}
+.guitar-box{position:absolute;top:0;bottom:0;left:22.973%;width:54.054%;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.guitar-box>svg{position:absolute;inset:0;width:100%;height:100%}
+.g-art{will-change:transform}
+.g-strings{pointer-events:none;will-change:transform}
+.g-spot{position:absolute;left:var(--sx,50%);top:var(--sy,50%);width:62%;aspect-ratio:1;border-radius:50%;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(var(--ss,1));
+  background:radial-gradient(closest-side,rgba(255,226,170,.4),rgba(255,176,90,.14) 50%,rgba(255,160,70,0));mix-blend-mode:screen;
+  transition:left .55s cubic-bezier(.3,.7,.2,1),top .55s cubic-bezier(.3,.7,.2,1),transform .55s cubic-bezier(.3,.7,.2,1),opacity .4s ease}
+.guitar-box[data-active] .g-spot{opacity:1}
+.z-hit{fill:transparent;pointer-events:all;cursor:pointer}
+.z-hl{pointer-events:none;opacity:0;fill:rgba(255,205,120,.10);stroke:#ffd88f;stroke-width:2;filter:url(#f-glow);transition:opacity .25s ease}
+.z-hl line{stroke-width:2.6}
+[data-zone="caisse"] .z-hl{fill:rgba(255,205,120,.035)}
+.guitar-box[data-hover="mecaniques"] [data-zone="mecaniques"] .z-hl,
+.guitar-box[data-hover="manche"] [data-zone="manche"] .z-hl,
+.guitar-box[data-hover="frettes"] [data-zone="frettes"] .z-hl,
+.guitar-box[data-hover="electronique"] [data-zone="electronique"] .z-hl,
+.guitar-box[data-hover="chevalet"] [data-zone="chevalet"] .z-hl,
+.guitar-box[data-hover="caisse"] [data-zone="caisse"] .z-hl{opacity:.5}
+.guitar-box[data-active="mecaniques"] [data-zone="mecaniques"] .z-hl,
+.guitar-box[data-active="manche"] [data-zone="manche"] .z-hl,
+.guitar-box[data-active="frettes"] [data-zone="frettes"] .z-hl,
+.guitar-box[data-active="electronique"] [data-zone="electronique"] .z-hl,
+.guitar-box[data-active="chevalet"] [data-zone="chevalet"] .z-hl,
+.guitar-box[data-active="caisse"] [data-zone="caisse"] .z-hl{opacity:1;animation:hlpulse 2.6s ease-in-out infinite}
+@keyframes hlpulse{0%,100%{opacity:1}50%{opacity:.62}}
+
+.zone-list{position:absolute;inset:0;pointer-events:none}
+.zl{position:absolute;top:calc(var(--y) * 1%);transform:translateY(-50%);pointer-events:auto}
+.zl-l{right:79.73%}
+.zl-r{left:79.73%}
+.zl button{display:inline-flex;align-items:center;gap:.6em;min-height:40px;padding:.4em .8em;border-radius:3px;border:1px solid rgba(236,209,138,.32);background:rgba(15,20,17,.82);color:var(--creme);font:500 .9rem/1.1 var(--f-texte);white-space:nowrap;transition:background-color .2s,border-color .2s,color .2s,box-shadow .2s}
+.zl-l button{flex-direction:row-reverse}
+.zl-num{font:500 .72rem/1 var(--f-mono);letter-spacing:.04em;color:var(--laiton)}
+.zl button:hover,.zl button.is-hover{border-color:var(--laiton-clair);background:rgba(40,32,22,.95)}
+.zl button[aria-pressed="true"]{background:var(--laiton-grad);background-size:160% 100%;color:#1d1408;border-color:transparent;box-shadow:0 6px 22px -8px rgba(240,180,80,.7)}
+.zl button[aria-pressed="true"] .zl-num{color:#4a3510}
+
+.diag-panel{position:sticky;top:100px;min-height:520px;padding:clamp(24px,3vw,40px);border-radius:6px;background:linear-gradient(180deg,#261c15,#1c1510);border:1px solid var(--ligne);box-shadow:0 30px 60px -30px #000,inset 0 1px 0 rgba(255,235,190,.06)}
+.diag-panel::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:2px;background:var(--laiton-grad)}
+.diag-panel:focus{outline:none}
+.dp-anim{animation:dpin .45s cubic-bezier(.3,.7,.2,1)}
+@keyframes dpin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dp-empty-quote{font:italic 360 clamp(1.6rem,2.6vw,2.2rem)/1.15 var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--creme);margin:0 0 1.2rem}
+.dp-empty p{color:var(--creme-2)}
+.dp-tips{display:grid;gap:12px;margin-top:1.6rem}
+.dp-tips li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:.95rem;color:var(--creme-2)}
+.dp-tips li b{color:var(--creme);font-weight:600}
+.dp-tips svg{width:34px;height:34px;padding:7px;border-radius:50%;border:1px solid rgba(201,162,74,.45);color:var(--laiton-clair)}
+.dp-head{display:flex;align-items:flex-start;gap:18px;margin-bottom:1.6rem}
+.dp-num{font:300 3.6rem/.8 var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;font-style:italic;color:var(--laiton)}
+.dp-title{font-size:clamp(2rem,3vw,2.6rem);outline:none}
+.dp-sub{margin:.4rem 0 0;color:var(--creme-3);font-size:.98rem}
+.dp-label{margin:1.5rem 0 .7rem;font:500 .72rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--laiton)}
+.dp-symptoms{display:flex;flex-wrap:wrap;gap:8px}
+.symptom{display:inline-flex;align-items:center;gap:.6em;min-height:40px;padding:.45em .85em;border-radius:3px;border:1px solid rgba(233,211,168,.2);background:rgba(255,240,210,.03);font:italic 400 1rem/1.25 var(--f-display);font-variation-settings:"SOFT" 80;color:var(--creme);text-align:left;transition:border-color .2s,background-color .2s}
+.symptom:hover{border-color:rgba(236,209,138,.6)}
+.symptom-box{width:14px;height:14px;flex:none;border:1px solid rgba(236,209,138,.6);border-radius:2px;display:grid;place-items:center}
+.symptom[aria-pressed="true"]{border-color:var(--laiton);background:rgba(201,162,74,.14)}
+.symptom[aria-pressed="true"] .symptom-box{background:var(--laiton-clair)}
+.symptom[aria-pressed="true"] .symptom-box::after{content:"";width:7px;height:4px;border-left:2px solid #1d1408;border-bottom:2px solid #1d1408;transform:rotate(-45deg) translate(1px,-1px)}
+.dp-hint{margin:.7rem 0 0;font-size:.85rem;color:var(--creme-3)}
+.dp-action{margin:0;color:var(--creme-2)}
+.dp-facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin:1.6rem 0 0;background:var(--ligne);border:1px solid var(--ligne);border-radius:4px;overflow:hidden}
+.dp-facts>div{padding:14px 16px;background:#1d1611}
+.dp-facts dt{font:500 .68rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--creme-3)}
+.dp-facts dd{margin:.35rem 0 0;font:400 1.5rem/1.1 var(--f-display);font-variant-numeric:lining-nums;color:var(--creme)}
+.dp-facts .dp-price{font-size:2.1rem;color:var(--laiton-clair)}
+.dp-facts .dp-note{margin-top:.35rem;font:400 .82rem/1.35 var(--f-texte);color:var(--creme-3)}
+.dp-more{margin:1.2rem 0 0;display:grid;gap:2px}
+.dp-more li{display:flex;align-items:baseline;gap:10px;font-size:.93rem;color:var(--creme-2)}
+.dp-more li::after{content:"";order:1;flex:1;border-bottom:1px dotted rgba(233,211,168,.3);transform:translateY(-4px)}
+.dp-more li span:last-child{order:2;font-variant-numeric:tabular-nums;color:var(--creme);white-space:nowrap}
+.dp-cta{margin-top:1.8rem;width:100%}
+.dp-noted{margin:.8rem 0 0;font-size:.85rem;color:var(--creme-3);text-align:center}
+
+/* ---------- Carte ---------- */
+.carte-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,72px) clamp(40px,6vw,96px)}
+.carte-col h3{display:flex;align-items:baseline;gap:14px;padding-bottom:14px;margin-bottom:8px;border-bottom:1px solid rgba(201,162,74,.4);font-size:clamp(1.6rem,2.4vw,2rem)}
+.carte-col h3 span{font:500 .72rem/1 var(--f-mono);letter-spacing:.14em;color:var(--laiton);text-transform:uppercase}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--ligne)}
+.ml-row{display:flex;align-items:baseline;gap:12px}
+.ml-name{min-width:0;font-weight:600;color:var(--creme)}
+.ml-dots{flex:1;min-width:20px;border-bottom:1px dotted rgba(233,211,168,.35);transform:translateY(-5px)}
+.ml-price{font:420 1.3rem/1 var(--f-display);font-variant-numeric:lining-nums;white-space:nowrap;color:var(--laiton-clair)}
+.ml-price small{font:400 .72rem/1 var(--f-mono);letter-spacing:.08em;color:var(--creme-3);margin-right:.35em;text-transform:uppercase}
+.ml-desc{margin:.3rem 0 0;font-size:.92rem;color:var(--creme-3);max-width:46ch}
+.carte-foot{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;margin-top:clamp(40px,5vw,64px);padding:22px 26px;border:1px solid rgba(201,162,74,.3);border-radius:4px;background:rgba(201,162,74,.05)}
+.carte-foot p{margin:0;color:var(--creme-2);max-width:70ch}
+.carte-foot strong{color:var(--creme)}
+
+/* ---------- Atelier ---------- */
+.atelier{background:linear-gradient(180deg,rgba(23,16,12,0),var(--ebene) 25%,var(--ebene) 75%,rgba(23,16,12,0))}
+.atelier-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(48px,6vw,96px);align-items:center}
+.atelier-text h2{font-size:clamp(2.3rem,4.6vw,3.8rem);margin-bottom:1.6rem}
+.atelier-text>p{color:var(--creme-2);max-width:58ch}
+.quote{margin:2rem 0;padding:0 0 0 24px;border-left:2px solid var(--laiton)}
+.quote p{margin:0;font:italic 340 clamp(1.3rem,2vw,1.6rem)/1.3 var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--creme)}
+.quote footer{margin-top:.8rem;font:400 .78rem/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--laiton)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin:2.4rem 0 0;background:var(--ligne);border-block:1px solid var(--ligne)}
+.stats div{padding:18px 14px 16px 0;background:var(--ebene)}
+.stats div+div{padding-left:18px}
+.stats dd{margin:0;font:330 clamp(2rem,3.4vw,2.9rem)/1 var(--f-display);font-variant-numeric:lining-nums;color:var(--laiton-clair)}
+.stats dt{margin-top:.55rem;font-size:.85rem;line-height:1.35;color:var(--creme-3)}
+.stats dd{order:-1}
+.stats div{display:flex;flex-direction:column}
+.etabli{position:relative;padding:clamp(28px,3.5vw,44px);border-radius:6px;
+  background:
+    linear-gradient(180deg,rgba(255,180,90,.08),transparent 40%),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.0) 0 38px,rgba(0,0,0,.18) 38px 40px),
+    linear-gradient(180deg,#3a2618,#2b1b11);
+  box-shadow:inset 0 1px 0 rgba(255,220,170,.12),0 30px 60px -30px #000}
+.etabli::before{content:"";position:absolute;inset:0;border-radius:6px;opacity:.35;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.004 .12' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .05 0 0 0 0 .02 0 0 -1.6 0 1.1'/%3E%3C/filter%3E%3Crect width='600' height='300' filter='url(%23g)'/%3E%3C/svg%3E");background-size:600px 300px}
+.etabli-title{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin:0 0 22px;font:500 .75rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--laiton-clair)}
+.etabli-title span{color:var(--creme-3);letter-spacing:.08em}
+.tags{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px}
+.tag{position:relative;padding:16px 16px 14px 30px;color:#33241a;transform:rotate(var(--r,0deg));transition:transform .35s cubic-bezier(.3,.7,.2,1);
+  background:
+    radial-gradient(circle at 15px 22px,#2b1b11 0 4.5px,#b9935b 5px 7.5px,transparent 8px),
+    linear-gradient(180deg,#dcc297,#cfb184);
+  clip-path:polygon(12px 0,100% 0,100% 100%,12px 100%,0 calc(100% - 12px),0 12px);
+  filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.tag:hover{transform:rotate(0deg) translateY(-3px)}
+.tag:nth-child(5){grid-column:1 / -1;max-width:calc(50% - 8px);justify-self:center}
+.tag-no{margin:0 0 6px;font:500 .7rem/1 var(--f-mono);letter-spacing:.12em;color:#7a5a32}
+.tag-inst{margin:0;font:500 1.1rem/1.15 var(--f-display);color:#2a1c12}
+.tag-inst span{font-style:italic;color:#6b4c2c}
+.tag-job{margin:.35rem 0 .7rem;font-size:.88rem;line-height:1.35;color:#4a3524}
+.tag-state{display:flex;align-items:center;gap:.5em;margin:0;padding-top:.6rem;border-top:1px dashed rgba(60,40,20,.35);font:500 .72rem/1.3 var(--f-mono);letter-spacing:.04em;color:#3a2918}
+.tag-state::before{content:"";width:8px;height:8px;border-radius:50%;flex:none;background:#c27a2c;box-shadow:0 0 0 2px rgba(194,122,44,.25)}
+.tag-state[data-s="sechage"]::before{background:#5f7c8a;box-shadow:0 0 0 2px rgba(95,124,138,.25)}
+.tag-state[data-s="prete"]::before{background:#4f7d55;box-shadow:0 0 0 2px rgba(79,125,85,.25)}
+.tag-state[data-s="reception"]::before{background:#8a6a9a;box-shadow:0 0 0 2px rgba(138,106,154,.25)}
+
+/* ---------- Sur commande ---------- */
+.models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.model{display:flex;flex-direction:column;border-radius:5px;overflow:hidden;background:var(--noyer);border:1px solid var(--ligne);transition:transform .35s cubic-bezier(.3,.7,.2,1),border-color .3s}
+.model:hover{transform:translateY(-4px);border-color:rgba(201,162,74,.45)}
+.model-wood{position:relative;height:150px}
+.model-wood svg{width:100%;height:100%}
+.model-wood::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,240,210,.14),transparent 35%,rgba(0,0,0,.25));pointer-events:none}
+.model-wood p{position:absolute;left:12px;bottom:10px;z-index:1;margin:0;padding:.35em .6em;border-radius:2px;background:rgba(17,12,9,.72);font:400 .68rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--creme-2)}
+.model-body{display:flex;flex-direction:column;flex:1;padding:20px 20px 22px}
+.model-type{margin:0 0 .5rem;font:500 .7rem/1.2 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--laiton)}
+.model h3{font-size:1.9rem;font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;margin-bottom:.7rem}
+.model-body>p{font-size:.95rem;color:var(--creme-2)}
+.model-specs{margin:auto 0 0;display:grid;gap:6px;padding-top:12px;border-top:1px solid var(--ligne);font-size:.86rem}
+.model-specs div{display:grid;grid-template-columns:62px 1fr;gap:8px}
+.model-specs dt{font:400 .68rem/1.6 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--creme-3)}
+.model-specs dd{margin:0;color:var(--creme-2)}
+.model-price{margin:14px 0 0;font-size:.85rem;color:var(--creme-3)}
+.model-price strong{display:block;font:400 1.6rem/1.1 var(--f-display);font-variant-numeric:lining-nums;color:var(--laiton-clair)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:clamp(48px,6vw,80px);counter-reset:st;border-top:1px solid rgba(201,162,74,.4)}
+.steps li{position:relative;padding:26px 24px 0 0}
+.steps li+li{padding-left:24px;border-left:1px solid var(--ligne)}
+.steps li::before{counter-increment:st;content:"0" counter(st);display:block;margin-bottom:.8rem;font:500 .75rem/1 var(--f-mono);letter-spacing:.14em;color:var(--laiton)}
+.steps h3{font-size:1.35rem;margin-bottom:.5rem}
+.steps p{margin:0;font-size:.93rem;color:var(--creme-3)}
+.commande-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+
+/* ---------- Dépôt : bon papier ---------- */
+.depot .sec-head{max-width:820px}
+.ticket{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 340px;border-radius:6px;color:var(--encre);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' seed='9'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23p)'/%3E%3C/svg%3E"),
+    linear-gradient(180deg,#f5ecdb,#eee2cb);
+  box-shadow:0 40px 80px -40px #000,0 2px 0 rgba(255,255,255,.4) inset}
+.ticket :focus-visible{outline-color:#7a4f10}
+.ticket-main{padding:clamp(22px,4vw,48px)}
+.ticket-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;padding-bottom:18px;margin-bottom:8px;border-bottom:2px solid var(--encre)}
+.ticket-title{margin:0;font:400 clamp(1.8rem,3vw,2.4rem)/1 var(--f-display);font-variation-settings:"SOFT" 50}
+.ticket-title em{font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;color:#8a5a14}
+.ticket-no{margin:0;font:500 .8rem/1 var(--f-mono);letter-spacing:.14em;color:var(--encre-2)}
+.step{margin:0;padding:26px 0;border:0;border-bottom:1px dashed rgba(42,29,20,.3);min-width:0}
+.step:last-child{border-bottom:0;padding-bottom:0}
+.step>legend{float:left;width:100%;display:flex;align-items:center;gap:12px;padding:0;margin:0 0 18px;font:420 1.35rem/1.2 var(--f-display);color:var(--encre)}
+.step>legend+*{clear:both}
+.step-n{display:inline-grid;place-items:center;width:30px;height:30px;flex:none;border-radius:50%;background:var(--encre);color:var(--papier);font:500 .8rem/1 var(--f-mono)}
+.opt{font:400 .8rem/1 var(--f-texte);color:var(--encre-2)}
+.cal-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+.cal-month{margin:0;font:500 .78rem/1.2 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--encre-2)}
+.cal-legend{display:flex;gap:14px;margin:0;font-size:.78rem;color:var(--encre-2)}
+.cal-legend span{display:inline-flex;align-items:center;gap:6px}
+.cal-legend i{width:6px;height:6px;border-radius:50%;background:#2f6b3f;display:inline-block}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal-dow{padding:4px 0;text-align:center;font:500 .7rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2)}
+.cal-day{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:58px;padding:6px 2px;border-radius:4px;border:1px solid rgba(42,29,20,.22);background:rgba(255,255,255,.45);color:var(--encre);transition:background-color .2s,border-color .2s,transform .2s}
+.cal-day b{font:450 1.2rem/1 var(--f-display);font-variant-numeric:lining-nums}
+.cal-day small{font:400 .6rem/1 var(--f-mono);letter-spacing:.04em;color:var(--encre-2)}
+.cal-dots{display:flex;gap:3px;height:5px}
+.cal-dots i{width:5px;height:5px;border-radius:50%;background:#2f6b3f}
+.cal-day:not(:disabled):hover{border-color:var(--encre);background:#fff}
+.cal-day:disabled{cursor:not-allowed;background:transparent;border-style:dashed;border-color:rgba(42,29,20,.15);color:rgba(42,29,20,.4)}
+.cal-day:disabled small{color:rgba(42,29,20,.55)}
+.cal-day.is-out{visibility:hidden}
+.cal-day[aria-pressed="true"]{background:var(--encre);border-color:var(--encre);color:var(--papier)}
+.cal-day[aria-pressed="true"] small{color:var(--papier-2)}
+.cal-day[aria-pressed="true"] .cal-dots i{background:var(--laiton-clair)}
+.slots-wrap{margin-top:18px}
+.slots-title{margin:0 0 10px;font-size:.92rem;color:var(--encre-2)}
+.slots-title b{color:var(--encre)}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slot{min-height:44px;min-width:88px;padding:.5em .9em;border-radius:3px;border:1px solid rgba(42,29,20,.35);background:rgba(255,255,255,.6);font:500 .9rem/1 var(--f-mono);color:var(--encre);transition:background-color .2s,border-color .2s}
+.slot:not(:disabled):hover{border-color:var(--encre);background:#fff}
+.slot:disabled{cursor:not-allowed;text-decoration:line-through;color:rgba(42,29,20,.42);background:transparent;border-style:dashed}
+.slot[aria-pressed="true"]{background:#8a5a14;border-color:#8a5a14;color:#fff8ea}
+.field{display:grid;gap:6px;margin-top:16px}
+.field label,.field-label{font:500 .74rem/1.2 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--encre-2)}
+.field input,.field select,.field textarea{width:100%;min-height:48px;padding:.65em .8em;border-radius:3px;border:1px solid rgba(42,29,20,.35);background:rgba(255,255,255,.7);color:var(--encre);font-size:1rem;transition:border-color .2s,background-color .2s}
+.field textarea{min-height:96px;resize:vertical;line-height:1.5}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:rgba(42,29,20,.6)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:#8a5a14;background:#fff;box-shadow:0 0 0 3px rgba(138,90,20,.25)}
+.field [aria-invalid="true"]{border-color:#a3341c;box-shadow:0 0 0 3px rgba(163,52,28,.15)}
+.field select{appearance:none;-webkit-appearance:none;padding-right:2.4em;background-image:linear-gradient(45deg,transparent 50%,var(--encre) 50%),linear-gradient(135deg,var(--encre) 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.fields-2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.inst-group{margin:0;padding:0;border:0;min-width:0}
+.inst-group legend{padding:0;margin-bottom:8px}
+.radio-chips{display:flex;flex-wrap:wrap;gap:8px}
+.radio-chips label{position:relative;display:inline-flex}
+.radio-chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.radio-chips span{display:inline-flex;align-items:center;min-height:42px;padding:.45em 1em;border-radius:999px;border:1px solid rgba(42,29,20,.35);background:rgba(255,255,255,.55);font-size:.92rem;transition:background-color .2s,border-color .2s,color .2s}
+.radio-chips input:hover+span{border-color:var(--encre)}
+.radio-chips input:checked+span{background:var(--encre);border-color:var(--encre);color:var(--papier)}
+.radio-chips input:focus-visible+span{outline:2px solid #7a4f10;outline-offset:3px}
+.noted{margin-top:16px;padding:12px 14px;border-radius:3px;background:rgba(138,90,20,.09);border:1px solid rgba(138,90,20,.25)}
+.noted-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.noted-head p{margin:0;font:500 .72rem/1.2 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#7a4f10}
+.noted ul{display:grid;gap:3px;font:italic 400 .98rem/1.35 var(--f-display);color:var(--encre)}
+.link-btn{padding:.3em 0;border:0;background:none;font:500 .78rem/1 var(--f-mono);letter-spacing:.06em;color:var(--encre-2);text-decoration:underline;text-underline-offset:3px}
+.drop{position:relative;display:flex;align-items:center;gap:16px;padding:18px;border:1.5px dashed rgba(42,29,20,.4);border-radius:4px;background:rgba(255,255,255,.35);cursor:pointer;transition:border-color .2s,background-color .2s}
+.drop:hover,.drop.is-over{border-color:#8a5a14;background:rgba(255,255,255,.7)}
+.drop:focus-within{outline:2px solid #7a4f10;outline-offset:3px}
+.drop input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.drop-ico{display:grid;place-items:center;width:48px;height:48px;flex:none;border-radius:50%;background:var(--encre);color:var(--papier)}
+.drop-ico svg{width:22px;height:22px}
+.drop-txt b{display:block;font-weight:600}
+.drop-txt span{font-size:.88rem;color:var(--encre-2)}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin-top:14px}
+.thumbs:empty{display:none}
+.thumb{position:relative;aspect-ratio:1;border-radius:3px;overflow:hidden;background:#d9ccb2;box-shadow:0 0 0 4px #fff,0 6px 14px -6px rgba(0,0,0,.45);margin:4px}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb-name{position:absolute;left:0;right:0;bottom:0;padding:14px 6px 4px;font:400 .62rem/1.2 var(--f-mono);color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thumb button{position:absolute;top:4px;right:4px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:0;background:rgba(17,12,9,.8);color:#fff;font-size:1.1rem;line-height:1}
+.thumb button:hover{background:#a3341c}
+.thumb.is-loading::after{content:"…";position:absolute;inset:0;display:grid;place-items:center;font:500 1.2rem var(--f-mono);color:var(--encre-2)}
+.note{margin:12px 0 0;font-size:.85rem;color:var(--encre-2)}
+.field-error{margin:10px 0 0;font-size:.88rem;font-weight:600;color:#a3341c}
+
+.ticket-stub{position:relative;padding:clamp(22px,3vw,36px);border-left:2px dashed rgba(42,29,20,.35);background:linear-gradient(180deg,rgba(138,90,20,.06),rgba(138,90,20,.02))}
+.ticket-stub::before,.ticket-stub::after{content:"";position:absolute;left:-13px;width:24px;height:24px;border-radius:50%;background:var(--nuit)}
+.ticket-stub::before{top:-12px}.ticket-stub::after{bottom:-12px}
+.stub-in{position:sticky;top:100px}
+.stub-title{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 16px;font:500 .74rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--encre-2)}
+.stub-list{margin:0;display:grid;gap:0}
+.stub-list div{padding:11px 0;border-bottom:1px solid rgba(42,29,20,.15)}
+.stub-list dt{font:500 .66rem/1.2 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--encre-2)}
+.stub-list dd{margin:.25rem 0 0;font:420 1.08rem/1.3 var(--f-display);color:var(--encre)}
+.stub-list dd.is-empty{font:italic 400 .98rem/1.3 var(--f-display);color:#6b5c4d}
+.stub-price{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:16px 0 20px}
+.stub-price span{font:500 .7rem/1.2 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--encre-2)}
+.stub-price b{font:400 2.2rem/1 var(--f-display);font-variant-numeric:lining-nums;color:#8a5a14}
+.btn-ink{width:100%;background:var(--encre);color:var(--papier);box-shadow:0 12px 26px -14px rgba(0,0,0,.8)}
+.btn-ink:hover{background:#3d2a1c}
+.stub-note{margin:12px 0 0;font-size:.82rem;line-height:1.45;color:var(--encre-2)}
+.err-summary{margin:0 0 16px;padding:12px 14px;border-radius:3px;background:rgba(163,52,28,.08);border:1px solid rgba(163,52,28,.4);color:#7d2410;font-size:.9rem}
+.err-summary:focus{outline:2px solid #a3341c;outline-offset:2px}
+.err-summary p{margin:0 0 4px;font-weight:600}
+.err-summary ul{list-style:disc;padding-left:1.2em}
+.err-summary a{color:inherit}
+.done{margin-top:18px;padding:14px;border-radius:3px;background:rgba(47,107,63,.09);border:1px solid rgba(47,107,63,.35);font-size:.9rem}
+.done p{margin:0 0 8px}
+.done textarea{width:100%;min-height:150px;padding:10px;border-radius:3px;border:1px solid rgba(42,29,20,.3);background:#fff;font:400 .78rem/1.45 var(--f-mono);color:var(--encre)}
+.done .btn{min-height:40px;margin-top:8px;width:auto;font-size:.9rem;padding:.5em 1em}
+
+/* ---------- Infos ---------- */
+.infos-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(40px,5vw,80px);align-items:start}
+.infos h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin-bottom:1.8rem}
+.addr{font-style:normal;font:400 1.4rem/1.35 var(--f-display);margin-bottom:1.4rem}
+.contact{display:grid;gap:8px;margin-bottom:1.6rem}
+.contact a{display:inline-flex;align-items:center;gap:12px;font-size:1.1rem;text-decoration:none;color:var(--creme)}
+.contact a span{border-bottom:1px solid rgba(236,209,138,.4);transition:border-color .2s}
+.contact a:hover span{border-color:var(--laiton-clair)}
+.contact svg{width:20px;height:20px;color:var(--laiton)}
+.acces{color:var(--creme-3);font-size:.95rem;max-width:50ch}
+.hours{width:100%;border-collapse:collapse;margin-top:2rem;font-size:.98rem}
+.hours caption{text-align:left;padding-bottom:10px;font:500 .74rem/1.2 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--laiton)}
+.hours th,.hours td{padding:11px 0;border-bottom:1px solid var(--ligne);text-align:left;font-weight:400}
+.hours td{text-align:right;color:var(--creme-2);font-variant-numeric:tabular-nums}
+.hours th{color:var(--creme)}
+.hours tr.is-today th,.hours tr.is-today td{color:var(--laiton-clair)}
+.hours tr.is-today th::after{content:"aujourd’hui";margin-left:.7em;padding:.15em .5em;border-radius:2px;background:rgba(201,162,74,.16);font:500 .62rem/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;vertical-align:middle}
+.hours-note{margin-top:1rem;font-size:.9rem;color:var(--creme-3)}
+.map{margin:0;border-radius:6px;overflow:hidden;border:1px solid var(--ligne);background:#15100c}
+.map svg{width:100%;height:auto}
+.map figcaption{display:flex;justify-content:space-between;gap:10px;padding:12px 16px;border-top:1px solid var(--ligne);font:400 .72rem/1.3 var(--f-mono);letter-spacing:.08em;color:var(--creme-3)}
+.pin-pulse{transform-origin:center;transform-box:fill-box;animation:pinpulse 2.8s ease-out infinite}
+@keyframes pinpulse{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.4);opacity:0}}
+
+/* ---------- Pied ---------- */
+.foot{padding-bottom:40px}
+.foot-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-top:36px}
+.foot-brand{margin:0;font:420 1.2rem/1.3 var(--f-display)}
+.foot-brand span{font:400 .9rem/1.3 var(--f-texte);color:var(--creme-3)}
+.foot-legal{margin:0;font:400 .8rem/1.4 var(--f-mono);letter-spacing:.04em;color:var(--creme-3)}
+.foot-legal a{color:var(--laiton-clair);text-underline-offset:3px}
+.foot-legal a:hover{color:var(--creme)}
+
+/* ---------- Apparition ---------- */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.3,.7,.2,1)}
+.js .reveal.is-in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1279px){
+  /* figure compacte : guitare à gauche, étiquettes à droite */
+  .diag-figure{aspect-ratio:auto;max-width:560px;width:100%;margin-inline:auto;padding:18px 0}
+  .leaders,.mat-ruler{display:none}
+  .guitar-box{position:relative;left:auto;top:auto;bottom:auto;width:54%;aspect-ratio:400/1000;margin-left:3%}
+  .zone-list{inset:18px 0}
+  .zl,.zl-l,.zl-r{left:60%;right:12px}
+  .zl-l button{flex-direction:row}
+  .zl button{width:100%;padding:.4em .6em;font-size:.88rem}
+  .zl button::before{content:"";position:absolute;right:100%;top:50%;width:calc(var(--lx,6) * 1%);min-width:10px;height:1px;background:rgba(236,209,138,.45)}
+}
+@media (max-width:1180px){
+  .models{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1023px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-side{flex-direction:row;align-items:center;justify-content:flex-start;gap:18px}
+  .tube-wrap{width:120px;flex:none}
+  .tube-halo{width:300px;height:300px}
+  .diag-grid{grid-template-columns:1fr}
+  .diag-panel{position:relative;top:auto;min-height:0}
+  .carte-grid{grid-template-columns:1fr}
+  .atelier-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps li:nth-child(3){padding-left:0;border-left:0}
+  .steps li:nth-child(n+3){margin-top:12px}
+  .ticket{grid-template-columns:1fr}
+  .ticket-stub{border-left:0;border-top:2px dashed rgba(42,29,20,.35)}
+  .ticket-stub::before,.ticket-stub::after{top:-13px;left:auto}
+  .ticket-stub::before{left:-12px}.ticket-stub::after{right:-12px;bottom:auto}
+  .stub-in{position:static}
+  .infos-grid{grid-template-columns:1fr}
+}
+@media (max-width:620px){
+  body{font-size:1rem}
+  .hero h1{font-size:clamp(2.6rem,11.5vw,3.4rem)}
+  .hero-cta .btn{flex:1 1 auto}
+  .hero-facts{gap:.4em 1.1em}
+  .tube-wrap{width:92px}
+  .pilot{min-width:0;flex:1}
+  .band-bar{flex-direction:column;align-items:flex-start}
+  .tags{grid-template-columns:1fr}
+  .tag:nth-child(5){max-width:none}
+  .models{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .steps li,.steps li+li{padding-left:0;border-left:0}
+  .steps li+li{margin-top:0;border-top:1px solid var(--ligne)}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .stats div+div{padding-left:12px}
+  .stats dt{font-size:.78rem}
+  .fields-2{grid-template-columns:1fr}
+  .cal-grid{gap:4px}
+  .cal-day{min-height:54px}
+  .cal-day small{font-size:.55rem}
+  .dp-facts{grid-template-columns:1fr 1fr}
+  .dp-facts dd{font-size:1.25rem}
+  .dp-facts .dp-price{font-size:1.7rem}
+  .dp-num{font-size:2.8rem}
+  .dp-symptoms{display:grid}
+  .carte-foot{padding:18px}
+  .ml-dots{min-width:12px}
+  .tag:nth-child(5){justify-self:stretch}
+  .etabli{padding:22px 18px}
+  .band-btns .chip-btn,.band-btns .sound-btn{padding:.45em .75em;font-size:.74rem;letter-spacing:.06em}
+  .map figcaption span+span{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<!-- Définitions partagées (dégradés laiton, lueur) -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6e5018"/><stop offset=".3" stop-color="#e9cf86"/><stop offset=".5" stop-color="#b48b3c"/><stop offset=".72" stop-color="#f7e3a6"/><stop offset="1" stop-color="#7d5d20"/>
+    </linearGradient>
+    <linearGradient id="g-brass-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8e6ad"/><stop offset=".35" stop-color="#d7b464"/><stop offset=".7" stop-color="#a47e33"/><stop offset="1" stop-color="#6e5018"/>
+    </linearGradient>
+    <filter id="f-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- échantillons de bois -->
+    <filter id="w-flame" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.11" numOctaves="3" seed="21" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="1.5 0 0 0 -.25  1.5 0 0 0 -.25  1.5 0 0 0 -.25  0 0 0 0 1" result="g"/>
+      <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="w-straight" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.004 0.3" numOctaves="2" seed="5" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="1.1 0 0 0 .05  1.1 0 0 0 .02  1.1 0 0 0 -.05  0 0 0 0 1" result="g"/>
+      <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="w-ash" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0045 0.055" numOctaves="4" seed="12" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="1.9 0 0 0 -.45  1.9 0 0 0 -.45  1.9 0 0 0 -.45  0 0 0 0 1" result="g"/>
+      <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <filter id="w-lacquer" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.005 0.2" numOctaves="2" seed="2" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="g"/>
+      <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+      <feComposite in="b" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="top-in wrap">
+    <a class="brand" href="#accueil" aria-label="Corde Sensible, retour en haut de page">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" fill="#17100c" stroke="url(#g-brass)" stroke-width="2.4"/>
+        <circle cx="24" cy="24" r="16.5" fill="none" stroke="#c9a24a" stroke-width="2.2" stroke-dasharray="1.6 1.6" opacity=".9"/>
+        <circle cx="24" cy="24" r="13" fill="#0b0705" stroke="#ecd18a" stroke-width=".8"/>
+        <path d="M19.5 3.5v41M24 2.5v43M28.5 3.5v41" stroke="#f4ead8" stroke-width=".9" opacity=".9"/>
+      </svg>
+      <span class="brand-txt"><span class="brand-name">Corde <i>Sensible</i></span><span class="brand-sub">Lutherie · Toulouse</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#diagnostic">Diagnostic</a></li>
+        <li><a href="#carte">Tarifs</a></li>
+        <li><a href="#atelier">L’atelier</a></li>
+        <li><a href="#commande">Sur commande</a></li>
+        <li><a href="#infos">Venir</a></li>
+      </ul>
+    </nav>
+    <div class="top-actions">
+      <button class="sound-btn" type="button" data-sound-toggle aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/><g class="w"><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18 6.5a7.6 7.6 0 0 1 0 11"/></g><g class="x"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></svg>
+        <span class="sb-txt">Son</span><span class="sound-led" aria-hidden="true"></span>
+      </button>
+      <a class="btn btn-brass btn-sm" href="#depot">Déposer ma guitare</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+
+<!-- ================= HÉROS ================= -->
+<section class="hero" id="accueil" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker">Luthier guitares &amp; basses · <span style="white-space:nowrap">Saint-Cyprien, Toulouse</span></p>
+      <h1 id="hero-title">Ici, les guitares retrouvent leur <em>justesse</em>.</h1>
+      <p class="hero-lead">Réglages, refrettage, électronique, réparations de casse — et quelques instruments fabriqués sur commande chaque année. Léa Marty soigne guitares et basses depuis 2011, rive gauche, à deux pas du Pont-Neuf.</p>
+      <div class="hero-cta">
+        <a class="btn btn-brass" href="#diagnostic">Faire le diagnostic <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#depot">Réserver un dépôt</a>
+      </div>
+      <ul class="hero-facts">
+        <li>Diagnostic offert le samedi matin</li>
+        <li>Réglage rendu sous 48&nbsp;h</li>
+        <li>Devis écrit avant travaux</li>
+      </ul>
+    </div>
+    <div class="hero-side">
+      <div class="tube-wrap" aria-hidden="true">
+        <div class="tube-halo"></div>
+        <svg class="tube" viewBox="0 0 220 470">
+          <defs>
+            <linearGradient id="tb-glass" x1="0" x2="1">
+              <stop offset="0" stop-color="#fff3df" stop-opacity=".26"/><stop offset=".16" stop-color="#fff3df" stop-opacity=".05"/><stop offset=".55" stop-color="#ffd9a8" stop-opacity=".03"/><stop offset=".86" stop-color="#fff3df" stop-opacity=".08"/><stop offset="1" stop-color="#fff3df" stop-opacity=".3"/>
+            </linearGradient>
+            <linearGradient id="tb-getter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4ded4"/><stop offset=".45" stop-color="#77726b"/><stop offset="1" stop-color="#2a2826" stop-opacity="0"/></linearGradient>
+            <linearGradient id="tb-plate" x1="0" x2="1"><stop offset="0" stop-color="#232220"/><stop offset=".5" stop-color="#5d5a55"/><stop offset="1" stop-color="#1f1e1c"/></linearGradient>
+            <radialGradient id="tb-fil" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0c8"/><stop offset=".35" stop-color="#ffab45" stop-opacity=".95"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/></radialGradient>
+            <radialGradient id="tb-inner" cx=".5" cy=".58" r=".6"><stop offset="0" stop-color="#ff9a3a" stop-opacity=".5"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>
+            <linearGradient id="tb-base" x1="0" x2="1"><stop offset="0" stop-color="#0b0807"/><stop offset=".42" stop-color="#2f2620"/><stop offset="1" stop-color="#0b0807"/></linearGradient>
+            <filter id="tb-blur" x="-80%" y="-30%" width="260%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+            <clipPath id="tb-clip"><path d="M62 362V130C62 76 84 48 110 44c26 4 48 32 48 86v232z"/></clipPath>
+          </defs>
+          <rect x="0" y="430" width="220" height="16" rx="2" fill="url(#g-brass-v)"/>
+          <rect x="0" y="446" width="220" height="6" fill="#0b0705" opacity=".7"/>
+          <rect x="40" y="410" width="140" height="22" rx="3" fill="#120d0a" stroke="#3a2c20"/>
+          <path d="M60 358h100v42q0 10-10 10H70q-10 0-10-10z" fill="url(#tb-base)"/>
+          <path d="M66 366h88" stroke="#4a3b2e" stroke-width="1"/>
+          <g clip-path="url(#tb-clip)">
+            <rect x="62" y="40" width="96" height="330" fill="url(#tb-inner)"/>
+            <path d="M62 130C62 76 84 48 110 44c26 4 48 32 48 86z" fill="url(#tb-getter)" opacity=".9"/>
+            <path d="M75 112v240M145 112v240" stroke="#a39e96" stroke-width="1.6"/>
+            <rect x="68" y="136" width="84" height="5" rx="2" fill="#efe6d6" opacity=".55"/>
+            <rect x="68" y="320" width="84" height="5" rx="2" fill="#efe6d6" opacity=".55"/>
+            <path d="M80 148h24v166H80zM116 148h24v166h-24z" fill="url(#tb-plate)"/>
+            <path d="M84 156v150M136 156v150" stroke="#77736d" stroke-width="1"/>
+            <path d="M104 162h12M104 178h12M104 194h12M104 210h12M104 226h12M104 242h12M104 258h12M104 274h12M104 290h12" stroke="#99938b" stroke-width=".8"/>
+            <ellipse cx="110" cy="232" rx="13" ry="84" fill="url(#tb-fil)" filter="url(#tb-blur)"/>
+            <rect x="107.6" y="166" width="4.8" height="132" rx="2.4" fill="#ffd690"/>
+            <ellipse cx="110" cy="338" rx="30" ry="10" fill="url(#tb-fil)" filter="url(#tb-blur)" opacity=".9"/>
+          </g>
+          <path d="M62 362V130C62 76 84 48 110 44c26 4 48 32 48 86v232z" fill="url(#tb-glass)" stroke="rgba(255,236,210,.32)" stroke-width="1.2"/>
+          <path d="M104 46q6-20 12 0z" fill="rgba(255,236,210,.3)"/>
+          <rect x="69" y="98" width="7" height="240" rx="3.5" fill="#fff" opacity=".17"/>
+          <rect x="146" y="122" width="3" height="200" rx="1.5" fill="#fff" opacity=".1"/>
+          <text x="110" y="392" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" letter-spacing="2" fill="#b89a6a" opacity=".8">CS·EL34</text>
+        </svg>
+      </div>
+      <div class="pilot" id="pilot" role="status">
+        <span class="pilot-jewel" aria-hidden="true"></span>
+        <div>
+          <p class="pilot-state" id="pilot-state">Atelier ouvert</p>
+          <p class="pilot-sub" id="pilot-sub">Mar–ven 10&nbsp;h–19&nbsp;h · sam 10&nbsp;h–17&nbsp;h</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap band-bar">
+    <p class="band-hint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18" opacity=".55"/><path d="M12 3c2 3 2 15 0 18" /></svg>
+      <span><b class="hint-desk">Passez la souris sur les cordes</b><b class="hint-touch">Touchez une corde</b> · guitare accordée en ré ouvert</span>
+    </p>
+    <div class="band-btns">
+      <button type="button" class="chip-btn" data-strum>Gratter un accord</button>
+      <button class="sound-btn" type="button" data-sound-toggle aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/><g class="w"><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18 6.5a7.6 7.6 0 0 1 0 11"/></g><g class="x"><path d="M16 9.5l5 5M21 9.5l-5 5"/></g></svg>
+        <span>Son des cordes</span><span class="sound-led" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="band" id="band">
+    <svg class="band-art" viewBox="0 0 2560 260" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="hb-board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26150d"/><stop offset=".5" stop-color="#3f2418"/><stop offset="1" stop-color="#1f1009"/></linearGradient>
+        <linearGradient id="hb-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".22" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient>
+        <radialGradient id="hb-lamp" cx=".62" cy="-.2" r=".9"><stop offset="0" stop-color="#ffb060" stop-opacity=".28"/><stop offset="1" stop-color="#ffb060" stop-opacity="0"/></radialGradient>
+        <filter id="hb-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.0022 0.2" numOctaves="3" seed="3" result="n"/>
+          <feColorMatrix in="n" type="matrix" values="1.6 0 0 0 -.3  1.6 0 0 0 -.3  1.6 0 0 0 -.3  0 0 0 0 1" result="g"/>
+          <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+          <feComposite in="b" in2="SourceGraphic" operator="in"/>
+        </filter>
+        <radialGradient id="hb-pearl" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#fffaf0"/><stop offset=".45" stop-color="#ece2ef"/><stop offset=".8" stop-color="#cfe2dc"/><stop offset="1" stop-color="#aab9b6"/></radialGradient>
+        <linearGradient id="hb-head" x1="0" x2="1"><stop offset="0" stop-color="#040201"/><stop offset="1" stop-color="#1a120d"/></linearGradient>
+        <radialGradient id="hb-burst" cx="1.1" cy=".5" r="1.1"><stop offset="0" stop-color="#e9a54a"/><stop offset=".55" stop-color="#a3501f"/><stop offset="1" stop-color="#2a0f06"/></radialGradient>
+      </defs>
+      <rect x="1980" y="0" width="600" height="260" fill="url(#hb-burst)"/>
+      <rect x="2050" y="50" width="120" height="160" rx="10" fill="#e8dbbd"/>
+      <rect x="2062" y="60" width="96" height="140" rx="6" fill="url(#g-brass-v)"/>
+      <path d="M-20 0H80v260H-20z" fill="url(#hb-head)"/>
+      <path d="M80 44L2000 22v216L80 216z" fill="url(#hb-board)" filter="url(#hb-grain)"/>
+      <path d="M80 44L2000 22v216L80 216z" fill="url(#hb-shade)"/>
+      <path d="M80 44L2000 22v216L80 216z" fill="url(#hb-lamp)"/>
+      <path d="M80 45L2000 23M80 215L2000 237" stroke="#eadcbd" stroke-width="4"/>
+      <g stroke="#57524b" stroke-width="8" stroke-linecap="round">
+        <line x1="225.9" y1="43.8" x2="225.9" y2="216.2"/><line x1="363.7" y1="42.2" x2="363.7" y2="217.8"/><line x1="493.7" y1="40.8" x2="493.7" y2="219.2"/><line x1="616.4" y1="39.4" x2="616.4" y2="220.6"/><line x1="732.2" y1="38.0" x2="732.2" y2="222.0"/><line x1="841.5" y1="36.8" x2="841.5" y2="223.2"/><line x1="944.7" y1="35.6" x2="944.7" y2="224.4"/><line x1="1042.1" y1="34.5" x2="1042.1" y2="225.5"/><line x1="1134.0" y1="33.4" x2="1134.0" y2="226.6"/><line x1="1220.8" y1="32.4" x2="1220.8" y2="227.6"/><line x1="1302.7" y1="31.5" x2="1302.7" y2="228.5"/><line x1="1380.0" y1="30.6" x2="1380.0" y2="229.4"/><line x1="1453.0" y1="29.8" x2="1453.0" y2="230.2"/><line x1="1521.8" y1="29.0" x2="1521.8" y2="231.0"/><line x1="1586.8" y1="28.2" x2="1586.8" y2="231.8"/><line x1="1648.2" y1="27.5" x2="1648.2" y2="232.5"/><line x1="1706.1" y1="26.9" x2="1706.1" y2="233.1"/><line x1="1760.8" y1="26.2" x2="1760.8" y2="233.8"/><line x1="1812.4" y1="25.7" x2="1812.4" y2="234.3"/><line x1="1861.1" y1="25.1" x2="1861.1" y2="234.9"/><line x1="1907.0" y1="24.6" x2="1907.0" y2="235.4"/><line x1="1950.4" y1="24.1" x2="1950.4" y2="235.9"/>
+      </g>
+      <g stroke="#f3efe6" stroke-width="2.4" stroke-linecap="round" transform="translate(-1.4 0)">
+        <line x1="225.9" y1="43.8" x2="225.9" y2="216.2"/><line x1="363.7" y1="42.2" x2="363.7" y2="217.8"/><line x1="493.7" y1="40.8" x2="493.7" y2="219.2"/><line x1="616.4" y1="39.4" x2="616.4" y2="220.6"/><line x1="732.2" y1="38.0" x2="732.2" y2="222.0"/><line x1="841.5" y1="36.8" x2="841.5" y2="223.2"/><line x1="944.7" y1="35.6" x2="944.7" y2="224.4"/><line x1="1042.1" y1="34.5" x2="1042.1" y2="225.5"/><line x1="1134.0" y1="33.4" x2="1134.0" y2="226.6"/><line x1="1220.8" y1="32.4" x2="1220.8" y2="227.6"/><line x1="1302.7" y1="31.5" x2="1302.7" y2="228.5"/><line x1="1380.0" y1="30.6" x2="1380.0" y2="229.4"/><line x1="1453.0" y1="29.8" x2="1453.0" y2="230.2"/><line x1="1521.8" y1="29.0" x2="1521.8" y2="231.0"/><line x1="1586.8" y1="28.2" x2="1586.8" y2="231.8"/><line x1="1648.2" y1="27.5" x2="1648.2" y2="232.5"/><line x1="1706.1" y1="26.9" x2="1706.1" y2="233.1"/><line x1="1760.8" y1="26.2" x2="1760.8" y2="233.8"/><line x1="1812.4" y1="25.7" x2="1812.4" y2="234.3"/><line x1="1861.1" y1="25.1" x2="1861.1" y2="234.9"/><line x1="1907.0" y1="24.6" x2="1907.0" y2="235.4"/><line x1="1950.4" y1="24.1" x2="1950.4" y2="235.9"/>
+      </g>
+      <g fill="url(#hb-pearl)">
+        <circle cx="428.7" cy="130" r="10"/><circle cx="674.3" cy="130" r="10"/><circle cx="893.1" cy="130" r="10"/><circle cx="1088.1" cy="130" r="10"/><circle cx="1554.3" cy="130" r="10"/><circle cx="1677.1" cy="130" r="10"/><circle cx="1786.6" cy="130" r="10"/><circle cx="1884.0" cy="130" r="10"/><circle cx="1341.3" cy="84" r="10"/><circle cx="1341.3" cy="176" r="10"/>
+      </g>
+      <g stroke="#c9c0b0" stroke-linecap="round">
+        <line x1="80" y1="62.0" x2="-10" y2="40.0" stroke-width="2.2"/><line x1="80" y1="89.2" x2="-10" y2="76.0" stroke-width="2.8"/><line x1="80" y1="116.4" x2="-10" y2="112.0" stroke-width="3.6"/><line x1="80" y1="143.6" x2="-10" y2="148.0" stroke-width="4.6"/><line x1="80" y1="170.8" x2="-10" y2="184.0" stroke-width="5.6"/><line x1="80" y1="198.0" x2="-10" y2="220.0" stroke-width="6.8"/>
+      </g>
+      <rect x="70" y="38" width="13" height="184" rx="2" fill="#efe5cf"/>
+      <rect x="81" y="40" width="3" height="180" fill="#000" opacity=".25"/>
+    </svg>
+    <svg class="band-strings" id="band-strings" viewBox="0 0 2560 260" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+      <g class="str" data-ax="80" data-ay="62.0" data-bx="2560" data-by="45.0" data-f="293.66" data-w="2.2"><path class="str-sh" d="M80 62.0 L2560 45.0" transform="translate(4 7)" stroke-width="3.2"/><path class="str-core" d="M80 62.0 L2560 45.0" stroke-width="2.2"/><path class="str-hi" d="M80 62.0 L2560 45.0" transform="translate(0 -0.48)" stroke-width="0.70"/></g>
+      <g class="str" data-ax="80" data-ay="89.2" data-bx="2560" data-by="79.0" data-f="220.0" data-w="2.8"><path class="str-sh" d="M80 89.2 L2560 79.0" transform="translate(4 7)" stroke-width="3.8"/><path class="str-core" d="M80 89.2 L2560 79.0" stroke-width="2.8"/><path class="str-hi" d="M80 89.2 L2560 79.0" transform="translate(0 -0.62)" stroke-width="0.90"/></g>
+      <g class="str" data-ax="80" data-ay="116.4" data-bx="2560" data-by="113.0" data-f="185.0" data-w="3.6"><path class="str-sh" d="M80 116.4 L2560 113.0" transform="translate(4 7)" stroke-width="4.6"/><path class="str-core" d="M80 116.4 L2560 113.0" stroke-width="3.6"/><path class="str-hi" d="M80 116.4 L2560 113.0" transform="translate(0 -0.79)" stroke-width="1.15"/></g>
+      <g class="str" data-ax="80" data-ay="143.6" data-bx="2560" data-by="147.0" data-f="146.83" data-w="4.6" data-wound="1"><path class="str-sh" d="M80 143.6 L2560 147.0" transform="translate(4 7)" stroke-width="5.6"/><path class="str-core" d="M80 143.6 L2560 147.0" stroke-width="4.6"/><path class="str-wind" d="M80 143.6 L2560 147.0" stroke-width="4.6"/><path class="str-hi" d="M80 143.6 L2560 147.0" transform="translate(0 -1.01)" stroke-width="1.47"/></g>
+      <g class="str" data-ax="80" data-ay="170.8" data-bx="2560" data-by="181.0" data-f="110.0" data-w="5.6" data-wound="1"><path class="str-sh" d="M80 170.8 L2560 181.0" transform="translate(4 7)" stroke-width="6.6"/><path class="str-core" d="M80 170.8 L2560 181.0" stroke-width="5.6"/><path class="str-wind" d="M80 170.8 L2560 181.0" stroke-width="5.6"/><path class="str-hi" d="M80 170.8 L2560 181.0" transform="translate(0 -1.23)" stroke-width="1.79"/></g>
+      <g class="str" data-ax="80" data-ay="198.0" data-bx="2560" data-by="215.0" data-f="73.42" data-w="6.8" data-wound="1"><path class="str-sh" d="M80 198.0 L2560 215.0" transform="translate(4 7)" stroke-width="7.8"/><path class="str-core" d="M80 198.0 L2560 215.0" stroke-width="6.8"/><path class="str-wind" d="M80 198.0 L2560 215.0" stroke-width="6.8"/><path class="str-hi" d="M80 198.0 L2560 215.0" transform="translate(0 -1.50)" stroke-width="2.18"/></g>
+    </svg>
+  </div>
+  <div class="rosette-band" aria-hidden="true"></div>
+</section>
+
+<!-- ================= DIAGNOSTIC ================= -->
+<section class="sec diag" id="diagnostic" aria-labelledby="diag-title">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span>01</span>Diagnostic express</p>
+      <h2 id="diag-title">Dites-nous où <em>ça coince</em>.</h2>
+      <p class="sec-lead">Touchez la partie de la guitare qui vous inquiète&nbsp;: vous saurez ce que c’est, combien de temps ça prend et à partir de combien. Le vrai diagnostic se fait à l’atelier — et il est offert.</p>
+    </header>
+
+    <div class="diag-grid">
+      <div class="diag-figure" id="diag-figure">
+        <span class="mat-ruler" aria-hidden="true"></span>
+        <p class="mat-label" aria-hidden="true">Établi n°&nbsp;2 · échelle 1:4</p>
+        <svg class="leaders" id="leaders" viewBox="0 0 740 1000" aria-hidden="true">
+          <g data-lead="mecaniques"><line x1="156" y1="96" x2="268" y2="96"/><circle cx="276" cy="96" r="3.5"/></g>
+          <g data-lead="frettes"><line x1="156" y1="500" x2="334" y2="500"/><circle cx="342" cy="500" r="3.5"/></g>
+          <g data-lead="caisse"><line x1="156" y1="900" x2="222" y2="900"/><circle cx="230" cy="900" r="3.5"/></g>
+          <g data-lead="manche"><line x1="584" y1="300" x2="404" y2="300"/><circle cx="396" cy="300" r="3.5"/></g>
+          <g data-lead="electronique"><line x1="584" y1="614" x2="416" y2="614"/><circle cx="408" cy="614" r="3.5"/></g>
+          <g data-lead="chevalet"><line x1="584" y1="738" x2="420" y2="738"/><circle cx="412" cy="738" r="3.5"/></g>
+        </svg>
+
+        <div class="guitar-box" id="guitar-box">
+          <!-- Calque 1 : le dessin (statique) -->
+          <svg class="g-art" viewBox="0 0 400 1000" aria-hidden="true">
+            <defs>
+              <radialGradient id="g-burst" cx=".5" cy=".6" r=".62">
+                <stop offset="0" stop-color="#f6c66c"/><stop offset=".34" stop-color="#e09a40"/><stop offset=".58" stop-color="#ad5824"/><stop offset=".78" stop-color="#5e2410"/><stop offset=".92" stop-color="#2a0f06"/><stop offset="1" stop-color="#160803"/>
+              </radialGradient>
+              <linearGradient id="g-ebony" x1="0" x2="1"><stop offset="0" stop-color="#090605"/><stop offset=".5" stop-color="#211812"/><stop offset="1" stop-color="#090605"/></linearGradient>
+              <linearGradient id="g-board" x1="0" x2="1"><stop offset="0" stop-color="#1f110a"/><stop offset=".5" stop-color="#3d2316"/><stop offset="1" stop-color="#1f110a"/></linearGradient>
+              <linearGradient id="g-nickel" gradientUnits="userSpaceOnUse" x1="166" y1="0" x2="234" y2="0"><stop offset="0" stop-color="#8d887f"/><stop offset=".5" stop-color="#f6f3ec"/><stop offset="1" stop-color="#8d887f"/></linearGradient>
+              <radialGradient id="g-pearl" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#fffaf0"/><stop offset=".5" stop-color="#ebe1ee"/><stop offset="1" stop-color="#bccbc8"/></radialGradient>
+              <radialGradient id="g-knob" cx=".42" cy=".36" r=".7"><stop offset="0" stop-color="#ffb35c"/><stop offset=".5" stop-color="#a24d14"/><stop offset="1" stop-color="#2e1205"/></radialGradient>
+              <linearGradient id="g-gloss" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff8ea" stop-opacity=".26"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+              <clipPath id="clip-body"><path id="body-shape" d="M236 578C246 576 258 540 272 512C284 488 312 478 332 492C352 506 364 548 366 600C368 650 340 690 338 726C336 760 378 800 378 862C378 930 300 986 200 986C100 986 22 930 22 862C22 800 64 760 62 726C60 690 32 650 34 600C36 548 48 506 68 492C88 478 116 488 128 512C142 540 154 576 164 578Z"/></clipPath>
+              <clipPath id="clip-head"><path id="head-shape" d="M168 176C162 140 146 90 138 48Q135 28 152 26Q176 22 194 18Q200 16 206 18Q224 22 248 26Q265 28 262 48C254 90 238 140 232 176Z"/></clipPath>
+              <filter id="f-flame" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+                <feTurbulence type="fractalNoise" baseFrequency="0.011 0.085" numOctaves="3" seed="11" result="n"/>
+                <feColorMatrix in="n" type="matrix" values="1.5 0 0 0 -.25  1.5 0 0 0 -.25  1.5 0 0 0 -.25  0 0 0 0 1" result="g"/>
+                <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+                <feComposite in="b" in2="SourceGraphic" operator="in"/>
+              </filter>
+              <filter id="f-rose" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+                <feTurbulence type="fractalNoise" baseFrequency="0.3 0.006" numOctaves="2" seed="4" result="n"/>
+                <feColorMatrix in="n" type="matrix" values="1.6 0 0 0 -.3  1.6 0 0 0 -.3  1.6 0 0 0 -.3  0 0 0 0 1" result="g"/>
+                <feBlend in="g" in2="SourceGraphic" mode="soft-light" result="b"/>
+                <feComposite in="b" in2="SourceGraphic" operator="in"/>
+              </filter>
+              <filter id="f-shadow" x="-20%" y="-10%" width="140%" height="130%"><feGaussianBlur stdDeviation="9"/></filter>
+            </defs>
+
+            <!-- ombre portée -->
+            <g transform="translate(10 16)" opacity=".6" filter="url(#f-shadow)">
+              <use href="#body-shape" fill="#000"/>
+              <use href="#head-shape" fill="#000"/>
+              <path d="M166 170h68v420h-68z" fill="#000"/>
+            </g>
+
+            <!-- caisse -->
+            <use href="#body-shape" fill="url(#g-burst)" filter="url(#f-flame)"/>
+            <g clip-path="url(#clip-body)" fill="none">
+              <use href="#body-shape" stroke="#120a06" stroke-width="14"/>
+              <use href="#body-shape" stroke="#efe1c2" stroke-width="10"/>
+              <ellipse cx="96" cy="720" rx="20" ry="190" fill="url(#g-gloss)" transform="rotate(-9 96 720)" opacity=".9"/>
+              <ellipse cx="318" cy="560" rx="10" ry="60" fill="url(#g-gloss)" transform="rotate(30 318 560)" opacity=".6"/>
+            </g>
+            <use href="#body-shape" fill="none" stroke="#000" stroke-opacity=".7" stroke-width="1.2"/>
+
+            <!-- ouïes en f -->
+            <g fill="#0e0604" stroke="#0e0604" stroke-linecap="round">
+              <path d="M126 640C140 700 82 770 96 828" fill="none" stroke-width="6.5"/>
+              <circle cx="126" cy="640" r="6.5"/><circle cx="96" cy="828" r="6.5"/>
+              <path d="M103.5 732L118.5 737.5" stroke-width="2"/>
+              <path d="M274 640C260 700 318 770 304 828" fill="none" stroke-width="6.5"/>
+              <circle cx="274" cy="640" r="6.5"/><circle cx="304" cy="828" r="6.5"/>
+              <path d="M296.5 732L281.5 737.5" stroke-width="2"/>
+            </g>
+
+            <!-- manche / touche -->
+            <path d="M172 174L228 174L234 590L166 590Z" fill="url(#g-board)" filter="url(#f-rose)"/>
+            <path d="M172 174L166 590M228 174L234 590M166 589.5H234" stroke="#efe1c2" stroke-width="1.8" fill="none"/>
+            <g class="frets" stroke="url(#g-nickel)" stroke-width="2.3" stroke-linecap="round">
+              <line x1="172.8" y1="203.8" x2="227.2" y2="203.8"/><line x1="172.3" y1="233.8" x2="227.7" y2="233.8"/><line x1="171.9" y1="262.1" x2="228.1" y2="262.1"/><line x1="171.5" y1="288.8" x2="228.5" y2="288.8"/><line x1="171.2" y1="314.0" x2="228.8" y2="314.0"/><line x1="170.8" y1="337.8" x2="229.2" y2="337.8"/><line x1="170.5" y1="360.2" x2="229.5" y2="360.2"/><line x1="170.2" y1="381.4" x2="229.8" y2="381.4"/><line x1="169.9" y1="401.5" x2="230.1" y2="401.5"/><line x1="169.6" y1="420.3" x2="230.4" y2="420.3"/><line x1="169.4" y1="438.2" x2="230.6" y2="438.2"/><line x1="169.1" y1="455.0" x2="230.9" y2="455.0"/><line x1="168.9" y1="470.9" x2="231.1" y2="470.9"/><line x1="168.7" y1="485.9" x2="231.3" y2="485.9"/><line x1="168.5" y1="500.0" x2="231.5" y2="500.0"/><line x1="168.3" y1="513.4" x2="231.7" y2="513.4"/><line x1="168.1" y1="526.0" x2="231.9" y2="526.0"/><line x1="168.0" y1="537.9" x2="232.0" y2="537.9"/><line x1="167.8" y1="549.1" x2="232.2" y2="549.1"/><line x1="167.6" y1="559.7" x2="232.4" y2="559.7"/><line x1="167.5" y1="569.7" x2="232.5" y2="569.7"/><line x1="167.4" y1="579.2" x2="232.6" y2="579.2"/>
+            </g>
+            <g fill="url(#g-pearl)">
+              <circle cx="200" cy="247.9" r="3.4"/><circle cx="200" cy="301.4" r="3.4"/><circle cx="200" cy="349.0" r="3.4"/><circle cx="200" cy="391.4" r="3.4"/><circle cx="200" cy="493.0" r="3.4"/><circle cx="200" cy="519.7" r="3.4"/><circle cx="200" cy="543.5" r="3.4"/><circle cx="200" cy="564.7" r="3.4"/><circle cx="190.5" cy="446.6" r="3.4"/><circle cx="209.5" cy="446.6" r="3.4"/>
+            </g>
+
+            <!-- tête -->
+            <use href="#head-shape" fill="url(#g-ebony)"/>
+            <g clip-path="url(#clip-head)"><use href="#head-shape" fill="none" stroke="#efe1c2" stroke-width="4"/></g>
+            <g transform="translate(200 74)" fill="none" stroke="url(#g-brass)">
+              <circle r="10" stroke-width="1.8"/><circle r="6" stroke-width=".9" stroke-dasharray="1.2 1.2"/>
+              <path d="M-3 -15V15M3 -15V15" stroke-width=".7"/>
+            </g>
+            <path d="M190 140Q200 134 210 140L214 162Q200 168 186 162Z" fill="#0d0907" stroke="url(#g-brass)" stroke-width="1.5"/>
+            <circle cx="200" cy="141.5" r="1.3" fill="#ecd18a"/><circle cx="200" cy="160.5" r="1.3" fill="#ecd18a"/>
+            <!-- mécaniques -->
+            <g fill="url(#g-brass)">
+              <rect x="112" y="55.8" width="30" height="4.4"/><rect x="112" y="93.8" width="38" height="4.4"/><rect x="112" y="131.8" width="47" height="4.4"/>
+              <rect x="258" y="55.8" width="30" height="4.4"/><rect x="250" y="93.8" width="38" height="4.4"/><rect x="241" y="131.8" width="47" height="4.4"/>
+              <ellipse cx="104" cy="58" rx="12" ry="8.5"/><ellipse cx="104" cy="96" rx="12" ry="8.5"/><ellipse cx="104" cy="134" rx="12" ry="8.5"/>
+              <ellipse cx="296" cy="58" rx="12" ry="8.5"/><ellipse cx="296" cy="96" rx="12" ry="8.5"/><ellipse cx="296" cy="134" rx="12" ry="8.5"/>
+              <circle cx="153" cy="58" r="5.4"/><circle cx="161" cy="96" r="5.4"/><circle cx="169" cy="134" r="5.4"/>
+              <circle cx="247" cy="58" r="5.4"/><circle cx="239" cy="96" r="5.4"/><circle cx="231" cy="134" r="5.4"/>
+            </g>
+            <g fill="#fff6dc" opacity=".55">
+              <ellipse cx="100" cy="55" rx="5" ry="2.6"/><ellipse cx="100" cy="93" rx="5" ry="2.6"/><ellipse cx="100" cy="131" rx="5" ry="2.6"/>
+              <ellipse cx="292" cy="55" rx="5" ry="2.6"/><ellipse cx="292" cy="93" rx="5" ry="2.6"/><ellipse cx="292" cy="131" rx="5" ry="2.6"/>
+            </g>
+            <g fill="#3a2810"><circle cx="153" cy="58" r="2.4"/><circle cx="161" cy="96" r="2.4"/><circle cx="169" cy="134" r="2.4"/><circle cx="247" cy="58" r="2.4"/><circle cx="239" cy="96" r="2.4"/><circle cx="231" cy="134" r="2.4"/></g>
+            <g stroke="#cfc6b6" stroke-linecap="round">
+              <line x1="177" y1="172" x2="169" y2="134" stroke-width="1.9"/><line x1="186.2" y1="172" x2="161" y2="96" stroke-width="1.6"/><line x1="195.4" y1="172" x2="153" y2="58" stroke-width="1.35"/><line x1="204.6" y1="172" x2="247" y2="58" stroke-width="1.1"/><line x1="213.8" y1="172" x2="239" y2="96" stroke-width="0.85"/><line x1="223" y1="172" x2="231" y2="134" stroke-width="0.7"/>
+            </g>
+            <rect x="169" y="167" width="62" height="8" rx="1.5" fill="#efe5cf"/>
+            <rect x="169" y="174" width="62" height="1.5" fill="#000" opacity=".3"/>
+
+            <!-- micros -->
+            <rect x="157" y="591" width="86" height="48" rx="7" fill="#e6d8b9" stroke="#2a1a0c" stroke-width=".8"/>
+            <rect x="164" y="596" width="72" height="38" rx="4" fill="url(#g-brass-v)"/>
+            <rect x="157" y="663" width="86" height="48" rx="7" fill="#e6d8b9" stroke="#2a1a0c" stroke-width=".8"/>
+            <rect x="164" y="668" width="72" height="38" rx="4" fill="url(#g-brass-v)"/>
+            <g fill="#8a6a2a" stroke="#f6e3a8" stroke-width=".5">
+              <circle cx="174.7" cy="606" r="2.3"/><circle cx="184.8" cy="606" r="2.3"/><circle cx="194.9" cy="606" r="2.3"/><circle cx="205.1" cy="606" r="2.3"/><circle cx="215.2" cy="606" r="2.3"/><circle cx="225.3" cy="606" r="2.3"/>
+              <circle cx="174.3" cy="678" r="2.3"/><circle cx="184.6" cy="678" r="2.3"/><circle cx="194.9" cy="678" r="2.3"/><circle cx="205.1" cy="678" r="2.3"/><circle cx="215.4" cy="678" r="2.3"/><circle cx="225.7" cy="678" r="2.3"/>
+            </g>
+            <g fill="#8a7a5a"><circle cx="161.5" cy="595.5" r="1.5"/><circle cx="238.5" cy="595.5" r="1.5"/><circle cx="161.5" cy="634.5" r="1.5"/><circle cx="238.5" cy="634.5" r="1.5"/><circle cx="161.5" cy="667.5" r="1.5"/><circle cx="238.5" cy="667.5" r="1.5"/><circle cx="161.5" cy="706.5" r="1.5"/><circle cx="238.5" cy="706.5" r="1.5"/></g>
+
+            <!-- chevalet & cordier -->
+            <circle cx="157" cy="738" r="6" fill="url(#g-brass)"/><circle cx="243" cy="738" r="6" fill="url(#g-brass)"/>
+            <rect x="161" y="731.5" width="78" height="13" rx="3" fill="url(#g-brass-v)"/>
+            <g fill="#f6e3a6" stroke="#7d5d20" stroke-width=".5">
+              <rect x="170.8" y="733" width="6.4" height="10" rx="1"/><rect x="181.2" y="733" width="6.4" height="10" rx="1"/><rect x="191.6" y="733" width="6.4" height="10" rx="1"/><rect x="202.0" y="733" width="6.4" height="10" rx="1"/><rect x="212.4" y="733" width="6.4" height="10" rx="1"/><rect x="222.8" y="733" width="6.4" height="10" rx="1"/>
+            </g>
+            <g stroke="#cfc6b6" stroke-linecap="round">
+              <line x1="174" y1="738" x2="175" y2="794" stroke-width="1.9"/><line x1="184.4" y1="738" x2="185" y2="794" stroke-width="1.6"/><line x1="194.8" y1="738" x2="195.2" y2="794" stroke-width="1.35"/><line x1="205.2" y1="738" x2="204.8" y2="794" stroke-width="1.1"/><line x1="215.6" y1="738" x2="215" y2="794" stroke-width="0.85"/><line x1="226" y1="738" x2="225" y2="794" stroke-width="0.7"/>
+            </g>
+            <circle cx="157" cy="794" r="7" fill="url(#g-brass)"/><circle cx="243" cy="794" r="7" fill="url(#g-brass)"/>
+            <rect x="160" y="785" width="80" height="18" rx="9" fill="url(#g-brass-v)"/>
+            <g fill="#2a1a0a"><circle cx="175" cy="794" r="1.7"/><circle cx="185" cy="794" r="1.7"/><circle cx="195.2" cy="794" r="1.7"/><circle cx="204.8" cy="794" r="1.7"/><circle cx="215" cy="794" r="1.7"/><circle cx="225" cy="794" r="1.7"/></g>
+
+            <!-- boutons, sélecteur, jack -->
+            <g>
+              <circle cx="266" cy="858" r="13" fill="url(#g-knob)"/><circle cx="266" cy="858" r="8" fill="url(#g-brass)"/><path d="M266 858V851" stroke="#3a2008" stroke-width="1.4"/>
+              <circle cx="304" cy="876" r="13" fill="url(#g-knob)"/><circle cx="304" cy="876" r="8" fill="url(#g-brass)"/><path d="M304 876l5-5" stroke="#3a2008" stroke-width="1.4"/>
+              <circle cx="270" cy="904" r="13" fill="url(#g-knob)"/><circle cx="270" cy="904" r="8" fill="url(#g-brass)"/><path d="M270 904l-5-5" stroke="#3a2008" stroke-width="1.4"/>
+              <circle cx="308" cy="922" r="13" fill="url(#g-knob)"/><circle cx="308" cy="922" r="8" fill="url(#g-brass)"/><path d="M308 922V915" stroke="#3a2008" stroke-width="1.4"/>
+            </g>
+            <circle cx="318" cy="574" r="10" fill="#e6d8b9" opacity=".95"/><circle cx="318" cy="574" r="6" fill="url(#g-brass)"/><circle cx="321" cy="569" r="3.4" fill="#f5ead2"/>
+            <circle cx="344" cy="872" r="7.5" fill="url(#g-brass)"/><circle cx="344" cy="872" r="3.4" fill="#140b05"/>
+            <ellipse cx="200" cy="982" rx="6" ry="3.5" fill="url(#g-brass)"/>
+          </svg>
+
+          <div class="g-spot" aria-hidden="true"></div>
+
+          <!-- Calque 2 : zones interactives -->
+          <svg class="g-zones" id="g-zones" viewBox="0 0 400 1000" aria-hidden="true">
+            <g class="z" data-zone="caisse">
+              <use class="z-hit" href="#body-shape"/>
+              <g class="z-hl">
+                <use href="#body-shape"/>
+                <path d="M126 640C140 700 82 770 96 828M274 640C260 700 318 770 304 828" fill="none"/>
+              </g>
+            </g>
+            <g class="z" data-zone="mecaniques">
+              <path class="z-hit" d="M86 10H314V166H86Z"/>
+              <g class="z-hl">
+                <use href="#head-shape"/>
+                <ellipse cx="104" cy="58" rx="12" ry="8.5"/><ellipse cx="104" cy="96" rx="12" ry="8.5"/><ellipse cx="104" cy="134" rx="12" ry="8.5"/>
+                <ellipse cx="296" cy="58" rx="12" ry="8.5"/><ellipse cx="296" cy="96" rx="12" ry="8.5"/><ellipse cx="296" cy="134" rx="12" ry="8.5"/>
+              </g>
+            </g>
+            <g class="z" data-zone="manche">
+              <path class="z-hit" d="M154 166H246V420H154Z"/>
+              <g class="z-hl">
+                <path d="M169 167L231 167L234 590L166 590Z"/>
+                <path d="M190 140Q200 134 210 140L214 162Q200 168 186 162Z"/>
+              </g>
+            </g>
+            <g class="z" data-zone="frettes">
+              <path class="z-hit" d="M152 420H248V589H152Z"/>
+              <g class="z-hl" fill="none">
+                <line x1="172.8" y1="203.8" x2="227.2" y2="203.8"/><line x1="172.3" y1="233.8" x2="227.7" y2="233.8"/><line x1="171.9" y1="262.1" x2="228.1" y2="262.1"/><line x1="171.5" y1="288.8" x2="228.5" y2="288.8"/><line x1="171.2" y1="314.0" x2="228.8" y2="314.0"/><line x1="170.8" y1="337.8" x2="229.2" y2="337.8"/><line x1="170.5" y1="360.2" x2="229.5" y2="360.2"/><line x1="170.2" y1="381.4" x2="229.8" y2="381.4"/><line x1="169.9" y1="401.5" x2="230.1" y2="401.5"/><line x1="169.6" y1="420.3" x2="230.4" y2="420.3"/><line x1="169.4" y1="438.2" x2="230.6" y2="438.2"/><line x1="169.1" y1="455.0" x2="230.9" y2="455.0"/><line x1="168.9" y1="470.9" x2="231.1" y2="470.9"/><line x1="168.7" y1="485.9" x2="231.3" y2="485.9"/><line x1="168.5" y1="500.0" x2="231.5" y2="500.0"/><line x1="168.3" y1="513.4" x2="231.7" y2="513.4"/><line x1="168.1" y1="526.0" x2="231.9" y2="526.0"/><line x1="168.0" y1="537.9" x2="232.0" y2="537.9"/><line x1="167.8" y1="549.1" x2="232.2" y2="549.1"/><line x1="167.6" y1="559.7" x2="232.4" y2="559.7"/><line x1="167.5" y1="569.7" x2="232.5" y2="569.7"/><line x1="167.4" y1="579.2" x2="232.6" y2="579.2"/>
+              </g>
+            </g>
+            <g class="z" data-zone="electronique">
+              <path class="z-hit" d="M150 589H250V716H150Z"/>
+              <circle class="z-hit" cx="318" cy="574" r="22"/>
+              <circle class="z-hit" cx="290" cy="890" r="52"/>
+              <circle class="z-hit" cx="344" cy="872" r="16"/>
+              <g class="z-hl">
+                <rect x="157" y="591" width="86" height="48" rx="7"/><rect x="157" y="663" width="86" height="48" rx="7"/>
+                <circle cx="266" cy="858" r="13"/><circle cx="304" cy="876" r="13"/><circle cx="270" cy="904" r="13"/><circle cx="308" cy="922" r="13"/>
+                <circle cx="318" cy="574" r="10"/><circle cx="344" cy="872" r="7.5"/>
+              </g>
+            </g>
+            <g class="z" data-zone="chevalet">
+              <path class="z-hit" d="M144 719H256V757H144ZM142 776H258V814H142Z"/>
+              <g class="z-hl">
+                <rect x="151" y="729.5" width="98" height="17" rx="6"/>
+                <rect x="150" y="785" width="100" height="18" rx="9"/>
+              </g>
+            </g>
+          </svg>
+
+          <!-- Calque 3 : cordes (animées) -->
+          <svg class="g-strings" id="g-strings" viewBox="0 0 400 1000" aria-hidden="true">
+            <g class="str" data-ax="177" data-ay="172" data-bx="174" data-by="738" data-f="82.41" data-w="1.9" data-wound="1"><path class="str-sh" d="M177 172 L174 738" transform="translate(1.6 2.6)" stroke-width="2.3"/><path class="str-core" d="M177 172 L174 738" stroke-width="1.9"/><path class="str-wind" d="M177 172 L174 738" stroke-width="1.9"/><path class="str-hi" d="M177 172 L174 738" transform="translate(-0.42 0)" stroke-width="0.66"/></g>
+            <g class="str" data-ax="186.2" data-ay="172" data-bx="184.4" data-by="738" data-f="110.0" data-w="1.6" data-wound="1"><path class="str-sh" d="M186.2 172 L184.4 738" transform="translate(1.6 2.6)" stroke-width="2.0"/><path class="str-core" d="M186.2 172 L184.4 738" stroke-width="1.6"/><path class="str-wind" d="M186.2 172 L184.4 738" stroke-width="1.6"/><path class="str-hi" d="M186.2 172 L184.4 738" transform="translate(-0.35 0)" stroke-width="0.56"/></g>
+            <g class="str" data-ax="195.4" data-ay="172" data-bx="194.8" data-by="738" data-f="146.83" data-w="1.35" data-wound="1"><path class="str-sh" d="M195.4 172 L194.8 738" transform="translate(1.6 2.6)" stroke-width="1.75"/><path class="str-core" d="M195.4 172 L194.8 738" stroke-width="1.35"/><path class="str-wind" d="M195.4 172 L194.8 738" stroke-width="1.35"/><path class="str-hi" d="M195.4 172 L194.8 738" transform="translate(-0.30 0)" stroke-width="0.47"/></g>
+            <g class="str" data-ax="204.6" data-ay="172" data-bx="205.2" data-by="738" data-f="196.0" data-w="1.1"><path class="str-sh" d="M204.6 172 L205.2 738" transform="translate(1.6 2.6)" stroke-width="1.5"/><path class="str-core" d="M204.6 172 L205.2 738" stroke-width="1.1"/><path class="str-hi" d="M204.6 172 L205.2 738" transform="translate(-0.24 0)" stroke-width="0.39"/></g>
+            <g class="str" data-ax="213.8" data-ay="172" data-bx="215.6" data-by="738" data-f="246.94" data-w="0.85"><path class="str-sh" d="M213.8 172 L215.6 738" transform="translate(1.6 2.6)" stroke-width="1.25"/><path class="str-core" d="M213.8 172 L215.6 738" stroke-width="0.85"/><path class="str-hi" d="M213.8 172 L215.6 738" transform="translate(-0.19 0)" stroke-width="0.30"/></g>
+            <g class="str" data-ax="223" data-ay="172" data-bx="226" data-by="738" data-f="329.63" data-w="0.7"><path class="str-sh" d="M223 172 L226 738" transform="translate(1.6 2.6)" stroke-width="1.1"/><path class="str-core" d="M223 172 L226 738" stroke-width="0.7"/><path class="str-hi" d="M223 172 L226 738" transform="translate(-0.15 0)" stroke-width="0.24"/></g>
+          </svg>
+        </div>
+
+        <ol class="zone-list" aria-label="Zones de la guitare">
+          <li class="zl zl-l" style="--y:9.6;--lx:14"><button type="button" data-zone-btn="mecaniques" aria-pressed="false" aria-controls="diag-panel"><span class="zl-num">01</span><span class="zl-name">Mécaniques</span></button></li>
+          <li class="zl zl-r" style="--y:30;--lx:16"><button type="button" data-zone-btn="manche" aria-pressed="false" aria-controls="diag-panel"><span class="zl-num">02</span><span class="zl-name">Manche</span></button></li>
+          <li class="zl zl-l" style="--y:50;--lx:16"><button type="button" data-zone-btn="frettes" aria-pressed="false" aria-controls="diag-panel"><span class="zl-num">03</span><span class="zl-name">Frettes</span></button></li>
+          <li class="zl zl-r" style="--y:61.4;--lx:14"><button type="button" data-zone-btn="electronique" aria-pressed="false" aria-controls="diag-panel"><span class="zl-num">04</span><span class="zl-name">Électronique</span></button></li>
+          <li class="zl zl-r" style="--y:73.8;--lx:14"><button type="button" data-zone-btn="chevalet" aria-pressed="false" aria-controls="diag-panel"><span class="zl-num">05</span><span class="zl-name">Chevalet</span></button></li>
+          <li class="zl zl-l" style="--y:90;--lx:6"><button type="button" data-zone-btn="caisse" aria-pressed="false" aria-controls="diag-panel"><span class="zl-num">06</span><span class="zl-name">Caisse</span></button></li>
+        </ol>
+      </div>
+
+      <div class="diag-panel" id="diag-panel" tabindex="-1" aria-label="Résultat du diagnostic">
+        <div class="dp-body" id="diag-body">
+          <div class="dp-empty">
+            <p class="dp-empty-quote">« Elle frise, elle grésille, elle se désaccorde… »</p>
+            <p>Choisissez une zone, sur le dessin ou dans les étiquettes numérotées&nbsp;: mécaniques, manche, frettes, électronique, chevalet ou caisse. On vous dit ce qui se passe, ce qu’on fait, le délai et le prix de départ.</p>
+            <ul class="dp-tips">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v3.5c0 3.5-2.5 6-6 6s-5-2-6.5-4.5L4 13.5a1.4 1.4 0 0 1 2.2-1.6L9 14"/></svg><span><b>Au doigt ou à la souris</b>, directement sur la guitare.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/></svg><span><b>Au clavier</b>&nbsp;: Tab jusqu’aux étiquettes numérotées, puis Entrée.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 3v18M12 3v18M17 3v18" opacity=".5"/><path d="M12 3c2.2 4 2.2 14 0 18"/></svg><span><b>Effleurez les cordes</b>&nbsp;: elles vibrent. Activez le son, elles chantent.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="sr-only" id="diag-live" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- ================= CARTE ================= -->
+<section class="sec carte" id="carte" aria-labelledby="carte-title">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span>02</span>La carte de l’atelier</p>
+      <h2 id="carte-title">Des prix clairs, <em>avant</em> de toucher à quoi que ce soit.</h2>
+      <p class="sec-lead">Tarifs de main-d’œuvre TTC, à partir de, fournitures en sus sauf mention. Au-delà de 100&nbsp;€, vous recevez un devis écrit et rien n’est entrepris sans votre accord.</p>
+    </header>
+    <div class="carte-grid">
+      <article class="carte-col reveal">
+        <h3><span>I</span>Réglages</h3>
+        <ul class="menu-list">
+          <li><div class="ml-row"><span class="ml-name">Réglage complet guitare</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>55&nbsp;€</span></div><p class="ml-desc">Courbure du manche, hauteur des cordes, octaves, sillet, nettoyage, cordes neuves posées.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Réglage complet basse</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>60&nbsp;€</span></div><p class="ml-desc">4, 5 ou 6 cordes, frettée ou fretless.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Cordes &amp; nettoyage de touche</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>20&nbsp;€</span></div><p class="ml-desc">Hors cordes. Touche nourrie, frettes lustrées.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Sillet en os sur mesure</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>70&nbsp;€</span></div><p class="ml-desc">Taillé et ajusté à la main, fentes calibrées pour vos tirants.</p></li>
+        </ul>
+      </article>
+      <article class="carte-col reveal">
+        <h3><span>II</span>Frettes</h3>
+        <ul class="menu-list">
+          <li><div class="ml-row"><span class="ml-name">Dressage des frettes</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>120&nbsp;€</span></div><p class="ml-desc">Nivelage, recouronnement et polissage miroir, réglage complet inclus.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Refrettage complet maillechort</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>320&nbsp;€</span></div><p class="ml-desc">Fournitures comprises. Touche érable vernie&nbsp;: sur devis.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Refrettage complet inox</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>390&nbsp;€</span></div><p class="ml-desc">Plus dur, plus durable, plus glissant sous les doigts.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Remplacement ponctuel</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>30&nbsp;€</span></div><p class="ml-desc">Par frette, quand seules quelques-unes sont usées.</p></li>
+        </ul>
+      </article>
+      <article class="carte-col reveal">
+        <h3><span>III</span>Électronique</h3>
+        <ul class="menu-list">
+          <li><div class="ml-row"><span class="ml-name">Diagnostic &amp; nettoyage</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>35&nbsp;€</span></div><p class="ml-desc">Potentiomètres, sélecteur, jack, soudures contrôlées au multimètre.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Pose d’un micro</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>45&nbsp;€</span></div><p class="ml-desc">Hauteur réglée à l’oreille, sur l’ampli à lampes de l’atelier.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Câblage complet &amp; blindage</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>110&nbsp;€</span></div><p class="ml-desc">Câblage vintage, coupe-bobine, sélecteurs spéciaux&nbsp;: on en parle.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Micro ou préampli sur folk</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>90&nbsp;€</span></div><p class="ml-desc">Piezo sous sillet, capteur de table, jack sangle.</p></li>
+        </ul>
+      </article>
+      <article class="carte-col reveal">
+        <h3><span>IV</span>Casse &amp; bois</h3>
+        <ul class="menu-list">
+          <li><div class="ml-row"><span class="ml-name">Retouche de vernis</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>60&nbsp;€</span></div><p class="ml-desc">Éclats et coups, nitro ou polyuréthane, fondue dans la finition.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Fissure de table ou de fond</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>90&nbsp;€</span></div><p class="ml-desc">Recollage et taquets intérieurs, hygrométrie contrôlée.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Recollage de chevalet</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>130&nbsp;€</span></div><p class="ml-desc">Folk et classique, à la colle chaude, comme à l’origine.</p></li>
+          <li><div class="ml-row"><span class="ml-name">Tête cassée</span><span class="ml-dots"></span><span class="ml-price"><small>dès</small>180&nbsp;€</span></div><p class="ml-desc">Recollage avec renfort, retouche de vernis sur devis.</p></li>
+        </ul>
+      </article>
+    </div>
+    <div class="carte-foot reveal">
+      <p><strong>Pas sûr de ce qu’il lui faut&nbsp;?</strong> Passez le samedi entre 10&nbsp;h et 12&nbsp;h&nbsp;: on regarde ensemble, gratuitement, et on vous dit franchement ce qui vaut le coup.</p>
+      <a class="btn btn-ghost" href="#depot">Réserver un dépôt</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ATELIER ================= -->
+<section class="sec atelier" id="atelier" aria-labelledby="atelier-title">
+  <div class="wrap atelier-grid">
+    <div class="atelier-text reveal">
+      <p class="eyebrow"><span>03</span>L’atelier</p>
+      <h2 id="atelier-title">Un établi, un ampli à lampes, <em>et du temps</em>.</h2>
+      <p>Léa Marty a appris la lutherie au Mans, puis l’a pratiquée six ans dans un atelier de réparation bordelais avant d’ouvrir Corde Sensible en 2011, rue des Archets. Depuis, plus de quatre mille instruments sont passés sur son établi&nbsp;: guitares d’étude, basses de tournée, pièces de collection.</p>
+      <p>Tous reçoivent le même soin, et la même règle&nbsp;: on vous explique ce qu’on fait, pourquoi, et combien ça coûte — avant de commencer.</p>
+      <blockquote class="quote">
+        <p>« Je ne rends jamais un instrument sans l’avoir joué. Une guitare bien réglée, c’est une guitare qu’on a envie de reprendre. »</p>
+        <footer>Léa Marty, luthière</footer>
+      </blockquote>
+      <dl class="stats">
+        <div><dt>Ouverture de l’atelier</dt><dd>2011</dd></div>
+        <div><dt>Instruments réglés</dt><dd>4&nbsp;000+</dd></div>
+        <div><dt>Guitares fabriquées par an</dt><dd>5</dd></div>
+      </dl>
+    </div>
+    <div class="etabli reveal">
+      <h3 class="etabli-title">Sur l’établi cette semaine <span>5 fiches</span></h3>
+      <ul class="tags">
+        <li class="tag" style="--r:-1.8deg">
+          <p class="tag-no">N° 0412</p>
+          <p class="tag-inst">Fender Precision Bass <span>1978</span></p>
+          <p class="tag-job">Refrettage complet inox</p>
+          <p class="tag-state" data-s="encours">En cours · frettes 1 à 12 posées</p>
+        </li>
+        <li class="tag" style="--r:1.4deg">
+          <p class="tag-no">N° 0415</p>
+          <p class="tag-inst">Gibson ES-335 <span>2014</span></p>
+          <p class="tag-job">Tête cassée, recollage avec renfort</p>
+          <p class="tag-state" data-s="sechage">Sous serre-joints · encore 48&nbsp;h</p>
+        </li>
+        <li class="tag" style="--r:.9deg">
+          <p class="tag-no">N° 0417</p>
+          <p class="tag-inst">Classique Alhambra <span>4P</span></p>
+          <p class="tag-job">Fissure de table, deux taquets</p>
+          <p class="tag-state" data-s="prete">Prête · on vous appelle</p>
+        </li>
+        <li class="tag" style="--r:-1.1deg">
+          <p class="tag-no">N° 0419</p>
+          <p class="tag-inst">Squier Jazzmaster <span>2019</span></p>
+          <p class="tag-job">Câblage complet et blindage</p>
+          <p class="tag-state" data-s="encours">En cours · soudures</p>
+        </li>
+        <li class="tag" style="--r:1.6deg">
+          <p class="tag-no">N° 0421</p>
+          <p class="tag-inst">Martin D-18 <span>2006</span></p>
+          <p class="tag-job">Le chevalet se soulève</p>
+          <p class="tag-state" data-s="reception">Reçue ce matin · diagnostic</p>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUR COMMANDE ================= -->
+<section class="sec commande" id="commande" aria-labelledby="commande-title">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span>04</span>Sur commande</p>
+      <h2 id="commande-title">Cinq guitares par an. <em>Pas une de plus.</em></h2>
+      <p class="sec-lead">Chaque instrument commence par une conversation&nbsp;: votre jeu, vos mains, le son que vous avez en tête. Puis on choisit les bois ensemble, dans le stock qui sèche au fond de l’atelier depuis des années.</p>
+    </header>
+    <div class="models">
+      <article class="model reveal">
+        <div class="model-wood"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="sw1" cx=".5" cy=".6" r=".8"><stop offset="0" stop-color="#f1b85e"/><stop offset=".55" stop-color="#c06a28"/><stop offset="1" stop-color="#4a1a08"/></radialGradient></defs><rect width="300" height="150" fill="url(#sw1)" filter="url(#w-flame)"/></svg><p>Érable flammé</p></div>
+        <div class="model-body">
+          <p class="model-type">Demi-caisse</p>
+          <h3>Garonne</h3>
+          <p>Table voûtée, son rond et chaud, pensée pour le jazz et le blues joués fort.</p>
+          <dl class="model-specs">
+            <div><dt>Bois</dt><dd>Érable flammé, acajou, palissandre</dd></div>
+            <div><dt>Micros</dt><dd>2 humbuckers bobinés main</dd></div>
+            <div><dt>Délai</dt><dd>9 mois</dd></div>
+          </dl>
+          <p class="model-price">à partir de <strong>3&nbsp;400&nbsp;€</strong></p>
+        </div>
+      </article>
+      <article class="model reveal">
+        <div class="model-wood"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sw2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4583a"/><stop offset=".5" stop-color="#a9442a"/><stop offset="1" stop-color="#7a2a18"/></linearGradient></defs><rect width="300" height="150" fill="url(#sw2)" filter="url(#w-lacquer)"/></svg><p>Nitro rouge brique</p></div>
+        <div class="model-body">
+          <p class="model-type">Corps plein</p>
+          <h3>Brique</h3>
+          <p>Une guitare de scène légère et franche, couleur de la ville rose, qui vieillit avec vous.</p>
+          <dl class="model-specs">
+            <div><dt>Bois</dt><dd>Aulne, manche érable</dd></div>
+            <div><dt>Micros</dt><dd>3 simples bobinages</dd></div>
+            <div><dt>Délai</dt><dd>6 mois</dd></div>
+          </dl>
+          <p class="model-price">à partir de <strong>2&nbsp;600&nbsp;€</strong></p>
+        </div>
+      </article>
+      <article class="model reveal">
+        <div class="model-wood"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sw3" x1="0" x2="1"><stop offset="0" stop-color="#e8d2a2"/><stop offset=".5" stop-color="#f1dfb4"/><stop offset="1" stop-color="#dcc08a"/></linearGradient></defs><rect width="300" height="150" fill="url(#sw3)" filter="url(#w-straight)"/></svg><p>Épicéa d’Europe</p></div>
+        <div class="model-body">
+          <p class="model-type">Folk parlour</p>
+          <h3>Violette</h3>
+          <p>Petite caisse, grande voix&nbsp;: la guitare qu’on emporte partout et qu’on ne range jamais.</p>
+          <dl class="model-specs">
+            <div><dt>Bois</dt><dd>Épicéa, noyer, rosace marquetée</dd></div>
+            <div><dt>Diapason</dt><dd>630&nbsp;mm, 12 cases hors caisse</dd></div>
+            <div><dt>Délai</dt><dd>8 mois</dd></div>
+          </dl>
+          <p class="model-price">à partir de <strong>2&nbsp;900&nbsp;€</strong></p>
+        </div>
+      </article>
+      <article class="model reveal">
+        <div class="model-wood"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sw4" x1="0" x2="1"><stop offset="0" stop-color="#b8925e"/><stop offset=".5" stop-color="#cfab76"/><stop offset="1" stop-color="#a98552"/></linearGradient></defs><rect width="300" height="150" fill="url(#sw4)" filter="url(#w-ash)"/></svg><p>Frêne des marais</p></div>
+        <div class="model-body">
+          <p class="model-type">Basse 4 ou 5 cordes</p>
+          <h3>Pont-Neuf</h3>
+          <p>Un grave tendu et profond, un manche fin qui tombe sous la main dès la première note.</p>
+          <dl class="model-specs">
+            <div><dt>Bois</dt><dd>Frêne, érable, touche wengé</dd></div>
+            <div><dt>Micros</dt><dd>Double bobinage ou deux simples</dd></div>
+            <div><dt>Délai</dt><dd>8 mois</dd></div>
+          </dl>
+          <p class="model-price">à partir de <strong>3&nbsp;100&nbsp;€</strong></p>
+        </div>
+      </article>
+    </div>
+    <ol class="steps reveal">
+      <li><h3>On se rencontre</h3><p>Une heure à l’atelier pour essayer, parler de votre jeu et du son que vous cherchez. Gratuit, sans engagement.</p></li>
+      <li><h3>On choisit les bois</h3><p>Planche par planche, à l’oreille et à l’œil. Devis écrit, acompte de 30&nbsp;%.</p></li>
+      <li><h3>On fabrique</h3><p>Six à dix mois. Vous recevez des photos à chaque étape&nbsp;: collage, sculpture, vernis.</p></li>
+      <li><h3>Vous jouez</h3><p>Réglage final à votre main, puis un réglage de suivi offert pendant un an.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= DÉPÔT ================= -->
+<section class="sec depot" id="depot" aria-labelledby="depot-title">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <p class="eyebrow"><span>05</span>Rendez-vous de dépôt</p>
+      <h2 id="depot-title">Choisissez un créneau, <em>on vous attend</em>.</h2>
+      <p class="sec-lead">Un quart d’heure suffit&nbsp;: on examine l’instrument ensemble et on vous confirme délai et prix. Rien n’est envoyé depuis ce site&nbsp;: le dernier bouton prépare un e-mail que vous relisez avant de l’envoyer.</p>
+    </header>
+
+    <form class="ticket reveal" id="depot-form" novalidate>
+      <div class="ticket-main">
+        <div class="ticket-head">
+          <p class="ticket-title">Bon de <em>dépôt</em></p>
+          <p class="ticket-no">N°&nbsp;0423 · Corde Sensible</p>
+        </div>
+
+        <fieldset class="step" id="step-date">
+          <legend><span class="step-n">1</span>Le créneau</legend>
+          <div class="cal-head">
+            <p class="cal-month" id="cal-month">Deux prochaines semaines</p>
+            <p class="cal-legend"><span><i></i>créneau libre</span></p>
+          </div>
+          <div class="cal-grid" id="cal-grid" role="group" aria-label="Jours des deux prochaines semaines"></div>
+          <div class="slots-wrap">
+            <p class="slots-title" id="slots-title">Choisissez d’abord un jour.</p>
+            <div class="slots" id="slots" role="group" aria-labelledby="slots-title"></div>
+          </div>
+          <p class="field-error" id="err-slot" hidden></p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">2</span>L’instrument</legend>
+          <fieldset class="inst-group">
+            <legend class="field-label">Type d’instrument</legend>
+            <div class="radio-chips">
+              <label><input type="radio" name="instrument" value="Guitare électrique" checked><span>Électrique</span></label>
+              <label><input type="radio" name="instrument" value="Guitare folk"><span>Folk</span></label>
+              <label><input type="radio" name="instrument" value="Guitare classique"><span>Classique</span></label>
+              <label><input type="radio" name="instrument" value="Basse"><span>Basse</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="f-modele">Marque et modèle <span class="opt">(facultatif)</span></label>
+            <input id="f-modele" name="modele" type="text" autocomplete="off" placeholder="Ex. : Gibson ES-335, 2014">
+          </div>
+          <div class="field">
+            <label for="f-inter">Intervention souhaitée</label>
+            <select id="f-inter" name="intervention"></select>
+          </div>
+          <div class="noted" id="noted" hidden>
+            <div class="noted-head"><p>Noté lors du diagnostic</p><button type="button" class="link-btn" id="noted-clear">Effacer</button></div>
+            <ul id="noted-list"></ul>
+          </div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">3</span>Quelques photos <span class="opt">(facultatif)</span></legend>
+          <label class="drop" id="drop" for="f-photos">
+            <input id="f-photos" type="file" accept="image/*" multiple>
+            <span class="drop-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span>
+            <span class="drop-txt"><b>Ajouter des photos</b><span>La fissure, la frette usée, l’étiquette… jusqu’à 6 images.</span></span>
+          </label>
+          <ul class="thumbs" id="thumbs" aria-label="Photos ajoutées"></ul>
+          <p class="note" id="photo-note">Les photos restent sur votre appareil&nbsp;: rien n’est téléversé. Vous les joindrez vous-même à l’e-mail préparé.</p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="step-n">4</span>Vos coordonnées</legend>
+          <div class="fields-2">
+            <div class="field">
+              <label for="f-nom">Nom et prénom</label>
+              <input id="f-nom" name="nom" type="text" autocomplete="name" required aria-describedby="err-nom">
+              <p class="field-error" id="err-nom" hidden></p>
+            </div>
+            <div class="field">
+              <label for="f-tel">Téléphone</label>
+              <input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="err-tel">
+              <p class="field-error" id="err-tel" hidden></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-mail">E-mail <span class="opt">(facultatif)</span></label>
+            <input id="f-mail" name="mail" type="email" autocomplete="email" aria-describedby="err-mail">
+            <p class="field-error" id="err-mail" hidden></p>
+          </div>
+          <div class="field">
+            <label for="f-msg">Un mot sur l’instrument <span class="opt">(facultatif)</span></label>
+            <textarea id="f-msg" name="message" placeholder="Depuis quand, dans quelles conditions, vos tirants de cordes…"></textarea>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="ticket-stub" aria-labelledby="stub-title">
+        <div class="stub-in">
+          <p class="stub-title" id="stub-title"><span>Talon</span><span>à conserver</span></p>
+          <dl class="stub-list" aria-live="polite">
+            <div><dt>Dépôt</dt><dd id="r-date" class="is-empty">Créneau à choisir</dd></div>
+            <div><dt>Instrument</dt><dd id="r-inst">Guitare électrique</dd></div>
+            <div><dt>Intervention</dt><dd id="r-inter">Diagnostic à l’atelier</dd></div>
+            <div><dt>Photos</dt><dd id="r-photos" class="is-empty">Aucune</dd></div>
+          </dl>
+          <p class="stub-price"><span id="r-price-label">À partir de</span><b id="r-price">Gratuit</b></p>
+          <div class="err-summary" id="err-summary" tabindex="-1" hidden></div>
+          <button class="btn btn-ink" type="submit">Préparer l’e-mail de dépôt</button>
+          <p class="stub-note">Ouvre votre messagerie avec un e-mail prérempli pour <b>atelier@corde-sensible.fr</b>. Vous gardez la main&nbsp;: rien ne part sans vous.</p>
+          <div class="done" id="done" hidden>
+            <p id="done-msg"></p>
+            <p>Rien ne s’ouvre&nbsp;? Copiez ce texte et envoyez-le à atelier@corde-sensible.fr&nbsp;:</p>
+            <label class="sr-only" for="done-text">Texte de l’e-mail</label>
+            <textarea id="done-text" readonly></textarea>
+            <button type="button" class="btn btn-ghost" id="done-copy" style="color:var(--encre);border-color:rgba(42,29,20,.4)">Copier le texte</button>
+          </div>
+        </div>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<!-- ================= INFOS ================= -->
+<section class="sec infos" id="infos" aria-labelledby="infos-title">
+  <div class="wrap infos-grid">
+    <div class="reveal">
+      <p class="eyebrow"><span>06</span>Venir à l’atelier</p>
+      <h2 id="infos-title">Rive gauche, <em>à deux pas</em> du Pont-Neuf.</h2>
+      <address class="addr">Corde Sensible<br>23 rue des Archets<br>31300 Toulouse</address>
+      <div class="contact">
+        <a href="tel:+33199003147"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>01 99 00 31 47</span></a>
+        <a href="mailto:atelier@corde-sensible.fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>atelier@corde-sensible.fr</span></a>
+      </div>
+      <p class="acces">Métro A, station Saint-Cyprien – République, à quatre minutes à pied. Stationnement place Intérieure Saint-Cyprien. Atelier de plain-pied, accessible en fauteuil.</p>
+      <table class="hours" id="hours">
+        <caption>Horaires d’ouverture</caption>
+        <tbody>
+          <tr data-d="1"><th scope="row">Lundi</th><td>Fermé</td></tr>
+          <tr data-d="2"><th scope="row">Mardi</th><td>10&nbsp;h – 13&nbsp;h · 14&nbsp;h – 19&nbsp;h</td></tr>
+          <tr data-d="3"><th scope="row">Mercredi</th><td>10&nbsp;h – 13&nbsp;h · 14&nbsp;h – 19&nbsp;h</td></tr>
+          <tr data-d="4"><th scope="row">Jeudi</th><td>10&nbsp;h – 13&nbsp;h · 14&nbsp;h – 19&nbsp;h</td></tr>
+          <tr data-d="5"><th scope="row">Vendredi</th><td>10&nbsp;h – 13&nbsp;h · 14&nbsp;h – 19&nbsp;h</td></tr>
+          <tr data-d="6"><th scope="row">Samedi</th><td>10&nbsp;h – 17&nbsp;h</td></tr>
+          <tr data-d="0"><th scope="row">Dimanche</th><td>Fermé</td></tr>
+        </tbody>
+      </table>
+      <p class="hours-note">Diagnostic offert sans rendez-vous le samedi, de 10&nbsp;h à 12&nbsp;h.</p>
+    </div>
+    <figure class="map reveal">
+      <svg viewBox="0 0 520 440" role="img" aria-labelledby="map-title">
+        <title id="map-title">Plan schématique : l’atelier se trouve sur la rive gauche de la Garonne, dans le quartier Saint-Cyprien, près du Pont-Neuf et du métro Saint-Cyprien – République.</title>
+        <defs>
+          <pattern id="mp-grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="rgba(233,211,168,.05)"/></pattern>
+          <radialGradient id="mp-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb060" stop-opacity=".35"/><stop offset="1" stop-color="#ffb060" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="520" height="440" fill="#15100c"/>
+        <rect width="520" height="440" fill="url(#mp-grid)"/>
+        <g stroke="rgba(233,211,168,.16)" stroke-width="2" fill="none" stroke-linecap="round">
+          <path d="M30 300L240 236"/><path d="M60 140L170 250L150 420"/><path d="M20 210L210 196"/><path d="M110 40L190 230"/><path d="M40 380L220 300"/>
+          <path d="M330 120L500 60"/><path d="M340 230L510 250"/><path d="M380 20L420 420"/><path d="M330 330L500 400"/><path d="M350 170L470 150"/>
+        </g>
+        <path d="M330 -10C300 60 250 100 262 170C274 240 330 280 300 350C282 392 262 420 270 450" fill="none" stroke="#c9a24a" stroke-opacity=".5" stroke-width="72"/>
+        <path d="M330 -10C300 60 250 100 262 170C274 240 330 280 300 350C282 392 262 420 270 450" fill="none" stroke="#1b2a2a" stroke-width="69"/>
+        <path d="M330 -10C300 60 250 100 262 170C274 240 330 280 300 350C282 392 262 420 270 450" fill="none" stroke="rgba(160,200,200,.07)" stroke-width="40" stroke-dasharray="2 14"/>
+        <text x="0" y="0" transform="translate(300 300) rotate(62)" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="20" fill="#8fb0ac" opacity=".8">Garonne</text>
+        <path d="M222 214L318 194" stroke="#e9dcc0" stroke-width="9" stroke-linecap="round"/>
+        <path d="M222 214L318 194" stroke="#15100c" stroke-width="3" stroke-dasharray="6 8"/>
+        <text x="230" y="244" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.5" fill="#e9dcc0" transform="rotate(-12 236 240)">PONT-NEUF</text>
+        <rect x="400" y="136" width="16" height="16" fill="none" stroke="#c9a24a" stroke-width="1.5"/>
+        <text x="424" y="150" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.5" fill="#a8977d">CAPITOLE</text>
+        <circle cx="118" cy="246" r="11" fill="#15100c" stroke="#e9dcc0" stroke-width="1.5"/>
+        <text x="118" y="250.5" text-anchor="middle" font-family="DM Mono, monospace" font-size="12" font-weight="500" fill="#e9dcc0">M</text>
+        <text x="30" y="280" font-family="DM Mono, monospace" font-size="12" letter-spacing="1" fill="#a8977d">ST-CYPRIEN – RÉPUBLIQUE</text>
+        <text x="36" y="100" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="28" fill="#d3c4ab">Saint-Cyprien</text>
+        <circle cx="168" cy="220" r="44" fill="url(#mp-glow)"/>
+        <circle class="pin-pulse" cx="168" cy="220" r="12" fill="none" stroke="#ecd18a" stroke-width="1.5"/>
+        <circle cx="168" cy="220" r="8" fill="#ecd18a" stroke="#110c09" stroke-width="2"/>
+        <rect x="70" y="146" width="150" height="34" rx="3" fill="#110c09" stroke="#c9a24a"/>
+        <text x="145" y="169" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-size="17" fill="#f4ead8">Corde Sensible</text>
+        <path d="M145 180L163 209" stroke="#c9a24a"/>
+      </svg>
+      <figcaption><span>Plan schématique</span><span>23 rue des Archets · 31300</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="rosette-band" aria-hidden="true"></div>
+  <div class="wrap foot-in">
+    <p class="foot-brand">Corde <i>Sensible</i> <span>— lutherie guitares &amp; basses, Toulouse</span></p>
+    <p class="foot-legal">Commerce fictif · <a href="../../index.html">site d’exemple conçu par DBWeb</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+'use strict';
+var doc=document, root=doc.documentElement;
+root.classList.add('js');
+function $(s,c){return (c||doc).querySelector(s);}
+function $$(s,c){return Array.prototype.slice.call((c||doc).querySelectorAll(s));}
+var mqReduce=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
+function reduced(){return !!mqReduce.matches;}
+var NB=' ';
+function euro(n){return n===0?'offert':(String(n).replace(/\B(?=(\d{3})+(?!\d))/g,NB)+NB+'€');}
+
+/* Apparitions au défilement (mis en place en premier : le contenu ne reste jamais masqué) */
+var revs=$$('.reveal');
+if('IntersectionObserver' in window&&!reduced()){
+  var io=new IntersectionObserver(function(ents){
+    ents.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-in');io.unobserve(en.target);}});
+  },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+  revs.forEach(function(el){io.observe(el);});
+}else revs.forEach(function(el){el.classList.add('is-in');});
+
+/* =====================================================
+   SON : synthèse Karplus-Strong (uniquement après un clic)
+   ===================================================== */
+var Sound=(function(){
+  var ctx=null, master=null, on=false, cache={}, voices={};
+  var toggles=$$('[data-sound-toggle]');
+  function init(){
+    if(ctx) return true;
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC) return false;
+    try{ctx=new AC();}catch(e){return false;}
+    var comp=ctx.createDynamicsCompressor();
+    comp.threshold.value=-20;comp.ratio.value=4;comp.attack.value=.004;comp.release.value=.25;
+    var lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=4200;lp.Q.value=.5;
+    master=ctx.createGain();master.gain.value=.2;
+    master.connect(lp);lp.connect(comp);comp.connect(ctx.destination);
+    return true;
+  }
+  function render(){
+    toggles.forEach(function(b){
+      b.setAttribute('aria-pressed',on?'true':'false');
+      b.title=on?'Couper le son des cordes':'Activer le son des cordes';
+    });
+  }
+  function buffer(freq){
+    var key=Math.round(freq*100);
+    if(cache[key]) return cache[key];
+    var sr=ctx.sampleRate, len=Math.floor(sr*2.4);
+    var buf=ctx.createBuffer(1,len,sr), out=buf.getChannelData(0);
+    var N=Math.max(2,Math.round(sr/freq-.5));
+    var ring=new Float32Array(N), prev=0, mean=0, i;
+    for(i=0;i<N;i++){prev=prev*.55+(Math.random()*2-1)*.45;ring[i]=prev;mean+=prev;}
+    mean/=N;for(i=0;i<N;i++) ring[i]-=mean;
+    var idx=0, decay=.9962, peak=0, a, j;
+    for(i=0;i<len;i++){
+      a=ring[idx]; j=idx+1; if(j===N) j=0;
+      out[i]=a; ring[idx]=decay*.5*(a+ring[j]); idx=j;
+      if(a>peak) peak=a; else if(-a>peak) peak=-a;
+    }
+    var g=peak>0?.8/peak:1, fi=Math.floor(sr*.003), fo=Math.floor(sr*.5);
+    for(i=0;i<len;i++){var k=g;if(i<fi) k*=i/fi;if(i>len-fo) k*=(len-i)/fo;out[i]*=k;}
+    cache[key]=buf; return buf;
+  }
+  function pluck(freq,vel,voice){
+    if(!on||!ctx) return;
+    if(ctx.state==='suspended') ctx.resume();
+    var t=ctx.currentTime;
+    var src=ctx.createBufferSource(); src.buffer=buffer(freq);
+    var g=ctx.createGain(); g.gain.setValueAtTime(Math.max(.05,Math.min(1,vel)),t);
+    src.connect(g); g.connect(master); src.start(t);
+    var old=voices[voice];
+    if(old){try{old.g.gain.setTargetAtTime(0,t,.02);old.s.stop(t+.15);}catch(e){}}
+    voices[voice]={s:src,g:g};
+    src.onended=function(){if(voices[voice]&&voices[voice].s===src) delete voices[voice];};
+  }
+  function set(v){
+    if(v&&!init()){
+      on=false;render();
+      toggles.forEach(function(b){b.title='Le son n’est pas disponible sur ce navigateur';});
+      return;
+    }
+    on=!!v;
+    if(on&&ctx.state==='suspended') ctx.resume();
+    render();
+    if(on){
+      pluck(220,.35,'ok');
+      // pré-calcul discret des sons pour éviter la latence au premier geste
+      [82.41,110,146.83,196,246.94,329.63,73.42,185,293.66].forEach(function(f,i){setTimeout(function(){if(ctx) buffer(f);},60+i*30);});
+    }
+  }
+  toggles.forEach(function(b){b.addEventListener('click',function(){set(!on);});});
+  render();
+  return {pluck:pluck,isOn:function(){return on;}};
+})();
+
+/* =====================================================
+   CORDES : vibration SVG (amortie) + détection du passage
+   ===================================================== */
+function StringSet(svg,target,opts){
+  var groups=$$('.str',svg);
+  var items=groups.map(function(g,i){
+    var ax=+g.getAttribute('data-ax'),ay=+g.getAttribute('data-ay'),bx=+g.getAttribute('data-bx'),by=+g.getAttribute('data-by');
+    var dx=bx-ax,dy=by-ay,len=Math.sqrt(dx*dx+dy*dy);
+    return {g:g,paths:$$('path',g),ax:ax,ay:ay,bx:bx,by:by,dx:dx,dy:dy,len:len,nx:-dy/len,ny:dx/len,
+      freq:+g.getAttribute('data-f'),w:+g.getAttribute('data-w'),amp:0,t0:0,pos:.5,live:false,last:0,
+      vf:opts.vf[i]||10,voice:opts.id+i,ft:0};
+  });
+  var wMax=Math.max.apply(null,items.map(function(s){return s.w;}));
+  var raf=0;
+  function draw(s,disp){
+    var d;
+    if(disp===0) d='M'+s.ax+' '+s.ay+' L'+s.bx+' '+s.by;
+    else{
+      var px=s.ax+s.dx*s.pos, py=s.ay+s.dy*s.pos;
+      d='M'+s.ax+' '+s.ay+' Q'+(px+s.nx*disp*2).toFixed(2)+' '+(py+s.ny*disp*2).toFixed(2)+' '+s.bx+' '+s.by;
+    }
+    for(var k=0;k<s.paths.length;k++) s.paths[k].setAttribute('d',d);
+  }
+  function tick(now){
+    var any=false;
+    for(var i=0;i<items.length;i++){
+      var s=items[i]; if(!s.live) continue;
+      var t=(now-s.t0)/1000, env=s.amp*Math.exp(-t/opts.tau);
+      if(env<.05){s.live=false;draw(s,0);s.g.classList.remove('is-live');continue;}
+      draw(s,env*Math.cos(2*Math.PI*s.vf*t));
+      any=true;
+    }
+    raf=any?requestAnimationFrame(tick):0;
+  }
+  function pluck(i,strength,pos){
+    var s=items[i]; if(!s) return;
+    var now=performance.now(); if(now-s.last<70) return; s.last=now;
+    strength=Math.max(.15,Math.min(1,strength||.6));
+    Sound.pluck(s.freq,.3+.6*strength,s.voice);
+    if(reduced()){
+      s.g.classList.add('is-flash');clearTimeout(s.ft);
+      s.ft=setTimeout(function(){s.g.classList.remove('is-flash');},380);
+      return;
+    }
+    s.pos=Math.max(.1,Math.min(.9,pos==null?.5:pos));
+    s.amp=opts.maxAmp*(.45+.55*strength)*(.7+.3*s.w/wMax);
+    s.t0=now;s.live=true;s.g.classList.add('is-live');
+    if(!raf) raf=requestAnimationFrame(tick);
+  }
+  function toLocal(e){
+    var m=svg.getScreenCTM(); if(!m) return null;
+    var p=svg.createSVGPoint(); p.x=e.clientX; p.y=e.clientY;
+    return {p:p.matrixTransform(m.inverse()),k:Math.sqrt(m.a*m.a+m.b*m.b)};
+  }
+  function side(s,x,y){return s.dx*(y-s.ay)-s.dy*(x-s.ax);}
+  function along(s,x,y){return ((x-s.ax)*s.dx+(y-s.ay)*s.dy)/(s.len*s.len);}
+  var prev=null, prevT=0;
+  target.addEventListener('pointermove',function(e){
+    var r=toLocal(e); if(!r) return;
+    var p=r.p, now=performance.now();
+    if(prev){
+      var ddx=p.x-prev.x, ddy=p.y-prev.y;
+      var speed=Math.sqrt(ddx*ddx+ddy*ddy)*r.k/Math.max(8,now-prevT); // px / ms
+      var strength=Math.min(1,.15+speed/1.4);
+      for(var i=0;i<items.length;i++){
+        var s=items[i], a=side(s,prev.x,prev.y), b=side(s,p.x,p.y);
+        if((a<0&&b>=0)||(a>0&&b<=0)){
+          var t=along(s,(p.x+prev.x)/2,(p.y+prev.y)/2);
+          if(t>.005&&t<opts.maxT) pluck(i,strength,t);
+        }
+      }
+    }
+    prev={x:p.x,y:p.y}; prevT=now;
+  });
+  target.addEventListener('pointerleave',function(){prev=null;});
+  target.addEventListener('pointercancel',function(){prev=null;});
+  target.addEventListener('pointerdown',function(e){
+    var r=toLocal(e); if(!r) return;
+    var p=r.p, best=-1, bd=1e9;
+    items.forEach(function(s,i){
+      var t=along(s,p.x,p.y); if(t<0||t>opts.maxT) return;
+      var d=Math.abs(side(s,p.x,p.y))/s.len*r.k;
+      if(d<bd){bd=d;best=i;}
+    });
+    if(best>-1&&bd<=opts.tapPx) pluck(best,.6,along(items[best],p.x,p.y));
+    prev={x:p.x,y:p.y}; prevT=performance.now();
+  });
+  function strum(){
+    items.slice().reverse().forEach(function(s,k){
+      var i=items.indexOf(s);
+      setTimeout(function(){pluck(i,.55,opts.strumPos||.5);},k*38);
+    });
+  }
+  return {pluck:pluck,strum:strum};
+}
+
+var band=$('#band'), bandStrings=$('#band-strings');
+var heroStrings=band&&bandStrings?StringSet(bandStrings,band,{id:'h',vf:[13,12,11,10,9,8],tau:.5,maxAmp:14,maxT:.62,tapPx:22,strumPos:.28}):null;
+$$('[data-strum]').forEach(function(b){b.addEventListener('click',function(){
+  if(heroStrings) heroStrings.strum();
+  if(!Sound.isOn()){ // invite discrète à activer le son
+    $$('.band-btns [data-sound-toggle]').forEach(function(t){t.classList.toggle('nudge',false);void t.offsetWidth;t.classList.add('nudge');});
+  }
+});});
+
+/* =====================================================
+   DIAGNOSTIC
+   ===================================================== */
+var ZONES={
+  mecaniques:{num:'01',name:'Mécaniques',sub:'Les clés d’accord et leurs axes, sur la tête du manche.',
+    symptoms:['Elle se désaccorde toute seule','Une clé force ou tourne dans le vide','Ça craque quand j’accorde','Un bouton bouge ou s’est fendu'],
+    action:'On resserre écrous et vis, on lubrifie, et on vérifie le sillet&nbsp;: une corde qui accroche dans sa fente donne exactement les mêmes symptômes. Si une mécanique est usée, on la remplace à l’identique — ou on passe à des modèles autobloquants, perçage adapté si besoin.',
+    delay:'48'+NB+'h',delayNote:'une semaine si les pièces sont à commander',main:'meca-revision',
+    spot:[200,92,1.3]},
+  manche:{num:'02',name:'Manche',sub:'Sa courbure, sa tige de réglage, son sillet.',
+    symptoms:['Les cordes sont trop hautes, c’est dur à jouer','Ça frise dans les premières cases','Le manche a bougé avec la saison','Le sillet est fendu ou ébréché'],
+    action:'On mesure la courbure du manche et la hauteur des cordes, on ajuste la tige de réglage, puis on reprend le sillet si besoin — en os, taillé sur mesure. C’est la base du réglage complet&nbsp;: hauteur, octaves, nettoyage et cordes neuves posées.',
+    delay:'48'+NB+'h',delayNote:'une semaine pour un sillet sur mesure',main:'reglage-complet',
+    spot:[200,300,1.05]},
+  frettes:{num:'03',name:'Frettes',sub:'Les fils de métal qui découpent le manche en notes.',
+    symptoms:['Ça frise sur certaines cases seulement','Des notes s’étouffent dans les aigus','Les frettes sont creusées sous les cordes','Les bords de frettes accrochent la main'],
+    action:'Si l’usure le permet, on dresse&nbsp;: nivelage, recouronnement et polissage de toutes les frettes. Quand elles sont trop basses, on refrette entièrement, en maillechort ou en inox, bords ébavurés et touche nourrie.',
+    delay:'1 semaine',delayNote:'2 à 3 semaines pour un refrettage complet',main:'frettes-dressage',
+    spot:[200,500,1.05]},
+  electronique:{num:'04',name:'Électronique',sub:'Micros, potentiomètres, sélecteur et jack.',
+    symptoms:['Ça grésille quand je tourne un bouton','Un micro ne sort plus de son','Le son coupe quand le jack bouge','Ça bourdonne dès que je lâche les cordes'],
+    action:'Diagnostic au multimètre, nettoyage ou remplacement des potentiomètres, du sélecteur et du jack, reprise des soudures froides et blindage de la cavité. On pose aussi les micros que vous avez choisis — ou on vous aide à les choisir, à l’oreille.',
+    delay:'48'+NB+'h à 1 semaine',delayNote:'selon les pièces à remplacer',main:'elec-diag',
+    spot:[236,730,2.1]},
+  chevalet:{num:'05',name:'Chevalet',sub:'Là où les cordes s’appuient, et où se règle la justesse.',
+    symptoms:['C’est faux en haut du manche','Une corde saute de son pontet','Le chevalet se soulève (folk, classique)','Le cordier frotte ou vibre'],
+    action:'On règle les octaves corde par corde à l’accordeur stroboscopique, on remplace les pontets usés et on ajuste la hauteur. Sur une folk ou une classique, un chevalet qui décolle est déposé, nettoyé, puis recollé à la colle chaude.',
+    delay:'48'+NB+'h',delayNote:'une semaine pour un recollage (séchage)',main:'chevalet-octaves',
+    spot:[200,766,1.2]},
+  caisse:{num:'06',name:'Caisse',sub:'Table, fond, éclisses et vernis&nbsp;: les réparations de casse.',
+    symptoms:['Elle est tombée, la tête est cassée','Une fissure est apparue sur la table','Un éclat dans le vernis','La table se bombe derrière le chevalet'],
+    action:'Chaque casse est différente&nbsp;: on examine, on photographie, puis on vous remet un devis écrit. Recollage de tête avec renfort, fissures stabilisées par taquets, retouches de vernis nitro ou polyuréthane fondues dans la finition d’origine.',
+    delay:'2 à 4 semaines',delayNote:'temps de séchage et de vernis compris',main:'caisse-fissure',
+    spot:[200,800,2.4]}
+};
+var INTER=[
+  {g:'Je ne sais pas encore',items:[['diag-atelier','Diagnostic à l’atelier',0]]},
+  {g:'Réglages & manche',zone:'manche',items:[['reglage-complet','Réglage complet (guitare)',55],['reglage-basse','Réglage complet (basse)',60],['cordes','Cordes & nettoyage de touche',20],['sillet-os','Sillet en os sur mesure',70]]},
+  {g:'Frettes',zone:'frettes',items:[['frettes-dressage','Dressage des frettes',120],['frettes-refrettage','Refrettage complet maillechort',320],['frettes-inox','Refrettage complet inox',390]]},
+  {g:'Électronique',zone:'electronique',items:[['elec-diag','Diagnostic & nettoyage électronique',35],['elec-micro','Pose d’un micro',45],['elec-cablage','Câblage complet & blindage',110]]},
+  {g:'Chevalet',zone:'chevalet',items:[['chevalet-octaves','Réglage des octaves',30],['chevalet-recollage','Recollage de chevalet',130]]},
+  {g:'Mécaniques',zone:'mecaniques',items:[['meca-revision','Révision des mécaniques',25],['meca-pose','Pose d’un jeu de mécaniques (hors pièces)',45]]},
+  {g:'Casse & bois',zone:'caisse',items:[['caisse-vernis','Retouche de vernis',60],['caisse-fissure','Réparation de fissure',90],['caisse-tete','Recollage de tête cassée',180]]},
+  {g:'Fabrication',items:[['commande','Rendez-vous conseil : guitare sur commande',0]]}
+];
+var INTER_BY={};
+INTER.forEach(function(grp){grp.items.forEach(function(it){INTER_BY[it[0]]={id:it[0],label:it[1],price:it[2],zone:grp.zone};});});
+
+var gBox=$('#guitar-box'), gZones=$('#g-zones'), gStrings=$('#g-strings');
+var zoneBtns=$$('[data-zone-btn]'), leaders=$$('#leaders [data-lead]');
+var panel=$('#diag-panel'), panelBody=$('#diag-body'), live=$('#diag-live');
+var diag={active:null,noted:{}};
+
+var guitarStrings=gBox&&gStrings?StringSet(gStrings,gBox,{id:'g',vf:[8,9,10,11,12,13],tau:.45,maxAmp:5,maxT:1,tapPx:12}):null;
+
+function setHover(id){
+  if(id) gBox.setAttribute('data-hover',id); else gBox.removeAttribute('data-hover');
+  zoneBtns.forEach(function(b){b.classList.toggle('is-hover',b.getAttribute('data-zone-btn')===id);});
+  leaders.forEach(function(l){l.classList.toggle('is-on',l.getAttribute('data-lead')===id||l.getAttribute('data-lead')===diag.active);});
+}
+function zonePrices(id){
+  var list=[];
+  INTER.forEach(function(grp){if(grp.zone===id) grp.items.forEach(function(it){list.push(INTER_BY[it[0]]);});});
+  return list;
+}
+function renderPanel(id){
+  var z=ZONES[id], noted=diag.noted[id]||[], list=zonePrices(id);
+  var min=Math.min.apply(null,list.map(function(x){return x.price;}));
+  var h='<div class="dp-anim">'+
+    '<div class="dp-head"><span class="dp-num" aria-hidden="true">'+z.num+'</span><div><h3 class="dp-title" id="dp-title" tabindex="-1">'+z.name+'</h3><p class="dp-sub">'+z.sub+'</p></div></div>'+
+    '<h4 class="dp-label" id="dp-sym-label">Ce que vous constatez</h4>'+
+    '<ul class="dp-symptoms" aria-labelledby="dp-sym-label">'+z.symptoms.map(function(s,i){
+      return '<li><button type="button" class="symptom" data-i="'+i+'" aria-pressed="'+(noted.indexOf(i)>-1?'true':'false')+'"><span class="symptom-box" aria-hidden="true"></span>«'+NB+s+NB+'»</button></li>';
+    }).join('')+'</ul>'+
+    '<p class="dp-hint">Touchez ce qui vous parle&nbsp;: ce sera noté sur votre bon de dépôt.</p>'+
+    '<h4 class="dp-label">Ce que fait l’atelier</h4><p class="dp-action">'+z.action+'</p>'+
+    '<dl class="dp-facts"><div><dt>Délai</dt><dd>'+z.delay+'</dd><dd class="dp-note">'+z.delayNote+'</dd></div>'+
+    '<div><dt>À partir de</dt><dd class="dp-price">'+euro(min)+'</dd><dd class="dp-note">main-d’œuvre TTC</dd></div></dl>'+
+    '<ul class="dp-more">'+list.map(function(x){return '<li><span>'+x.label+'</span><span>dès '+euro(x.price)+'</span></li>';}).join('')+'</ul>'+
+    '<a class="btn btn-brass dp-cta" href="#depot" data-to-booking="'+id+'">Préparer le dépôt pour ça <span class="arr" aria-hidden="true">→</span></a>'+
+    '<p class="dp-noted" id="dp-noted"></p>'+
+  '</div>';
+  panelBody.innerHTML=h;
+  updatePanelNoted();
+}
+function updatePanelNoted(){
+  var el=$('#dp-noted'); if(!el) return;
+  var n=countNoted();
+  el.textContent=n?(n+' symptôme'+(n>1?'s':'')+' noté'+(n>1?'s':'')+' pour votre bon de dépôt'):'';
+}
+function countNoted(){var n=0;Object.keys(diag.noted).forEach(function(k){n+=diag.noted[k].length;});return n;}
+function select(id){
+  if(!ZONES[id]) return;
+  var z=ZONES[id];
+  diag.active=id;
+  gBox.setAttribute('data-active',id);
+  gBox.style.setProperty('--sx',(z.spot[0]/4)+'%');
+  gBox.style.setProperty('--sy',(z.spot[1]/10)+'%');
+  gBox.style.setProperty('--ss',z.spot[2]);
+  zoneBtns.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-zone-btn')===id?'true':'false');});
+  setHover(gBox.getAttribute('data-hover'));
+  renderPanel(id);
+  live.textContent='Zone '+z.name+' sélectionnée. Le détail s’affiche dans le panneau de diagnostic.';
+  if(window.innerWidth<1024){
+    // sur mobile, on fait remonter le panneau sans perdre complètement la guitare de vue
+    var r=panel.getBoundingClientRect();
+    if(r.top>window.innerHeight*.8) window.scrollBy({top:r.top-window.innerHeight*.32,behavior:reduced()?'auto':'smooth'});
+  }
+}
+zoneBtns.forEach(function(b){
+  var id=b.getAttribute('data-zone-btn');
+  b.addEventListener('click',function(){select(id);});
+  b.addEventListener('mouseenter',function(){setHover(id);});
+  b.addEventListener('mouseleave',function(){setHover(null);});
+  b.addEventListener('focus',function(){setHover(id);});
+  b.addEventListener('blur',function(){setHover(null);});
+});
+$$('.z',gZones).forEach(function(g){
+  var id=g.getAttribute('data-zone');
+  g.addEventListener('pointerenter',function(){setHover(id);});
+  g.addEventListener('pointerleave',function(){setHover(null);});
+  g.addEventListener('click',function(){select(id);});
+});
+panelBody.addEventListener('click',function(e){
+  var sb=e.target.closest('.symptom');
+  if(sb&&diag.active){
+    var i=+sb.getAttribute('data-i'), arr=diag.noted[diag.active]||(diag.noted[diag.active]=[]);
+    var k=arr.indexOf(i);
+    if(k>-1) arr.splice(k,1); else arr.push(i);
+    sb.setAttribute('aria-pressed',k>-1?'false':'true');
+    updatePanelNoted(); renderNoted();
+    return;
+  }
+  var cta=e.target.closest('[data-to-booking]');
+  if(cta){
+    var zid=cta.getAttribute('data-to-booking');
+    setIntervention(ZONES[zid].main);
+  }
+});
+
+/* =====================================================
+   RENDEZ-VOUS DE DÉPÔT
+   ===================================================== */
+var form=$('#depot-form');
+var DAYS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+var MONTHS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+var DOW=['L','M','M','J','V','S','D'], DOW_FULL=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
+var SLOTS_WEEK=['10 h 00','11 h 30','14 h 30','16 h 00','17 h 30'], SLOTS_SAT=['10 h 00','11 h 00','14 h 00','15 h 30'];
+var HOLI={'1-1':'Jour de l’an','5-1':'Fête du travail','5-8':'8 mai','7-14':'Fête nationale','8-15':'Assomption','11-1':'Toussaint','11-11':'Armistice','12-25':'Noël'};
+var bk={day:null,slot:null,photos:[],pid:0};
+
+function dayNum(d){return d.getDate()===1?'1er':String(d.getDate());}
+function longDate(d){return DAYS[d.getDay()]+' '+dayNum(d)+' '+MONTHS[d.getMonth()];}
+function key(d){return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
+function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function slotsFor(d){
+  var wd=d.getDay();
+  if(wd===0||wd===1) return {closed:'fermé'};
+  var hk=(d.getMonth()+1)+'-'+d.getDate();
+  if(HOLI[hk]) return {closed:'férié',why:HOLI[hk]};
+  var base=wd===6?SLOTS_SAT:SLOTS_WEEK;
+  var list=base.map(function(s,i){return {label:s.replace(/ /g,NB),taken:(hash(key(d)+'#'+i)%100)<40};});
+  if(list.every(function(x){return x.taken;})) list[(hash(key(d))%list.length)].taken=false;
+  return {slots:list};
+}
+function buildCalendar(){
+  var grid=$('#cal-grid'); if(!grid) return;
+  var now=new Date(); var start=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);
+  var end=new Date(start.getFullYear(),start.getMonth(),start.getDate()+13);
+  var gs=new Date(start); gs.setDate(gs.getDate()-((gs.getDay()+6)%7));
+  var ge=new Date(end); ge.setDate(ge.getDate()+(7-((ge.getDay()+6)%7)-1));
+  var html=DOW.map(function(l,i){return '<span class="cal-dow" aria-hidden="true" title="'+DOW_FULL[i]+'">'+l+'</span>';}).join('');
+  for(var d=new Date(gs);d<=ge;d.setDate(d.getDate()+1)){
+    var inRange=d>=start&&d<=end;
+    if(!inRange){html+='<span class="cal-day is-out" aria-hidden="true"></span>';continue;}
+    var info=slotsFor(d), k=key(d);
+    if(info.closed){
+      html+='<button type="button" class="cal-day" disabled aria-label="'+longDate(d)+', atelier '+(info.why?'fermé ('+info.why+')':'fermé')+'"><b>'+d.getDate()+'</b><small>'+info.closed+'</small></button>';
+    }else{
+      var free=info.slots.filter(function(x){return !x.taken;}).length;
+      html+='<button type="button" class="cal-day" data-day="'+k+'" aria-pressed="false" aria-label="'+longDate(d)+', '+free+' créneau'+(free>1?'x':'')+' libre'+(free>1?'s':'')+'"><b>'+d.getDate()+'</b><span class="cal-dots" aria-hidden="true">'+new Array(free+1).join('<i></i>')+'</span></button>';
+    }
+  }
+  grid.innerHTML=html;
+  var m1=MONTHS[start.getMonth()], m2=MONTHS[end.getMonth()];
+  $('#cal-month').textContent=(m1===m2?m1+' '+start.getFullYear():(m1+(start.getFullYear()!==end.getFullYear()?' '+start.getFullYear():'')+' – '+m2+' '+end.getFullYear()));
+  grid.addEventListener('click',function(e){
+    var b=e.target.closest('.cal-day[data-day]'); if(!b) return;
+    var p=b.getAttribute('data-day').split('-');
+    selectDay(new Date(+p[0],+p[1]-1,+p[2]));
+  });
+}
+function selectDay(d){
+  bk.day=d; bk.slot=null;
+  $$('.cal-day[data-day]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-day')===key(d)?'true':'false');});
+  var info=slotsFor(d);
+  $('#slots-title').innerHTML='Créneaux du <b>'+longDate(d)+'</b>';
+  $('#slots').innerHTML=info.slots.map(function(s){
+    return '<button type="button" class="slot" data-slot="'+s.label+'" aria-pressed="false"'+(s.taken?' disabled aria-label="'+s.label+', complet"':'')+'>'+s.label+'</button>';
+  }).join('');
+  hideErr('err-slot');
+  updateRecap();
+}
+$('#slots').addEventListener('click',function(e){
+  var b=e.target.closest('.slot:not(:disabled)'); if(!b) return;
+  bk.slot=b.getAttribute('data-slot');
+  $$('#slots .slot').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+  hideErr('err-slot');
+  updateRecap();
+});
+
+// intervention
+var sel=$('#f-inter');
+sel.innerHTML=INTER.map(function(grp){
+  return '<optgroup label="'+grp.g+'">'+grp.items.map(function(it){
+    return '<option value="'+it[0]+'">'+it[1]+(it[2]?' — dès '+euro(it[2]):' — gratuit')+'</option>';
+  }).join('')+'</optgroup>';
+}).join('');
+sel.value='diag-atelier';
+function setIntervention(id){ if(INTER_BY[id]){sel.value=id;updateRecap();} }
+sel.addEventListener('change',updateRecap);
+$$('input[name="instrument"]').forEach(function(r){r.addEventListener('change',updateRecap);});
+
+// symptômes notés
+function notedList(){
+  var out=[];
+  Object.keys(ZONES).forEach(function(zid){
+    (diag.noted[zid]||[]).slice().sort().forEach(function(i){out.push({zone:ZONES[zid].name,text:ZONES[zid].symptoms[i]});});
+  });
+  return out;
+}
+function renderNoted(){
+  var list=notedList(), box=$('#noted');
+  box.hidden=!list.length;
+  $('#noted-list').innerHTML=list.map(function(x){return '<li>'+x.zone+' — «'+NB+x.text+NB+'»</li>';}).join('');
+}
+$('#noted-clear').addEventListener('click',function(){
+  diag.noted={}; renderNoted();
+  $$('.symptom').forEach(function(b){b.setAttribute('aria-pressed','false');});
+  updatePanelNoted();
+  sel.focus();
+});
+
+// photos
+var input=$('#f-photos'), thumbs=$('#thumbs'), drop=$('#drop');
+function addFiles(files){
+  var arr=Array.prototype.slice.call(files||[]), skipped=0;
+  arr.forEach(function(f){
+    if(!/^image\//.test(f.type)){skipped++;return;}
+    if(bk.photos.length>=6){skipped++;return;}
+    var item={id:++bk.pid,name:f.name,url:null};
+    bk.photos.push(item);
+    if(window.FileReader){
+      var rd=new FileReader();
+      rd.onload=function(){item.url=rd.result;renderThumbs();};
+      rd.onerror=function(){bk.photos=bk.photos.filter(function(p){return p!==item;});renderThumbs();};
+      rd.readAsDataURL(f);
+    }
+  });
+  renderThumbs();
+  $('#photo-note').textContent=skipped?('Certaines images n’ont pas été ajoutées (6 maximum, images uniquement). Les photos restent sur votre appareil.'):'Les photos restent sur votre appareil'+NB+': rien n’est téléversé. Vous les joindrez vous-même à l’e-mail préparé.';
+}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function renderThumbs(){
+  thumbs.innerHTML=bk.photos.map(function(p,i){
+    return '<li class="thumb'+(p.url?'':' is-loading')+'">'+(p.url?'<img src="'+p.url+'" alt="Photo '+(i+1)+' : '+esc(p.name)+'">':'')+
+      '<span class="thumb-name">'+esc(p.name)+'</span><button type="button" data-rm="'+p.id+'" aria-label="Retirer la photo '+esc(p.name)+'">×</button></li>';
+  }).join('');
+  updateRecap();
+}
+input.addEventListener('change',function(){addFiles(input.files);input.value='';});
+thumbs.addEventListener('click',function(e){
+  var b=e.target.closest('[data-rm]'); if(!b) return;
+  var id=+b.getAttribute('data-rm');
+  bk.photos=bk.photos.filter(function(p){return p.id!==id;});
+  renderThumbs(); input.focus();
+});
+['dragenter','dragover'].forEach(function(t){drop.addEventListener(t,function(e){e.preventDefault();drop.classList.add('is-over');});});
+['dragleave','drop'].forEach(function(t){drop.addEventListener(t,function(){drop.classList.remove('is-over');});});
+drop.addEventListener('drop',function(e){e.preventDefault();if(e.dataTransfer) addFiles(e.dataTransfer.files);});
+
+// récapitulatif
+function instrument(){var r=$('input[name="instrument"]:checked');return r?r.value:'';}
+function setDD(id,text,empty){var el=$(id);el.textContent=text;el.classList.toggle('is-empty',!!empty);}
+function updateRecap(){
+  if(bk.day) setDD('#r-date',longDate(bk.day).replace(/^./,function(c){return c.toUpperCase();})+(bk.slot?', '+bk.slot:' — heure à choisir'),!bk.slot);
+  else setDD('#r-date','Créneau à choisir',true);
+  var m=$('#f-modele').value.trim();
+  setDD('#r-inst',instrument()+(m?' · '+m:''),false);
+  var it=INTER_BY[sel.value];
+  setDD('#r-inter',it?it.label:'—',false);
+  $('#r-price').textContent=it?(it.price?euro(it.price):'Gratuit'):'—';
+  $('#r-price-label').textContent=it&&!it.price?'Tarif':'À partir de';
+  var n=bk.photos.length;
+  setDD('#r-photos',n?(n+' photo'+(n>1?'s':'')+' à joindre'):'Aucune',!n);
+}
+$('#f-modele').addEventListener('input',updateRecap);
+
+// validation + mailto
+function showErr(id,msg,field){var el=$('#'+id);el.textContent=msg;el.hidden=false;if(field) field.setAttribute('aria-invalid','true');}
+function hideErr(id,field){var el=$('#'+id);if(el){el.hidden=true;el.textContent='';}if(field) field.removeAttribute('aria-invalid');}
+['f-nom','f-tel','f-mail'].forEach(function(fid){
+  $('#'+fid).addEventListener('input',function(){hideErr('err-'+fid.slice(2),this);});
+});
+function validate(){
+  var errs=[], nom=$('#f-nom'), tel=$('#f-tel'), mail=$('#f-mail');
+  if(!bk.day||!bk.slot){
+    var m=!bk.day?'Choisissez un jour de dépôt.':'Choisissez une heure de dépôt.';
+    showErr('err-slot',m); errs.push({msg:m,target:bk.day?'#slots':'#cal-grid'});
+  }
+  if(!nom.value.trim()){showErr('err-nom','Indiquez votre nom.',nom);errs.push({msg:'Indiquez votre nom.',target:'#f-nom'});}
+  else hideErr('err-nom',nom);
+  var digits=tel.value.replace(/\D/g,'');
+  if(digits.length<10){showErr('err-tel','Indiquez un numéro de téléphone complet (10 chiffres).',tel);errs.push({msg:'Indiquez un numéro de téléphone complet.',target:'#f-tel'});}
+  else hideErr('err-tel',tel);
+  if(mail.value.trim()&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail.value.trim())){showErr('err-mail','Cette adresse e-mail semble incomplète.',mail);errs.push({msg:'Vérifiez votre adresse e-mail.',target:'#f-mail'});}
+  else hideErr('err-mail',mail);
+  return errs;
+}
+function buildMail(){
+  var it=INTER_BY[sel.value], m=$('#f-modele').value.trim(), msg=$('#f-msg').value.trim();
+  var when=longDate(bk.day)+' '+bk.day.getFullYear()+' à '+bk.slot;
+  var L=[];
+  L.push('Bonjour,','','Je souhaite déposer un instrument à l’atelier.','');
+  L.push('Créneau souhaité : '+when);
+  L.push('Instrument : '+instrument()+(m?' — '+m:''));
+  L.push('Intervention : '+it.label+(it.price?' (à partir de '+it.price+' €)':' (gratuit)'));
+  var nl=notedList();
+  if(nl.length){L.push('','Ce que j’ai constaté :');nl.forEach(function(x){L.push('- '+x.zone+' : « '+x.text+' »');});}
+  if(bk.photos.length){L.push('','Photos : '+bk.photos.length+' photo'+(bk.photos.length>1?'s':'')+' jointe'+(bk.photos.length>1?'s':'')+' à cet e-mail ('+bk.photos.map(function(p){return p.name;}).join(', ')+')');}
+  if(msg){L.push('','Message :',msg);}
+  L.push('','Nom : '+$('#f-nom').value.trim(),'Téléphone : '+$('#f-tel').value.trim());
+  if($('#f-mail').value.trim()) L.push('E-mail : '+$('#f-mail').value.trim());
+  L.push('','Merci, à bientôt !');
+  var subject='Dépôt d’instrument — '+longDate(bk.day)+', '+bk.slot;
+  var body=L.join('\r\n');
+  return {href:'mailto:atelier@corde-sensible.fr?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body),text:'Objet : '+subject+'\n\n'+L.join('\n')};
+}
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var errs=validate(), sum=$('#err-summary');
+  if(errs.length){
+    sum.innerHTML='<p>Il manque '+(errs.length>1?errs.length+' informations':'une information')+'&nbsp;:</p><ul>'+errs.map(function(x){return '<li><a href="'+x.target+'">'+x.msg+'</a></li>';}).join('')+'</ul>';
+    sum.hidden=false; sum.focus();
+    return;
+  }
+  sum.hidden=true;
+  var mail=buildMail();
+  var n=bk.photos.length;
+  $('#done-msg').innerHTML='<b>Votre messagerie s’ouvre avec le bon de dépôt prérempli.</b> '+(n?'Pensez à y joindre vos '+(n>1?n+' photos':'photo')+'&nbsp;: elles ne partent pas toutes seules.':'Relisez-le, puis envoyez-le.');
+  $('#done-text').value=mail.text;
+  $('#done').hidden=false;
+  window.location.href=mail.href;
+});
+$('#err-summary').addEventListener('click',function(e){
+  var a=e.target.closest('a'); if(!a) return;
+  e.preventDefault();
+  var t=$(a.getAttribute('href'));
+  if(t){
+    var f=t.matches('input,select,textarea,button')?t:(t.querySelector('button:not(:disabled)')||t);
+    t.scrollIntoView({behavior:reduced()?'auto':'smooth',block:'center'});
+    if(f.focus) f.focus({preventScroll:true});
+  }
+});
+$('#done-copy').addEventListener('click',function(){
+  var ta=$('#done-text'), b=this;
+  function ok(){b.textContent='Texte copié';setTimeout(function(){b.textContent='Copier le texte';},2200);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(ok,function(){ta.select();});}
+  else{ta.select();try{doc.execCommand('copy');ok();}catch(err){}}
+});
+buildCalendar();
+updateRecap();
+
+/* =====================================================
+   DIVERS : lampe témoin, horaires, en-tête, menu, apparitions
+   ===================================================== */
+(function(){
+  var wd, mins;
+  try{
+    var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+    var o={};parts.forEach(function(p){o[p.type]=p.value;});
+    wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(o.weekday);
+    mins=(+o.hour%24)*60+(+o.minute);
+    if(wd<0||isNaN(mins)) throw 0;
+  }catch(e){var d=new Date();wd=d.getDay();mins=d.getHours()*60+d.getMinutes();}
+  var H={2:[[600,780],[840,1140]],3:[[600,780],[840,1140]],4:[[600,780],[840,1140]],5:[[600,780],[840,1140]],6:[[600,1020]]};
+  function fmt(m){var h=Math.floor(m/60),mm=m%60;return h+NB+'h'+(mm?String(mm).padStart(2,'0'):'');}
+  var state, sub, open=false, today=H[wd]||[];
+  for(var i=0;i<today.length;i++){
+    if(mins>=today[i][0]&&mins<today[i][1]){open=true;state='Atelier ouvert';sub='jusqu’à '+fmt(today[i][1]);break;}
+  }
+  if(!open){
+    var next=null;
+    for(i=0;i<today.length;i++){if(mins<today[i][0]){next={d:0,m:today[i][0]};break;}}
+    if(!next){for(var k=1;k<=7;k++){var w=(wd+k)%7;if(H[w]){next={d:k,m:H[w][0][0],w:w};break;}}}
+    var lunch=next&&next.d===0&&today.length>1&&mins>=today[0][1];
+    state=lunch?'Pause déjeuner':'Atelier fermé';
+    var when=next.d===0?'à '+fmt(next.m):(next.d===1?'demain à '+fmt(next.m):DAYS[next.w]+' à '+fmt(next.m));
+    sub='réouverture '+when;
+  }
+  var pilot=$('#pilot');
+  if(pilot){pilot.classList.toggle('is-off',!open);$('#pilot-state').textContent=state;$('#pilot-sub').textContent=sub;}
+  var row=$('#hours tr[data-d="'+wd+'"]'); if(row) row.classList.add('is-today');
+})();
+
+var top=$('#top');
+function onScroll(){top.classList.toggle('is-scrolled',window.scrollY>8);}
+window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+var menuBtn=$('.menu-btn'), nav=$('#nav');
+menuBtn.addEventListener('click',function(){
+  var open=menuBtn.getAttribute('aria-expanded')!=='true';
+  menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  nav.classList.toggle('is-open',open); top.classList.toggle('menu-open',open);
+});
+nav.addEventListener('click',function(e){
+  if(e.target.closest('a')&&menuBtn.getAttribute('aria-expanded')==='true'){
+    menuBtn.setAttribute('aria-expanded','false');nav.classList.remove('is-open');top.classList.remove('menu-open');
+  }
+});
+doc.addEventListener('keydown',function(e){
+  if(e.key==='Escape'&&menuBtn.getAttribute('aria-expanded')==='true'){menuBtn.click();menuBtn.focus();}
+});
+
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1646 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadre &amp; Lumière · Encadreur d'art aux Chartrons, Bordeaux</title>
+<meta name="description" content="Atelier d'encadrement sur mesure, restauration de cadres anciens et dorure à la feuille, quartier des Chartrons à Bordeaux. Composez votre cadre en ligne et voyez-le au mur.">
+<meta name="theme-color" content="#F2EDE5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* ---------- Propriétés animables ---------- */
+@property --px{syntax:'<number>';inherits:true;initial-value:.3}
+@property --py{syntax:'<number>';inherits:true;initial-value:.22}
+@property --fw{syntax:'<length>';inherits:true;initial-value:0px}
+@property --fh{syntax:'<length>';inherits:true;initial-value:0px}
+@property --mw{syntax:'<length>';inherits:true;initial-value:0px}
+@property --pp{syntax:'<length>';inherits:true;initial-value:0px}
+@property --bv{syntax:'<length>';inherits:true;initial-value:0px}
+@property --s{syntax:'<length>';inherits:true;initial-value:4px}
+@property --d{syntax:'<length>';inherits:true;initial-value:8px}
+@property --g0{syntax:'<number>';inherits:true;initial-value:0}
+@property --g1{syntax:'<number>';inherits:true;initial-value:0}
+@property --g2{syntax:'<number>';inherits:true;initial-value:0}
+@property --g3{syntax:'<number>';inherits:true;initial-value:0}
+
+:root{
+  --mur-page:#F2EDE5;
+  --mur-2:#EAE3D7;
+  --papier:#FBF8F2;
+  --encre:#1E1A15;
+  --encre-2:#5C5449;
+  --ligne:rgba(30,26,21,.15);
+  --or:#B58B43;
+  --or-trait:#9C7630;
+  --or-texte:#7A5A20;
+  --nuit:#1A1713;
+  --serif:'Instrument Serif','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --sans:'Instrument Sans','Avenir Next','Segoe UI',system-ui,sans-serif;
+  --mono:'DM Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --gouttiere:clamp(16px,4vw,48px);
+  --max:1320px;
+  --bruit-fin:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='b' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32 0 0 0 0 .27 0 0 0 0 .2 .24 0 0 0 -.06'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23b)'/%3E%3C/svg%3E");
+  --bruit-large:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520'%3E%3Cfilter id='m' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.007' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 .2 0 0 0 -.062'/%3E%3C/filter%3E%3Crect width='520' height='520' filter='url(%23m)'/%3E%3C/svg%3E");
+  --tex-bois-h:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='64'%3E%3Cfilter id='w' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.005 .3' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .11 0 0 0 0 .04 1.7 0 0 0 -.68'/%3E%3C/filter%3E%3Crect width='420' height='64' filter='url(%23w)'/%3E%3C/svg%3E");
+  --tex-bois-v:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='420'%3E%3Cfilter id='w' x='0' y='0' width='1' height='1'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.3 .005' numOctaves='3' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .11 0 0 0 0 .04 1.7 0 0 0 -.68'/%3E%3C/filter%3E%3Crect width='64' height='420' filter='url(%23w)'/%3E%3C/svg%3E");
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background-color:var(--mur-page);background-image:var(--bruit-fin),var(--bruit-large);color:var(--encre);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:clip}
+img,svg{max-width:100%}
+a{color:inherit}
+p{margin:0 0 1em}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1;letter-spacing:-.012em;margin:0}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--or-texte)}
+:focus-visible{outline:2px solid var(--or-texte);outline-offset:3px}
+::selection{background:#E3C77E;color:var(--encre)}
+.sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.evitement{position:absolute;left:16px;top:-80px;z-index:100;background:var(--encre);color:var(--papier);padding:10px 16px;text-decoration:none}
+.evitement:focus{top:12px}
+.conteneur{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gouttiere)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:500 12px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--encre-2)}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+
+/* ---------- Boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.7em;min-height:50px;padding:14px 24px;font:500 15px/1.2 var(--sans);letter-spacing:.01em;text-decoration:none;border:1px solid var(--encre);border-radius:2px;background:var(--encre);color:var(--papier);cursor:pointer;transition:background-color .25s,color .25s,border-color .25s}
+.btn:hover{background:#000}
+.btn .fl{transition:transform .3s}
+.btn:hover .fl{transform:translateX(4px)}
+.btn-ligne{background:transparent;color:var(--encre)}
+.btn-ligne:hover{background:var(--encre);color:var(--papier)}
+.lien{font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--or)}
+.lien:hover{text-decoration-color:currentColor}
+
+/* ---------- En-tête ---------- */
+.entete{position:sticky;top:0;z-index:50;background:rgba(242,237,229,.86);-webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.entete.defile{border-bottom-color:var(--ligne)}
+.entete-in{display:flex;align-items:center;gap:28px;height:76px}
+.marque{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--encre)}
+.marque svg{flex:none}
+.marque-nom{font:400 25px/1 var(--serif);letter-spacing:-.01em;white-space:nowrap}
+.marque-nom em{color:var(--or-texte)}
+.marque-lieu{display:block;font:500 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--encre-2);margin-top:5px}
+.nav{margin-left:auto;display:flex;align-items:center;gap:26px}
+.nav a{font-size:15px;text-decoration:none;color:var(--encre);position:relative;padding:6px 0}
+.nav a.btn{color:var(--papier);padding:10px 18px}
+.nav a.btn::after{display:none}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.entete-tel{font:500 13px var(--mono);letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.entete .btn{min-height:42px;padding:10px 18px;font-size:14px}
+.menu-btn{display:none;margin-left:auto;align-items:center;gap:10px;background:none;border:1px solid var(--encre);border-radius:2px;padding:9px 14px;font:500 14px var(--sans);color:var(--encre);cursor:pointer}
+.menu-btn i{display:block;width:16px;height:1.5px;background:currentColor;position:relative}
+.menu-btn i::before,.menu-btn i::after{content:"";position:absolute;left:0;width:16px;height:1.5px;background:currentColor;top:-5px}
+.menu-btn i::after{top:5px}
+
+/* ---------- Héros ---------- */
+.heros{padding:clamp(24px,4vw,48px) 0 clamp(56px,7vw,104px)}
+.heros-grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
+.heros h1{font-size:clamp(50px,6.4vw,98px);line-height:.95;letter-spacing:-.018em;margin:22px 0 26px}
+.chapeau{font-size:clamp(17px,1.35vw,19px);line-height:1.6;max-width:31em;color:var(--encre-2)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.faits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:44px 0 0;padding-top:22px;border-top:1px solid var(--ligne)}
+.faits div{display:flex;flex-direction:column-reverse;justify-content:flex-end;gap:6px}
+.faits dd{margin:0;font:400 clamp(28px,2.6vw,36px)/1 var(--serif)}
+.faits dt{font:500 11px/1.35 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2)}
+
+.mur-heros{position:relative;container-type:inline-size;aspect-ratio:1/.92;overflow:hidden;background-color:#E8E1D4;
+  background-image:radial-gradient(ellipse 48% 42% at 30% 30%,rgba(255,250,238,.85),rgba(255,250,238,0) 72%),radial-gradient(ellipse 34% 30% at 74% 28%,rgba(255,250,238,.5),rgba(255,250,238,0) 72%),linear-gradient(180deg,rgba(60,45,30,0) 55%,rgba(60,45,30,.08)),var(--bruit-fin),var(--bruit-large)}
+.mur-heros .plinthe{height:6cqw}
+.hf{--k:.62cqw}
+.hf-1{--mw:calc(5*var(--k));--pp:calc(7*var(--k));--bv:2px;--s:var(--k);--d:calc(3*var(--k));left:7cqw;top:17cqw;width:calc(64*var(--k));height:calc(74*var(--k));--ppc:#EFE5CF}
+.hf-2{--mw:calc(2*var(--k));--pp:calc(6*var(--k));--bv:1.5px;--s:var(--k);--d:calc(2.2*var(--k));left:56cqw;top:12cqw;width:calc(52*var(--k));height:calc(43*var(--k));--ppc:#F7F4EE}
+.hf-3{--mw:calc(3.5*var(--k));--pp:0px;--bv:0px;--s:var(--k);--d:calc(2.6*var(--k));left:61.5cqw;top:47cqw;width:calc(35*var(--k));height:calc(46.2*var(--k))}
+.applique-heros{position:absolute;left:calc(7cqw + 32*var(--k) - 8cqw);top:10.6cqw;width:16cqw;height:1.25cqw;z-index:3;--k:.62cqw}
+.applique-heros::before{content:"";position:absolute;inset:0;border-radius:99px;background:linear-gradient(180deg,#f6e2a8,#c99c4c 45%,#7c5a24 82%,#b48a45);box-shadow:0 .3cqw .5cqw rgba(0,0,0,.35)}
+.applique-heros::after{content:"";position:absolute;left:50%;bottom:100%;width:.45cqw;height:3.4cqw;transform:translateX(-50%);background:linear-gradient(90deg,#7c5a24,#e3c27a,#7c5a24)}
+.applique-heros span{position:absolute;left:-60%;right:-60%;top:.9cqw;height:30cqw;background:radial-gradient(ellipse 50% 70% at 50% 0%,rgba(255,229,175,.55),rgba(255,229,175,.16) 45%,rgba(255,229,175,0) 76%);mix-blend-mode:screen;pointer-events:none}
+.cartel{position:absolute;left:7cqw;top:67.5cqw;width:26cqw;z-index:2;background:#FBF9F4;padding:1.5cqw 1.7cqw;box-shadow:0 1px 2px rgba(0,0,0,.12),0 8px 12px -8px rgba(0,0,0,.25);font:400 clamp(8px,1.2cqw,11px)/1.5 var(--mono);color:#3b352d}
+.cartel em{display:block;margin-bottom:.35em;font:italic 400 clamp(11px,1.9cqw,16px)/1.15 var(--serif);color:var(--encre)}
+.heros .hf{animation:accrocher 1.1s cubic-bezier(.2,.7,.2,1) both}
+.heros .hf-2{animation-delay:.12s}.heros .hf-3{animation-delay:.24s}
+@keyframes accrocher{from{transform:translateY(-1.2cqw) rotate(-.4deg)}}
+
+/* ---------- Le cadre (moulure, passe-partout, verre) ---------- */
+.frame{position:absolute;padding:var(--mw);background:var(--base,#8a6a44);isolation:isolate;
+  box-shadow:0 0 0 .5px rgba(20,14,6,.35),0 calc(var(--d)*.08) calc(var(--d)*.16) rgba(28,20,10,.24),0 calc(var(--d)*.32) calc(var(--d)*.6) rgba(28,20,10,.16),0 calc(var(--d)*.95) calc(var(--d)*1.6) calc(var(--d)*-.2) rgba(28,20,10,.2),0 calc(var(--d)*2.3) calc(var(--d)*3.4) calc(var(--d)*-.6) rgba(28,20,10,.16)}
+.sd{position:absolute;display:block;z-index:1}
+.sd::before,.sd::after{content:"";position:absolute;inset:0}
+.sd.t{top:0;left:0;right:0;height:var(--mw);clip-path:polygon(0 0,100% 0,calc(100% - var(--mw)) 100%,var(--mw) 100%);background:linear-gradient(to bottom,var(--prof))}
+.sd.b{bottom:0;left:0;right:0;height:var(--mw);clip-path:polygon(var(--mw) 0,calc(100% - var(--mw)) 0,100% 100%,0 100%);background:linear-gradient(to top,var(--prof))}
+.sd.l{top:0;bottom:0;left:0;width:var(--mw);clip-path:polygon(0 0,100% var(--mw),100% calc(100% - var(--mw)),0 100%);background:linear-gradient(to right,var(--prof))}
+.sd.r{top:0;bottom:0;right:0;width:var(--mw);clip-path:polygon(0 var(--mw),100% 0,100% 100%,0 calc(100% - var(--mw)));background:linear-gradient(to left,var(--prof))}
+.sd.t::before{background:rgba(255,255,255,.1)}
+.sd.l::before{background:rgba(255,255,255,.03)}
+.sd.r::before{background:rgba(0,0,0,.1)}
+.sd.b::before{background:rgba(0,0,0,.2)}
+.sd::after{opacity:var(--grain-op,0);mix-blend-mode:multiply}
+.sd.t::after,.sd.b::after{background-image:var(--grain-h,none)}
+.sd.l::after,.sd.r::after{background-image:var(--grain-v,none)}
+.mat{position:relative;z-index:0;height:100%;padding:calc(var(--pp) - var(--bv));background-color:var(--ppc,#F7F4EE);background-image:var(--bruit-fin);transition:background-color .4s}
+.bevel{height:100%;border:var(--bv) solid;border-color:#cdc6b8 #e8e3d9 #fcfbf7 #e2ddd2}
+.art{position:relative;height:100%;overflow:hidden;background:#d9d2c4}
+.art svg,.art img{display:block;width:100%;height:100%}
+.art img{object-fit:cover}
+.art::after{content:"";position:absolute;inset:0;box-shadow:inset 0 1px 2px rgba(0,0,0,.22);pointer-events:none}
+.lip{position:absolute;inset:var(--mw);z-index:2;pointer-events:none;box-shadow:inset 0 calc(var(--s)*.5) calc(var(--s)*.9) rgba(20,14,6,.3),inset calc(var(--s)*.22) 0 calc(var(--s)*.5) rgba(20,14,6,.1),inset 0 0 0 1px rgba(20,14,6,.25)}
+.glass{--gx:calc(18% + var(--px)*46%);position:absolute;inset:var(--mw);z-index:3;pointer-events:none;
+  background:
+   linear-gradient(116deg,rgba(var(--tint),0) calc(var(--gx) - 20%),rgba(var(--tint),var(--g1)) calc(var(--gx) - 8%),rgba(var(--tint),var(--g2)) var(--gx),rgba(var(--tint),var(--g1)) calc(var(--gx) + 4%),rgba(var(--tint),0) calc(var(--gx) + 15%)),
+   linear-gradient(116deg,rgba(var(--tint),0) calc(var(--gx) + 21%),rgba(var(--tint),var(--g1)) calc(var(--gx) + 23%),rgba(var(--tint),0) calc(var(--gx) + 26%)),
+   radial-gradient(85% 55% at calc(90% - var(--px)*16%) -8%,rgba(var(--tint),var(--g3)),rgba(var(--tint),0) 70%),
+   linear-gradient(rgba(var(--tint),var(--g0)),rgba(var(--tint),var(--g0)));
+  transition:--g0 .5s,--g1 .5s,--g2 .5s,--g3 .5s}
+[data-verre="standard"] .glass,.glass[data-verre="standard"]{--g0:.04;--g1:.12;--g2:.34;--g3:.4;--tint:255,255,255}
+[data-verre="antireflet"] .glass,.glass[data-verre="antireflet"]{--g0:.07;--g1:.02;--g2:.06;--g3:.08;--tint:255,253,248}
+[data-verre="musee"] .glass,.glass[data-verre="musee"]{--g0:0;--g1:.018;--g2:.05;--g3:.06;--tint:196,176,255}
+.sheen{position:absolute;inset:0;z-index:4;pointer-events:none;padding:var(--mw);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  background:linear-gradient(118deg,transparent 0 40%,rgba(255,250,226,0) 42%,rgba(255,250,226,.92) 50%,rgba(255,250,226,0) 58%,transparent 60% 100%);
+  background-size:320% 320%;background-position:calc(20% + var(--px)*60%) calc(20% + var(--py)*60%);
+  mix-blend-mode:screen;opacity:var(--sheen-op,.2)}
+
+/* Moulures */
+.m-chene{--base:#b88a52;--prof:#6e4d27 0%,#c29560 5%,#dcb37b 10%,#d0a36b 22%,#c99b62 55%,#bf8f56 78%,#a07443 88%,#6e4c27 95%,#3f2a14 100%;--grain-h:var(--tex-bois-h);--grain-v:var(--tex-bois-v);--grain-op:.8;--sheen-op:.16}
+.m-noyer{--base:#4a301c;--prof:#1d1209 0%,#5d3d24 6%,#7d5536 12%,#69462b 24%,#583922 52%,#4a2f1b 74%,#3a2414 86%,#22150a 95%,#120a04 100%;--grain-h:var(--tex-bois-h);--grain-v:var(--tex-bois-v);--grain-op:1;--sheen-op:.22}
+.m-noir{--base:#1d1c1a;--prof:#0a0a09 0%,#2f2e2b 7%,#272624 16%,#201f1d 50%,#1a1917 82%,#0e0d0c 100%;--sheen-op:.07}
+.m-blanc{--base:#ecebe6;--prof:#b9b5ac 0%,#f5f4f0 6%,#ffffff 11%,#f3f2ed 22%,#edece7 60%,#e3e1da 82%,#ccc8be 93%,#a8a49a 100%;--sheen-op:.45}
+.m-dore{--base:#b48a35;--prof:#4f360b 0%,#a57b27 3%,#e9cd7d 6.5%,#fff0b5 8%,#c79b3f 11%,#7d5814 16%,#9c742a 24%,#d4b05c 34%,#f6df98 40%,#fff3c4 42%,#d9b25a 47%,#a77d2b 58%,#c9a14b 66%,#eed48a 71%,#b38631 76%,#7a5515 84%,#a57d2e 89%,#5a3d0c 95%,#2c1d05 100%;
+  --grain-h:repeating-linear-gradient(90deg,transparent 0 calc(var(--s)*7.6),rgba(90,58,8,.32) calc(var(--s)*7.6) calc(var(--s)*7.6 + 1px));
+  --grain-v:repeating-linear-gradient(180deg,transparent 0 calc(var(--s)*7.6),rgba(90,58,8,.32) calc(var(--s)*7.6) calc(var(--s)*7.6 + 1px));--grain-op:.55;--sheen-op:.95}
+.m-argent{--base:#9a9891;--prof:#3a3936 0%,#8f8d87 4%,#e6e4dd 8%,#f7f6f2 9.5%,#a3a19a 14%,#6c6a65 22%,#8d8b84 32%,#cfcdc5 42%,#eeede7 46%,#b4b2aa 54%,#83817b 68%,#b8b6ae 76%,#dddbd3 80%,#8c8a83 86%,#5b5a55 94%,#2a2927 100%;--sheen-op:.7}
+
+/* ---------- Scène du configurateur ---------- */
+.scene{--cy:48%;--mur:#ECE6DB;--cote:rgba(30,26,21,.62);position:relative;isolation:isolate;overflow:hidden;background-color:var(--mur);
+  background-image:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(255,255,255,.4),rgba(255,255,255,0) 70%),linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(40,30,20,.07)),var(--bruit-fin),var(--bruit-large);
+}
+.scene.anime{transition:background-color .6s,--fw .6s cubic-bezier(.2,.7,.2,1),--fh .6s cubic-bezier(.2,.7,.2,1),--mw .6s cubic-bezier(.2,.7,.2,1),--pp .6s cubic-bezier(.2,.7,.2,1),--bv .6s,--s .6s,--d .6s,--px .7s ease-out,--py .7s ease-out}
+.scene[data-mur="sauge"]{--mur:#B5BEA7}
+.scene[data-mur="argile"]{--mur:#D6B49E}
+.scene[data-mur="encre"]{--mur:#29333F;--cote:rgba(240,234,224,.72)}
+.scene[data-lumiere="soir"]{--cote:rgba(240,234,224,.6)}
+.plinthe{position:absolute;left:0;right:0;bottom:0;height:42px;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.12) 0,rgba(255,255,255,.4) 1.5px,rgba(255,255,255,.16) 4px,rgba(0,0,0,.02) 60%,rgba(0,0,0,.1) 100%);background-color:inherit}
+.plinthe::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:7px;background:linear-gradient(180deg,#a98b67,#8d7152)}
+.accroche{position:absolute;left:calc(50% - var(--fw)/2);top:calc(var(--cy) - var(--fh)/2);width:var(--fw);height:var(--fh)}
+.accroche .frame{inset:0;z-index:2}
+.cote{position:absolute;z-index:2;color:var(--cote);font:500 11px/1 var(--mono);letter-spacing:.06em;white-space:nowrap;pointer-events:none;transition:color .5s}
+.cote-h{left:0;right:0;top:calc(100% + 18px);height:9px;border-left:1px solid;border-right:1px solid}
+.cote-h::before{content:"";position:absolute;left:0;right:0;top:4px;border-top:1px solid;opacity:.55}
+.cote-h span{position:absolute;left:50%;top:15px;transform:translateX(-50%)}
+.cote-v{top:0;bottom:0;left:calc(100% + 18px);width:9px;border-top:1px solid;border-bottom:1px solid}
+.cote-v::before{content:"";position:absolute;top:0;bottom:0;left:4px;border-left:1px solid;opacity:.55}
+.cote-v span{position:absolute;top:50%;left:16px;transform:rotate(-90deg) translateX(-50%);transform-origin:0 0;writing-mode:horizontal-tb}
+.nuit{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:multiply;opacity:0;transition:opacity .7s;
+  background:radial-gradient(calc(var(--fw)*.72 + 150px) calc(var(--fh)*.78 + 140px) at 50% calc(var(--cy) - var(--fh)*.14),#fff8ea 0%,#f4e3c6 38%,#857565 80%,#4d443b 100%)}
+.scene[data-lumiere="soir"] .nuit{opacity:1}
+.applique{--aw:clamp(64px,calc(var(--fw)*.36),200px);position:absolute;z-index:5;left:calc(50% - var(--aw)/2);bottom:calc(100% + clamp(10px,calc(var(--s)*2.4),24px));width:var(--aw);height:10px;opacity:0;transition:opacity .7s;pointer-events:none}
+.applique::before{content:"";position:absolute;inset:0;border-radius:99px;background:linear-gradient(180deg,#f6e2a8,#c99c4c 45%,#7c5a24 82%,#b48a45);box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.applique::after{content:"";position:absolute;left:calc(50% - 1.5px);bottom:100%;width:3px;height:26px;background:linear-gradient(90deg,#7c5a24,#e3c27a,#7c5a24)}
+.applique .cone{position:absolute;left:-55%;right:-55%;top:7px;height:calc(var(--fh)*.8);background:radial-gradient(ellipse 52% 72% at 50% 0%,rgba(255,226,168,.6),rgba(255,226,168,.18) 45%,rgba(255,226,168,0) 76%);mix-blend-mode:screen}
+.scene[data-lumiere="soir"] .applique{opacity:1}
+.etiquette{position:absolute;left:16px;top:16px;z-index:6;background:rgba(251,248,242,.94);padding:10px 14px 10px;border:1px solid var(--ligne);box-shadow:0 10px 24px -14px rgba(0,0,0,.4)}
+.etiquette small{display:block;font:500 10px/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--encre-2)}
+.etiquette strong{display:block;font:400 32px/1.05 var(--serif);margin-top:3px;font-variant-numeric:tabular-nums}
+.etiquette span{display:block;font-size:11.5px;color:var(--encre-2)}
+.depot{position:absolute;inset:12px;z-index:7;display:grid;place-items:center;text-align:center;padding:20px;border:1.5px dashed var(--encre);background:rgba(251,248,242,.9);font:400 28px/1.15 var(--serif);opacity:0;pointer-events:none;transition:opacity .2s}
+.scene.survol .depot{opacity:1}
+.indice{position:absolute;right:14px;bottom:56px;z-index:6;font:500 10.5px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--cote);transition:opacity .4s}
+
+/* ---------- Sections ---------- */
+section{position:relative}
+.bloc{padding:clamp(72px,10vw,140px) 0}
+.titre-section{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.titre-section h2{font-size:clamp(42px,5.6vw,82px);line-height:.96;margin-top:18px}
+.titre-section p{color:var(--encre-2);margin:0;max-width:34em}
+
+.manifeste{padding:clamp(56px,7vw,104px) 0 clamp(24px,3vw,40px);border-top:1px solid var(--ligne)}
+.manifeste p{font:400 clamp(30px,4.1vw,60px)/1.1 var(--serif);letter-spacing:-.012em;margin:0;max-width:23em;text-wrap:balance}
+.manifeste em{color:var(--or-texte)}
+.manifeste .sep{display:inline-block;width:.18em;height:.18em;border-radius:50%;background:var(--or);vertical-align:.22em;margin:0 .12em}
+
+/* ---------- Configurateur ---------- */
+.config{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.config-vue{position:sticky;top:96px}
+.scene-principale{height:clamp(440px,calc(100vh - 300px),640px)}
+.cartel-vue{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;align-items:end;padding:16px 0 0}
+.cartel-vue .titre{font:italic 400 24px/1.1 var(--serif)}
+.cartel-vue .ligne{font:400 12.5px/1.5 var(--mono);color:var(--encre-2)}
+.cartel-vue .prix-c{grid-row:1/span 2;grid-column:2;text-align:right}
+.cartel-vue .prix-c small{display:block;font:500 10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--encre-2)}
+.cartel-vue .prix-c strong{font:400 40px/1 var(--serif)}
+
+.etapes{display:flex;flex-direction:column}
+.etape{border:0;border-top:1px solid var(--ligne);margin:0;padding:22px 0 26px;min-width:0}
+.etape:first-child{border-top-color:var(--encre);padding-top:18px}
+.etape>legend{float:left;width:100%;padding:0;margin:0 0 16px;display:flex;align-items:baseline;gap:12px}
+.etape>legend+*{clear:both}
+.num{font:500 12px var(--mono);color:var(--or-texte);letter-spacing:.06em}
+.etape-nom{font:400 30px/1 var(--serif)}
+.etape-val{margin-left:auto;font:italic 400 18px/1.2 var(--serif);color:var(--encre-2);text-align:right}
+.aide{font-size:13.5px;line-height:1.5;color:var(--encre-2);margin:10px 0 0}
+
+.tuiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tuile{position:relative;display:flex;flex-direction:column;gap:7px;cursor:pointer;min-width:0}
+.tuile-vis{display:block;aspect-ratio:1;background:#fff;padding:5px;border:1px solid var(--ligne);transition:border-color .2s,box-shadow .2s;overflow:hidden}
+.tuile-vis svg,.tuile-vis img{display:block;width:100%;height:100%;object-fit:cover}
+.tuile-nom{font-size:13px;line-height:1.25;color:var(--encre-2)}
+.tuile:hover .tuile-vis{border-color:rgba(30,26,21,.45)}
+.tuile:has(input:checked) .tuile-vis,.tuile.actif .tuile-vis{border-color:var(--encre);box-shadow:inset 0 0 0 1px var(--encre)}
+.tuile:has(input:checked) .tuile-nom,.tuile.actif .tuile-nom{color:var(--encre);font-weight:500}
+.tuile:has(input:focus-visible) .tuile-vis,#fichier:focus-visible+.tuile .tuile-vis{outline:2px solid var(--or-texte);outline-offset:2px}
+.tuile-import .tuile-vis{display:grid;place-items:center;background:transparent;border:1px dashed rgba(30,26,21,.45)}
+.tuile-import .plus{font:400 34px/1 var(--serif);color:var(--encre-2)}
+.importer{display:flex;align-items:center;gap:14px;margin-top:14px;padding:14px 16px;border:1px dashed rgba(30,26,21,.4);background:rgba(251,248,242,.6)}
+.importer label{flex:none;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:var(--encre);color:var(--papier);font:500 14px/1.2 var(--sans);cursor:pointer;border-radius:2px}
+.importer label:hover{background:#000}
+.importer p{margin:0;font-size:13px;line-height:1.45;color:var(--encre-2)}
+.message-import{font-size:13.5px;margin:10px 0 0;color:var(--or-texte);min-height:0}
+.message-import:empty{display:none}
+
+.dims{display:flex;align-items:flex-end;gap:10px;margin-top:20px;flex-wrap:wrap}
+.champ-dim{display:grid;gap:5px}
+.champ-dim span{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--encre-2)}
+.champ-dim .saisie{display:flex;align-items:center;border:1px solid rgba(30,26,21,.32);background:var(--papier);border-radius:2px}
+.champ-dim .saisie:focus-within{border-color:var(--encre);outline:2px solid var(--or-texte);outline-offset:1px}
+.champ-dim input{width:74px;border:0;background:transparent;padding:11px 0 11px 12px;font:400 20px/1 var(--serif);color:var(--encre);outline:none}
+.champ-dim input[aria-invalid="true"]{color:#9b2c1c}
+.champ-dim em{font-style:normal;font-size:13px;color:var(--encre-2);padding-right:12px}
+.fois{font:400 22px var(--serif);padding-bottom:10px;color:var(--encre-2)}
+.btn-pivot{display:inline-flex;align-items:center;gap:6px;height:46px;padding:0 14px;border:1px solid rgba(30,26,21,.32);background:transparent;border-radius:2px;font:500 13px var(--sans);color:var(--encre);cursor:pointer}
+.btn-pivot:hover{border-color:var(--encre)}
+.formats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.formats button{border:1px solid var(--ligne);background:transparent;border-radius:99px;padding:6px 12px;font:400 12.5px var(--mono);color:var(--encre);cursor:pointer}
+.formats button:hover{border-color:var(--encre)}
+.formats button[aria-pressed="true"]{background:var(--encre);color:var(--papier);border-color:var(--encre)}
+.note-dim{font-size:13px;margin:10px 0 0;color:var(--or-texte)}
+.note-dim:empty{display:none}
+
+.moulures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.carte{position:relative;display:flex;flex-direction:column;border:1px solid var(--ligne);background:var(--papier);cursor:pointer;transition:border-color .2s,box-shadow .2s;min-width:0}
+.carte:hover{border-color:rgba(30,26,21,.45)}
+.carte:has(input:checked){border-color:var(--encre);box-shadow:inset 0 0 0 1px var(--encre)}
+.carte:has(input:focus-visible){outline:2px solid var(--or-texte);outline-offset:2px}
+.coin{position:relative;display:block;height:58px;background:#f2ede4;overflow:hidden;--s:4px}
+.coin .sd.t{right:0;clip-path:polygon(0 0,100% 0,100% 100%,var(--mw) 100%)}
+.coin .sd.l{bottom:0;clip-path:polygon(0 0,100% var(--mw),100% 100%,0 100%)}
+.coin::after{content:"";position:absolute;left:var(--mw);top:var(--mw);right:0;bottom:0;box-shadow:inset 2px 3px 5px rgba(0,0,0,.2)}
+.coin .sheen{-webkit-mask:none;mask:none;clip-path:polygon(0 0,100% 0,100% var(--mw),var(--mw) var(--mw),var(--mw) 100%,0 100%)}
+.carte-txt{display:block;padding:9px 10px 11px}
+.carte-nom{display:block;font-size:14px;font-weight:500;line-height:1.25}
+.carte-info{display:block;font:400 11.5px/1.35 var(--mono);color:var(--encre-2);margin-top:4px}
+
+.curseur{display:grid;gap:4px}
+.curseur-tete{display:flex;justify-content:space-between;align-items:baseline}
+.curseur-tete label{font-size:14px;font-weight:500}
+.curseur-tete output{font:400 22px/1 var(--serif)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:32px;background:transparent;margin:0;cursor:pointer;--pc:50%}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,var(--encre) var(--pc),rgba(30,26,21,.2) var(--pc))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-11px;border-radius:50%;background:var(--papier);border:1.5px solid var(--encre);box-shadow:0 3px 8px rgba(0,0,0,.15)}
+input[type=range]::-moz-range-track{height:2px;background:rgba(30,26,21,.2)}
+input[type=range]::-moz-range-progress{height:2px;background:var(--encre)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--papier);border:1.5px solid var(--encre)}
+input[type=range]:focus-visible{outline:none}
+input[type=range]:focus-visible::-webkit-slider-thumb{outline:2px solid var(--or-texte);outline-offset:3px}
+input[type=range]:focus-visible::-moz-range-thumb{outline:2px solid var(--or-texte);outline-offset:3px}
+.graduations{display:flex;justify-content:space-between;font:400 11px var(--mono);color:var(--encre-2)}
+.couleurs-pp{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pastille{position:relative;display:inline-flex;align-items:center;gap:9px;padding:6px 14px 6px 6px;border:1px solid var(--ligne);border-radius:99px;background:var(--papier);cursor:pointer;font-size:14px;transition:border-color .2s,box-shadow .2s}
+.pastille i{width:26px;height:26px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.16)}
+.pastille:hover{border-color:rgba(30,26,21,.45)}
+.pastille:has(input:checked){border-color:var(--encre);box-shadow:inset 0 0 0 1px var(--encre)}
+.pastille:has(input:focus-visible){outline:2px solid var(--or-texte);outline-offset:2px}
+.pastille:has(input:disabled){opacity:.45;cursor:not-allowed}
+
+.verres{display:grid;gap:8px}
+.verre{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center;padding:13px 16px;border:1px solid var(--ligne);background:var(--papier);cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.verre:hover{border-color:rgba(30,26,21,.45)}
+.verre:has(input:checked){border-color:var(--encre);box-shadow:inset 0 0 0 1px var(--encre)}
+.verre:has(input:focus-visible){outline:2px solid var(--or-texte);outline-offset:2px}
+.rond{grid-row:1/span 2;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--encre);display:grid;place-items:center}
+.verre:has(input:checked) .rond::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--encre)}
+.verre-nom{font-weight:500;font-size:15px}
+.verre-desc{grid-column:2;font-size:13px;line-height:1.4;color:var(--encre-2)}
+.verre-prix{grid-row:1/span 2;grid-column:3;font:400 12px var(--mono);color:var(--encre-2);text-align:right}
+.reflet-jauge{display:inline-flex;gap:2px;margin-left:8px;vertical-align:middle}
+.reflet-jauge b{width:10px;height:3px;background:rgba(30,26,21,.18)}
+.reflet-jauge b.on{background:var(--encre-2)}
+
+.murs{display:flex;flex-wrap:wrap;gap:8px}
+.segment{display:inline-flex;margin-top:14px;border:1px solid var(--encre);border-radius:99px;padding:3px}
+.segment label{position:relative;padding:8px 16px;border-radius:99px;cursor:pointer;font-size:14px;transition:background-color .25s,color .25s}
+.segment label:has(input:checked){background:var(--encre);color:var(--papier)}
+.segment label:has(input:focus-visible){outline:2px solid var(--or-texte);outline-offset:2px}
+
+.estim{margin-top:10px;background:var(--papier);border:1px solid var(--ligne);padding:24px 24px 22px;box-shadow:0 34px 60px -44px rgba(40,30,15,.45)}
+.estim h3{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--encre-2)}
+.lignes{margin:14px 0 0}
+.lignes div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px dashed rgba(30,26,21,.2);font-size:15px}
+.lignes dt span{display:block;font:400 12px/1.4 var(--mono);color:var(--encre-2);margin-top:2px}
+.lignes dd{margin:0;font-variant-numeric:tabular-nums;white-space:nowrap}
+.total{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:16px 0 4px}
+.total span{font-size:15px;font-weight:500}
+.total strong{font:400 54px/1 var(--serif);font-variant-numeric:tabular-nums}
+.total small{font:400 12px var(--mono);color:var(--encre-2)}
+.mention{font-size:13px;line-height:1.5;color:var(--encre-2);margin:6px 0 18px}
+.estim .btn{width:100%}
+.lien-partage{display:inline-block;margin-top:12px;background:none;border:0;padding:4px 0;font:500 13px var(--sans);color:var(--encre);cursor:pointer;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--or)}
+
+/* ---------- Métiers ---------- */
+.metiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--encre)}
+.metier{padding:30px 28px 34px;border-left:1px solid var(--ligne);display:flex;flex-direction:column}
+.metier:first-child{border-left:0;padding-left:0}
+.metier svg{width:58px;height:58px;color:var(--or-trait);margin-bottom:26px}
+.metier h3{font-size:31px;line-height:1.02;margin-bottom:14px}
+.metier p{font-size:15.5px;color:var(--encre-2)}
+.metier ul{list-style:none;margin:0 0 22px;padding:0;font:400 12.5px/1.5 var(--mono);color:var(--encre-2)}
+.metier li{padding:5px 0;border-top:1px dotted rgba(30,26,21,.22)}
+.des{margin-top:auto;display:flex;align-items:baseline;gap:8px;padding-top:6px}
+.des small{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--encre-2)}
+.des strong{font:400 34px/1 var(--serif)}
+
+/* ---------- Restauration (section sombre) ---------- */
+.sombre{background:var(--nuit);background-image:var(--bruit-fin);color:#EDE6DA;--ligne:rgba(237,230,218,.16)}
+.sombre .kicker{color:#BDB2A0}
+.sombre h2 em{color:#E2C27A}
+.sombre :focus-visible{outline-color:#E2C27A}
+.resto{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);align-items:center}
+.resto h2{font-size:clamp(42px,5.2vw,76px);line-height:.97;margin:18px 0 24px}
+.resto .texte p{color:#CFC6B7}
+.resto ol{list-style:none;margin:28px 0;padding:0;counter-reset:r}
+.resto li{display:grid;grid-template-columns:44px minmax(0,1fr);padding:12px 0;border-top:1px solid var(--ligne);font-size:15.5px;color:#E3DBCC}
+.resto li::before{counter-increment:r;content:counter(r,decimal-leading-zero);font:500 12px/1.9 var(--mono);color:#E2C27A}
+.tarifs-resto{display:flex;flex-wrap:wrap;gap:10px 28px;font:400 13px var(--mono);color:#BDB2A0}
+.tarifs-resto b{font:400 22px var(--serif);color:#F3EBDD;font-weight:400}
+.aa{position:relative;aspect-ratio:4/3;--pos:52%;overflow:hidden;box-shadow:0 50px 90px -50px rgba(0,0,0,.9);user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize;background:#000}
+.aa-couche{position:absolute;inset:0}
+.aa-couche svg{display:block;width:100%;height:100%}
+.aa-apres{clip-path:inset(0 0 0 var(--pos))}
+.aa-trait{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#F6E7BE;box-shadow:0 0 14px rgba(0,0,0,.6);pointer-events:none}
+.aa-poignee{position:absolute;top:50%;left:var(--pos);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#F6E7BE;color:#1A1713;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.5);pointer-events:none}
+.aa input{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.aa input:focus-visible~.aa-poignee{outline:2px solid #fff;outline-offset:4px}
+.aa-etiq{position:absolute;top:14px;z-index:2;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;background:rgba(20,16,12,.72);color:#F1E8D8;pointer-events:none}
+.aa-etiq.g{left:14px}.aa-etiq.d{right:14px}
+.legende-aa{font:400 12.5px/1.5 var(--mono);color:#A99F8F;margin-top:14px}
+
+/* ---------- Pratique & tarifs ---------- */
+.pratique{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,104px);align-items:start}
+.deroule{list-style:none;margin:0;padding:0;counter-reset:e}
+.deroule li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:2px 16px;padding:24px 0;border-top:1px solid var(--ligne)}
+.deroule li::before{counter-increment:e;content:counter(e,decimal-leading-zero);grid-row:span 2;font:italic 400 44px/1 var(--serif);color:var(--or-texte)}
+.deroule h3{font-size:27px;line-height:1.1;margin-bottom:6px}
+.deroule p{margin:0;font-size:15.5px;color:var(--encre-2)}
+.tarifs{background:var(--papier);border:1px solid var(--ligne);padding:clamp(22px,3vw,36px)}
+.tarifs h3{font-size:34px;margin-bottom:6px}
+.tarifs>p{font-size:14px;color:var(--encre-2)}
+.tarifs table{width:100%;border-collapse:collapse;margin-top:10px}
+.tarifs th,.tarifs td{padding:14px 0;border-top:1px solid var(--ligne);text-align:left;vertical-align:baseline;font-weight:400}
+.tarifs th{font-size:15.5px;padding-right:16px}
+.tarifs th span{display:block;font:400 12px/1.45 var(--mono);color:var(--encre-2);margin-top:3px}
+.tarifs td{text-align:right;white-space:nowrap;font:400 26px/1 var(--serif)}
+.tarifs td small{font:500 10.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--encre-2);margin-right:6px}
+.tarifs .pied{font-size:13px;color:var(--encre-2);margin:16px 0 0}
+
+/* ---------- Avis ---------- */
+.avis{border-top:1px solid var(--ligne)}
+.avis-grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.avis figure{margin:0;display:flex;flex-direction:column}
+.avis blockquote{margin:0}
+.avis blockquote p{font:400 clamp(22px,1.9vw,27px)/1.28 var(--serif);letter-spacing:-.005em}
+.avis blockquote p::before{content:"«\00a0";color:var(--or-texte)}
+.avis blockquote p::after{content:"\00a0»";color:var(--or-texte)}
+.avis figcaption{margin-top:auto;padding-top:16px;border-top:1px solid var(--ligne);font-size:14.5px}
+.avis figcaption span{display:block;font:400 12px/1.5 var(--mono);color:var(--encre-2);margin-top:2px}
+
+/* ---------- Devis & contact ---------- */
+.devis{background:var(--mur-2);background-image:var(--bruit-fin)}
+.devis-grille{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
+.recap{position:sticky;top:96px;background:var(--papier);border:1px solid var(--ligne);padding:18px;box-shadow:0 30px 60px -40px rgba(40,30,15,.4)}
+.scene-mini{height:250px}
+.scene-mini .plinthe{height:26px}
+.recap h3{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--encre-2);margin:18px 0 6px}
+.recap .titre{font:italic 400 26px/1.1 var(--serif);margin:0 0 8px}
+.recap ul{list-style:none;padding:0;margin:0;font-size:14.5px}
+.recap li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px dotted rgba(30,26,21,.22)}
+.recap li span:first-child{color:var(--encre-2)}
+.recap li span:last-child{text-align:right}
+.recap .total{padding-top:12px}
+.recap .total strong{font-size:40px}
+.recap .modif{font-size:13.5px}
+.formulaire{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 20px}
+.champ{display:grid;gap:7px;min-width:0}
+.champ.large{grid-column:1/-1}
+.champ label,.champ legend{font-size:14px;font-weight:500;padding:0}
+.champ label small{font-weight:400;color:var(--encre-2)}
+.champ input[type=text],.champ input[type=tel],.champ select,.champ textarea{width:100%;font:400 16px/1.4 var(--sans);color:var(--encre);background:var(--papier);border:1px solid rgba(30,26,21,.32);border-radius:2px;padding:13px 14px;transition:border-color .2s}
+.champ select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--encre) 50%),linear-gradient(135deg,var(--encre) 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 15px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:40px}
+.champ textarea{min-height:130px;resize:vertical}
+.champ input:focus-visible,.champ select:focus-visible,.champ textarea:focus-visible{outline:2px solid var(--or-texte);outline-offset:1px;border-color:var(--encre)}
+fieldset.champ{border:0;margin:0;padding:0}
+.choix-ligne{display:flex;flex-wrap:wrap;gap:8px}
+.choix-ligne label{position:relative;display:inline-flex;align-items:center;gap:9px;padding:11px 14px;border:1px solid rgba(30,26,21,.32);background:var(--papier);border-radius:2px;font-size:15px;font-weight:400;cursor:pointer}
+.choix-ligne label:has(input:checked){border-color:var(--encre);box-shadow:inset 0 0 0 1px var(--encre)}
+.choix-ligne label:has(input:focus-visible){outline:2px solid var(--or-texte);outline-offset:2px}
+.choix-ligne .rond{width:16px;height:16px}
+.choix-ligne label:has(input:checked) .rond::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--encre)}
+.case{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;cursor:pointer}
+.case input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--encre);flex:none}
+.envoi{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.confirm{grid-column:1/-1;margin:0;padding:14px 16px;border-left:2px solid var(--or);background:rgba(251,248,242,.7);font-size:14.5px}
+.confirm:empty{display:none}
+.infos{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(56px,7vw,96px);padding-top:32px;border-top:1px solid var(--encre)}
+.infos h3{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--encre-2);margin-bottom:14px}
+.infos p,.infos dl{font-size:15.5px;margin:0}
+.infos .grand{font:400 26px/1.2 var(--serif);margin-bottom:8px}
+.infos dl div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dotted rgba(30,26,21,.22)}
+.infos dd{margin:0;text-align:right}
+.plan{margin-top:16px;border:1px solid var(--ligne);display:block;width:100%;height:auto;background:#EFE8DC}
+
+/* ---------- Pied de page ---------- */
+.pied-page{padding:clamp(56px,8vw,104px) 0 28px;border-top:1px solid var(--ligne)}
+.pied-marque{font:400 clamp(52px,11.6vw,176px)/.9 var(--serif);letter-spacing:-.03em;margin:0 0 clamp(28px,4vw,48px)}
+.pied-marque em{color:var(--or-texte)}
+.pied-bas{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:baseline;padding-top:22px;border-top:1px solid var(--ligne);font-size:14px;color:var(--encre-2)}
+.pied-bas nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.pied-bas a{text-decoration:none}
+.pied-bas a:hover{text-decoration:underline;text-underline-offset:3px}
+.fictif{font:500 12.5px var(--mono);letter-spacing:.04em;color:var(--encre)}
+.fictif a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--or)}
+
+/* ---------- Apparitions ---------- */
+.js-rv .rv{opacity:0;transform:translateY(16px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js-rv .rv.vu{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){
+  .nav{gap:18px}.entete-tel{display:none}
+  .metiers{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metier:nth-child(3){border-left:0;padding-left:0}
+  .metier:nth-child(n+3){border-top:1px solid var(--ligne)}
+}
+@media (max-width:980px){
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;background:var(--mur-page);border-bottom:1px solid var(--ligne);padding:8px var(--gouttiere) 20px}
+  .nav.ouvert{display:flex}
+  .nav a{font:400 26px/1.2 var(--serif);padding:12px 0;border-bottom:1px solid var(--ligne)}
+  .nav a::after{display:none}
+  .nav .btn{margin-top:16px;font:500 15px var(--sans)}
+  .nav .entete-tel{display:block;font:500 14px var(--mono);border:0}
+  .menu-btn{display:inline-flex}
+  .entete-in{height:64px}
+  html{scroll-padding-top:72px}
+  .heros-grille,.config,.resto,.pratique,.devis-grille,.titre-section{grid-template-columns:minmax(0,1fr)}
+  .config-vue{top:64px;z-index:20;margin:0 calc(var(--gouttiere)*-1)}
+  .scene-principale{height:clamp(300px,86vw,460px)}
+  .cartel-vue{display:none}
+  .recap{position:relative;top:auto}
+  .infos{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .infos>div:first-child{grid-column:1/-1}
+  .avis-grille{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:980px) and (max-height:620px){.config-vue{position:relative;top:auto}}
+@media (max-width:640px){
+  body{font-size:16px}
+  .marque-nom{font-size:21px}
+  .marque-lieu{font-size:9px}
+  .faits{gap:12px}
+  .faits dt{font-size:10px}
+  .cartel{display:none}
+  .tuiles{gap:8px}
+  .tuile-nom{font-size:12px}
+  .moulures{gap:8px}
+  .carte-txt{padding:8px 8px 9px}
+  .carte-nom{font-size:13px}
+  .carte-info{font-size:10.5px}
+  .etape-nom{font-size:27px}
+  .importer{flex-direction:column;align-items:flex-start;gap:10px}
+  .metiers{grid-template-columns:minmax(0,1fr)}
+  .metier,.metier:nth-child(3){border-left:0;padding:28px 0 30px}
+  .metier+.metier{border-top:1px solid var(--ligne)}
+  .formulaire{grid-template-columns:minmax(0,1fr)}
+  .infos{grid-template-columns:minmax(0,1fr)}
+  .scene-principale{--cy:52%}
+  .scene-principale .plinthe{height:26px}
+  .cote-h{top:calc(100% + 12px)}.cote-h span{top:13px}
+  .etiquette{left:10px;top:10px;padding:7px 10px}
+  .etiquette strong{font-size:23px}
+  .etiquette span{display:none}
+  .indice{display:none}
+  .total strong{font-size:46px}
+  .deroule li{grid-template-columns:54px minmax(0,1fr)}
+  .deroule li::before{font-size:36px}
+  .tarifs td{font-size:22px}
+  .verre{padding:12px 13px;gap:2px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js-rv .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Œuvres de démonstration (SVG, réutilisées partout) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="papier-coupe" x="-3%" y="-3%" width="106%" height="106%">
+      <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="grain-papier" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 .3  0 0 0 0 .24  0 0 0 0 .16  .55 0 0 0 -.14"/>
+    </filter>
+    <filter id="grain-photo" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="12" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 .1  0 0 0 0 .08  0 0 0 0 .08  .5 0 0 0 -.16"/>
+    </filter>
+    <filter id="flou-doux" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <linearGradient id="dune-ciel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8E9BB5"/><stop offset=".38" stop-color="#C9B3B6"/><stop offset=".62" stop-color="#EFC6A8"/><stop offset=".72" stop-color="#F6D8BC"/>
+    </linearGradient>
+    <radialGradient id="dune-halo"><stop offset="0" stop-color="#FFF1D8" stop-opacity=".95"/><stop offset=".35" stop-color="#FBE0BF" stop-opacity=".55"/><stop offset="1" stop-color="#F6D3B4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dune-sable" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7BC93"/><stop offset=".5" stop-color="#D2A178"/><stop offset="1" stop-color="#B07A55"/></linearGradient>
+    <linearGradient id="dune-avant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C6A49"/><stop offset="1" stop-color="#6E4630"/></linearGradient>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#2a1a10" stop-opacity="0"/><stop offset="1" stop-color="#2a1a10" stop-opacity=".38"/></radialGradient>
+    <radialGradient id="vieilli" cx=".5" cy=".45" r=".8"><stop offset=".5" stop-color="#B89565" stop-opacity="0"/><stop offset="1" stop-color="#9C7A48" stop-opacity=".45"/></radialGradient>
+    <pattern id="vagues" width="26" height="16" patternUnits="userSpaceOnUse"><path d="M0 9 q6.5 -6 13 0 t13 0" fill="none" stroke="#E9DDC4" stroke-width="2"/></pattern>
+
+    <!-- Estuaire, fin d'après-midi : papiers découpés -->
+    <g id="art-estuaire">
+      <rect width="480" height="600" fill="#EDE2CB"/>
+      <g filter="url(#papier-coupe)">
+        <rect x="0" y="0" width="480" height="320" fill="#EAD6B4"/>
+        <circle cx="296" cy="208" r="114" fill="#D69E3E"/>
+        <rect x="354" y="62" width="36" height="266" fill="#F4EBD9"/>
+        <circle cx="96" cy="116" r="28" fill="#E3B699"/>
+        <path d="M0 256 C 72 206 156 214 236 320 L 0 320 Z" fill="#8FA087"/>
+        <path d="M0 288 C 44 266 96 270 136 320 L 0 320 Z" fill="#6C8266"/>
+        <rect x="0" y="318" width="480" height="98" fill="#B65738"/>
+        <rect x="0" y="318" width="480" height="9" fill="#9A462C"/>
+        <g fill="#1E2B41">
+          <path d="M14 416v-32a23 23 0 0 1 46 0v32z"/><path d="M82 416v-32a23 23 0 0 1 46 0v32z"/><path d="M150 416v-32a23 23 0 0 1 46 0v32z"/><path d="M218 416v-32a23 23 0 0 1 46 0v32z"/><path d="M286 416v-32a23 23 0 0 1 46 0v32z"/><path d="M354 416v-32a23 23 0 0 1 46 0v32z"/><path d="M422 416v-32a23 23 0 0 1 46 0v32z"/>
+        </g>
+        <rect x="0" y="414" width="480" height="186" fill="#2C3D59"/>
+        <g fill="#D69E3E"><rect x="258" y="434" width="80" height="6"/><rect x="268" y="454" width="60" height="5"/><rect x="279" y="472" width="40" height="4"/><rect x="287" y="490" width="24" height="4"/><rect x="294" y="508" width="11" height="3"/></g>
+        <g stroke="#9FB2C7" stroke-width="2" opacity=".6"><path d="M28 448H168"/><path d="M372 462H458"/><path d="M58 522H222"/><path d="M338 550H452"/><path d="M118 576H262"/></g>
+        <path d="M30 566 C 110 540 170 548 214 562" fill="none" stroke="#EDE2CB" stroke-width="2.5" opacity=".8"/>
+      </g>
+      <rect width="480" height="600" filter="url(#grain-papier)"/>
+    </g>
+
+    <!-- Affiche ancienne : Chartrons -->
+    <g id="art-affiche">
+      <rect width="500" height="700" fill="#E9DCC1"/>
+      <circle cx="250" cy="300" r="150" fill="#C8643C"/>
+      <rect x="30" y="430" width="440" height="140" fill="#1F2E45"/>
+      <rect x="30" y="448" width="440" height="122" fill="url(#vagues)" opacity=".55"/>
+      <path d="M112 400 L388 400 L360 446 L142 446 Z" fill="#1F2E45"/>
+      <g stroke="#1F2E45" stroke-width="3"><path d="M188 400V200"/><path d="M252 400V168"/><path d="M316 400V204"/></g>
+      <g fill="#F4EBD6" stroke="#1F2E45" stroke-width="2">
+        <path d="M214 188H290L296 236H208Z"/><path d="M206 244H298L304 300H200Z"/><path d="M198 308H306L312 372H192Z"/>
+        <path d="M160 216H216L220 254H156Z"/><path d="M154 262H222L226 308H150Z"/><path d="M148 316H228L232 374H144Z"/>
+        <path d="M288 222H344L348 260H284Z"/><path d="M282 268H350L354 312H278Z"/><path d="M276 320H356L360 376H272Z"/>
+        <path d="M318 206L398 386H322Z"/>
+      </g>
+      <g fill="#1F2E45"><path d="M252 168l24 7-24 7z"/><path d="M188 200l18 5-18 5z"/><path d="M316 204l18 5-18 5z"/></g>
+      <rect x="22" y="22" width="456" height="656" fill="none" stroke="#1F2E45" stroke-width="2.5"/>
+      <rect x="31" y="31" width="438" height="638" fill="none" stroke="#1F2E45" stroke-width="1"/>
+      <text x="250" y="102" text-anchor="middle" fill="#1F2E45" style="font:700 66px 'Instrument Sans',sans-serif;font-stretch:75%;letter-spacing:7px">BORDEAUX</text>
+      <text x="250" y="140" text-anchor="middle" fill="#A9472A" style="font:italic 400 33px 'Instrument Serif',serif">les Chartrons en fête</text>
+      <text x="250" y="618" text-anchor="middle" fill="#1F2E45" style="font:700 34px 'Instrument Sans',sans-serif;font-stretch:75%;letter-spacing:12px">QUAI DES CHAIS</text>
+      <text x="250" y="648" text-anchor="middle" fill="#1F2E45" style="font:500 13px 'DM Mono',monospace;letter-spacing:3px">14 — 21 JUILLET 1974 · ENTRÉE LIBRE</text>
+      <rect width="500" height="700" fill="url(#vieilli)"/>
+      <g fill="#A47B45" opacity=".28" filter="url(#flou-doux)"><circle cx="420" cy="90" r="9"/><circle cx="78" cy="520" r="7"/><circle cx="440" cy="610" r="11"/><circle cx="96" cy="180" r="5"/></g>
+      <rect width="500" height="700" filter="url(#grain-papier)"/>
+    </g>
+
+    <!-- Tirage photo : Dune, 6 h 40 -->
+    <g id="art-dune">
+      <rect width="600" height="450" fill="url(#dune-ciel)"/>
+      <circle cx="430" cy="238" r="78" fill="url(#dune-halo)"/>
+      <circle cx="430" cy="238" r="12" fill="#FFF5E2"/>
+      <rect y="262" width="600" height="22" fill="#A6AAB6"/>
+      <rect y="265" width="600" height="2" fill="#F6E2CB" opacity=".7"/>
+      <rect x="360" y="268" width="140" height="2" fill="#FFF0DA" opacity=".8"/>
+      <path d="M0 304 C 90 236 190 208 300 236 C 400 262 470 298 600 290 V450 H0Z" fill="url(#dune-sable)"/>
+      <path d="M300 236 C 362 252 432 286 600 290 V450 H382 C 362 360 334 292 300 236Z" fill="#8E5E40" opacity=".5"/>
+      <path d="M58 270 C 140 222 230 212 300 236" fill="none" stroke="#F7DEC1" stroke-width="2" opacity=".75"/>
+      <path d="M0 392 C 120 342 262 350 420 402 C 500 426 560 432 600 430 V450 H0Z" fill="url(#dune-avant)"/>
+      <g stroke="#7A4F36" stroke-width="1.2" opacity=".45" fill="none"><path d="M40 420 C 120 396 200 398 280 414"/><path d="M90 436 C 170 418 250 420 330 432"/></g>
+      <rect width="600" height="450" fill="url(#vignette)"/>
+      <rect width="600" height="450" filter="url(#grain-photo)"/>
+    </g>
+  </defs>
+</svg>
+
+<a class="evitement" href="#composer">Aller directement au configurateur</a>
+
+<header class="entete" id="entete">
+  <div class="conteneur entete-in">
+    <a class="marque" href="#haut" aria-label="Cadre et Lumière, retour en haut de page">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1.5" y="1.5" width="31" height="31" fill="none" stroke="currentColor" stroke-width="2.4"/><rect x="8.5" y="8.5" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1"/><path d="M1.5 1.5l7 7M32.5 1.5l-7 7M1.5 32.5l7-7M32.5 32.5l-7-7" stroke="currentColor" stroke-width="1"/><circle cx="17" cy="17" r="3.2" fill="#B58B43"/></svg>
+      <span><span class="marque-nom">Cadre <em>&amp;</em> Lumière</span><span class="marque-lieu">Encadreur · Bordeaux</span></span>
+    </a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><i aria-hidden="true"></i>Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#atelier">L'atelier</a>
+      <a href="#composer">Composer un cadre</a>
+      <a href="#restauration">Restauration</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#devis">Contact</a>
+      <a class="entete-tel" href="tel:+33199002714">01 99 00 27 14</a>
+      <a class="btn" href="#devis">Demander un devis</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+
+<!-- ============ HÉROS ============ -->
+<section class="heros" aria-labelledby="titre-heros">
+  <div class="conteneur heros-grille">
+    <div>
+      <p class="kicker">Atelier d'encadrement · Les Chartrons, Bordeaux</p>
+      <h1 id="titre-heros">Ce que vous aimez mérite <em>un cadre juste.</em></h1>
+      <p class="chapeau">Affiches, photographies, aquarelles ou objets de famille&nbsp;: nous les encadrons sur mesure, au millimètre, dans notre atelier de la rue des Doreurs. Et nous rendons leur éclat aux cadres anciens, à la feuille d'or.</p>
+      <div class="actions">
+        <a class="btn" href="#composer">Composer mon cadre en ligne <span class="fl" aria-hidden="true">→</span></a>
+        <a class="btn btn-ligne" href="#devis">Venir à l'atelier</a>
+      </div>
+      <dl class="faits">
+        <div><dt>Ouvert en</dt><dd>2009</dd></div>
+        <div><dt>Délai moyen</dt><dd>10&nbsp;jours</dd></div>
+        <div><dt>Réponse au devis</dt><dd>24&nbsp;h</dd></div>
+      </dl>
+    </div>
+
+    <div class="mur-heros" id="mur-heros" role="img" aria-label="Un mur de galerie avec trois œuvres encadrées par l'atelier : une composition dans un cadre doré à la feuille, un tirage photographique en baguette noire et une affiche ancienne en noyer.">
+      <div class="applique-heros" aria-hidden="true"><span></span></div>
+      <div class="frame m-dore hf hf-1" aria-hidden="true">
+        <i class="sd t"></i><i class="sd r"></i><i class="sd b"></i><i class="sd l"></i>
+        <div class="mat"><div class="bevel"><div class="art"><svg viewBox="0 0 480 600" preserveAspectRatio="xMidYMid slice"><use href="#art-estuaire"/></svg></div></div></div>
+        <span class="lip"></span><span class="glass" data-verre="musee"></span><span class="sheen"></span>
+      </div>
+      <div class="frame m-noir hf hf-2" aria-hidden="true">
+        <i class="sd t"></i><i class="sd r"></i><i class="sd b"></i><i class="sd l"></i>
+        <div class="mat"><div class="bevel"><div class="art"><svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice"><use href="#art-dune"/></svg></div></div></div>
+        <span class="lip"></span><span class="glass" data-verre="standard"></span><span class="sheen"></span>
+      </div>
+      <div class="frame m-noyer hf hf-3" aria-hidden="true">
+        <i class="sd t"></i><i class="sd r"></i><i class="sd b"></i><i class="sd l"></i>
+        <div class="mat"><div class="bevel"><div class="art"><svg viewBox="0 0 500 700" preserveAspectRatio="xMidYMid slice"><use href="#art-affiche"/></svg></div></div></div>
+        <span class="lip"></span><span class="glass" data-verre="antireflet"></span><span class="sheen"></span>
+      </div>
+      <p class="cartel" aria-hidden="true"><em>Estuaire, fin d'après-midi</em>Papiers gouachés, 40&nbsp;×&nbsp;50&nbsp;cm<br>Doré à la feuille, verre musée</p>
+      <div class="plinthe" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MANIFESTE ============ -->
+<section class="manifeste" aria-label="Ce que nous encadrons">
+  <div class="conteneur">
+    <p class="rv">Nous encadrons des <em>affiches</em>, des <em>photographies</em>, des <em>aquarelles</em>, des gravures, des diplômes, des maillots dédicacés, des éventails, des broderies, des miroirs… et à peu près tout ce qui mérite de sortir du tiroir.</p>
+  </div>
+</section>
+
+<!-- ============ CONFIGURATEUR ============ -->
+<section class="bloc" id="composer" aria-labelledby="titre-composer" style="padding-top:clamp(40px,5vw,72px)">
+  <div class="conteneur">
+    <div class="titre-section">
+      <div>
+        <p class="kicker">01 — Configurateur</p>
+        <h2 id="titre-composer">Composez votre cadre, <em>voyez-le au mur.</em></h2>
+      </div>
+      <p>Choisissez la moulure, le passe-partout et le verre&nbsp;: l'aperçu et l'estimation changent à chaque geste. Essayez même avec une photo de votre œuvre, elle ne quitte jamais votre appareil.</p>
+    </div>
+
+    <div class="config">
+      <div class="config-vue">
+        <div class="scene scene-principale" id="scene" data-mur="blanc" data-lumiere="jour" data-verre="antireflet" role="img" aria-label="Aperçu du cadre">
+          <div class="etiquette" aria-hidden="true"><small>Estimation</small><strong data-r="total">185&nbsp;€</strong><span>TTC, fabrication comprise</span></div>
+          <div class="indice" aria-hidden="true">Bougez la souris : la lumière suit</div>
+          <div class="depot" aria-hidden="true">Déposez votre image<br>pour la voir encadrée</div>
+        </div>
+        <div class="cartel-vue" aria-hidden="true">
+          <div class="titre" data-r="oeuvre-nom">Estuaire, fin d'après-midi</div>
+          <div class="prix-c"><small>Estimation</small><strong data-r="total">185&nbsp;€</strong></div>
+          <div class="ligne"><span data-r="cartel-ligne">Chêne naturel · passe-partout crème 6 cm · verre anti-reflet</span><br><span data-r="hors-tout">Hors-tout 58 × 68 cm</span></div>
+        </div>
+      </div>
+
+      <form class="etapes" id="configurateur" onsubmit="return false" aria-label="Options d'encadrement">
+        <!-- 01 Œuvre -->
+        <fieldset class="etape">
+          <legend><span class="num">01</span><span class="etape-nom">L'œuvre</span><span class="etape-val" data-r="oeuvre-type">Composition</span></legend>
+          <div>
+            <div class="tuiles">
+              <label class="tuile"><input class="sr" type="radio" name="oeuvre" value="estuaire" checked><span class="tuile-vis"><svg viewBox="0 0 480 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-estuaire"/></svg></span><span class="tuile-nom">Composition</span></label>
+              <label class="tuile"><input class="sr" type="radio" name="oeuvre" value="affiche"><span class="tuile-vis"><svg viewBox="0 0 500 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-affiche"/></svg></span><span class="tuile-nom">Affiche</span></label>
+              <label class="tuile"><input class="sr" type="radio" name="oeuvre" value="dune"><span class="tuile-vis"><svg viewBox="0 0 600 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-dune"/></svg></span><span class="tuile-nom">Photographie</span></label>
+              <input class="sr" type="file" id="fichier" accept="image/*">
+              <label class="tuile tuile-import" for="fichier" id="tuile-perso"><span class="tuile-vis" id="vis-perso"><span class="plus" aria-hidden="true">+</span></span><span class="tuile-nom" id="nom-perso">Votre image</span></label>
+            </div>
+            <div class="importer">
+              <label for="fichier"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 11V2M4 5.5L8 1.5l4 4M2 10v4h12v-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Essayez avec votre image</label>
+              <p>Photographiez votre affiche, votre aquarelle ou votre tirage&nbsp;: l'image reste sur votre appareil, rien n'est envoyé. <span class="desktop-seul">Vous pouvez aussi la glisser sur le mur.</span></p>
+            </div>
+            <p class="message-import" id="message-import" role="status"></p>
+
+            <div class="dims">
+              <div class="champ-dim"><span id="lib-l">Largeur</span><div class="saisie"><input id="dim-l" type="text" inputmode="decimal" autocomplete="off" value="40" aria-labelledby="lib-l" aria-describedby="note-dim"><em>cm</em></div></div>
+              <span class="fois" aria-hidden="true">×</span>
+              <div class="champ-dim"><span id="lib-h">Hauteur</span><div class="saisie"><input id="dim-h" type="text" inputmode="decimal" autocomplete="off" value="50" aria-labelledby="lib-h" aria-describedby="note-dim"><em>cm</em></div></div>
+              <button class="btn-pivot" type="button" id="pivoter" aria-label="Pivoter : échanger la largeur et la hauteur"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13 6A5.5 5.5 0 0 0 3.2 4.2M3 10a5.5 5.5 0 0 0 9.8 1.8M3 1.5v3h3M13 14.5v-3h-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>Pivoter</button>
+            </div>
+            <div class="formats" role="group" aria-label="Formats courants">
+              <button type="button" data-f="21x29.7" aria-pressed="false">A4</button>
+              <button type="button" data-f="30x40" aria-pressed="false">30 × 40</button>
+              <button type="button" data-f="40x50" aria-pressed="false">40 × 50</button>
+              <button type="button" data-f="50x70" aria-pressed="false">50 × 70</button>
+              <button type="button" data-f="60x80" aria-pressed="false">60 × 80</button>
+              <button type="button" data-f="70x100" aria-pressed="false">70 × 100</button>
+            </div>
+            <p class="note-dim" id="note-dim" role="status"></p>
+          </div>
+        </fieldset>
+
+        <!-- 02 Moulure -->
+        <fieldset class="etape">
+          <legend><span class="num">02</span><span class="etape-nom">La moulure</span><span class="etape-val" data-r="moulure-nom">Chêne naturel</span></legend>
+          <div class="moulures" id="moulures"></div>
+        </fieldset>
+
+        <!-- 03 Passe-partout -->
+        <fieldset class="etape">
+          <legend><span class="num">03</span><span class="etape-nom">Le passe-partout</span><span class="etape-val" data-r="pp-court">Crème, 6 cm</span></legend>
+          <div>
+            <div class="curseur">
+              <div class="curseur-tete"><label for="pp">Largeur de la marge</label><output for="pp" id="pp-sortie">6 cm</output></div>
+              <input type="range" id="pp" min="0" max="12" step="0.5" value="6" aria-describedby="pp-aide">
+              <div class="graduations" aria-hidden="true"><span>Sans</span><span>3</span><span>6</span><span>9</span><span>12 cm</span></div>
+            </div>
+            <div class="couleurs-pp" role="radiogroup" aria-label="Couleur du passe-partout">
+              <label class="pastille" style="--c:#F7F4EE"><input class="sr" type="radio" name="ppc" value="blanc"><i aria-hidden="true"></i>Blanc</label>
+              <label class="pastille" style="--c:#EFE5CF"><input class="sr" type="radio" name="ppc" value="creme" checked><i aria-hidden="true"></i>Crème</label>
+              <label class="pastille" style="--c:#1C1B19"><input class="sr" type="radio" name="ppc" value="noir"><i aria-hidden="true"></i>Noir</label>
+            </div>
+            <p class="aide" id="pp-aide">Carton de conservation sans acide, biseau coupé à la main. Il laisse respirer l'œuvre et l'éloigne du verre.</p>
+          </div>
+        </fieldset>
+
+        <!-- 04 Verre -->
+        <fieldset class="etape">
+          <legend><span class="num">04</span><span class="etape-nom">Le verre</span><span class="etape-val" data-r="verre-nom">Anti-reflet</span></legend>
+          <div class="verres">
+            <label class="verre"><input class="sr" type="radio" name="verre" value="standard"><span class="rond" aria-hidden="true"></span><span class="verre-nom">Verre clair<span class="reflet-jauge" aria-hidden="true"><b class="on"></b><b class="on"></b><b class="on"></b></span></span><span class="verre-desc">Le classique, net et lumineux. Reflets visibles face à une fenêtre.</span><span class="verre-prix">40&nbsp;€/m²</span></label>
+            <label class="verre"><input class="sr" type="radio" name="verre" value="antireflet" checked><span class="rond" aria-hidden="true"></span><span class="verre-nom">Anti-reflet<span class="reflet-jauge" aria-hidden="true"><b class="on"></b><b></b><b></b></span></span><span class="verre-desc">Les reflets s'effacent, l'image reste lisible sous tous les angles.</span><span class="verre-prix">90&nbsp;€/m²</span></label>
+            <label class="verre"><input class="sr" type="radio" name="verre" value="musee"><span class="rond" aria-hidden="true"></span><span class="verre-nom">Verre musée<span class="reflet-jauge" aria-hidden="true"><b></b><b></b><b></b></span></span><span class="verre-desc">Quasi invisible et filtre 99&nbsp;% des UV. Pour les originaux et les tirages précieux.</span><span class="verre-prix">280&nbsp;€/m²</span></label>
+          </div>
+        </fieldset>
+
+        <!-- 05 Mur -->
+        <fieldset class="etape">
+          <legend><span class="num">05</span><span class="etape-nom">Votre mur</span><span class="etape-val" data-r="mur-nom">Blanc cassé, jour</span></legend>
+          <div>
+            <div class="murs" role="radiogroup" aria-label="Couleur du mur">
+              <label class="pastille" style="--c:#ECE6DB"><input class="sr" type="radio" name="mur" value="blanc" checked><i aria-hidden="true"></i>Blanc cassé</label>
+              <label class="pastille" style="--c:#B5BEA7"><input class="sr" type="radio" name="mur" value="sauge"><i aria-hidden="true"></i>Sauge</label>
+              <label class="pastille" style="--c:#D6B49E"><input class="sr" type="radio" name="mur" value="argile"><i aria-hidden="true"></i>Argile</label>
+              <label class="pastille" style="--c:#29333F"><input class="sr" type="radio" name="mur" value="encre"><i aria-hidden="true"></i>Bleu encre</label>
+            </div>
+            <div class="segment" role="radiogroup" aria-label="Éclairage">
+              <label><input class="sr" type="radio" name="lumiere" value="jour" checked>Lumière du jour</label>
+              <label><input class="sr" type="radio" name="lumiere" value="soir">Le soir, sous la lampe</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <!-- Estimation -->
+        <div class="estim" aria-labelledby="titre-estim">
+          <h3 id="titre-estim">Votre estimation</h3>
+          <dl class="lignes">
+            <div><dt>Moulure <span data-r="l-moulure">Chêne naturel · 2,52 m</span></dt><dd data-r="p-moulure">106&nbsp;€</dd></div>
+            <div><dt>Passe-partout <span data-r="l-pp">Crème · 6 cm</span></dt><dd data-r="p-pp">32&nbsp;€</dd></div>
+            <div><dt>Verre <span data-r="l-verre">Anti-reflet · 0,32 m²</span></dt><dd data-r="p-verre">29&nbsp;€</dd></div>
+            <div><dt>Montage <span>Dos de conservation, accroche</span></dt><dd data-r="p-montage">18&nbsp;€</dd></div>
+          </dl>
+          <div class="total"><span>Total estimé <small>TTC</small></span><strong data-r="total">185&nbsp;€</strong></div>
+          <p class="mention">Prix indicatif, confirmé à l'atelier après examen de l'œuvre. Livraison et pose sur Bordeaux Métropole en option.</p>
+          <a class="btn" href="#devis">Demander un devis pour ce cadre <span class="fl" aria-hidden="true">→</span></a>
+          <button type="button" class="lien-partage" id="copier-lien">Copier le lien de cette configuration</button>
+        </div>
+        <p class="sr" aria-live="polite" id="annonce"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ L'ATELIER ============ -->
+<section class="bloc" id="atelier" aria-labelledby="titre-atelier" style="border-top:1px solid var(--ligne)">
+  <div class="conteneur">
+    <div class="titre-section">
+      <div>
+        <p class="kicker">02 — L'atelier</p>
+        <h2 id="titre-atelier">Quatre savoir-faire, <em>un seul établi.</em></h2>
+      </div>
+      <p>Claire Vasseur, encadreuse, et Mathieu Lestrade, doreur-ornemaniste, ont ouvert l'atelier en 2009, à deux rues des antiquaires de la rue Notre-Dame. Tout est fait ici, à la main, et vous pouvez regarder.</p>
+    </div>
+    <div class="metiers">
+      <article class="metier rv">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="6" width="52" height="52"/><rect x="15" y="15" width="34" height="34"/><path d="M6 6l9 9M58 6l-9 9M6 58l9-9M58 58l-9-9"/><rect x="21" y="21" width="22" height="22" stroke-width="1"/><circle cx="36" cy="28" r="3.5"/><path d="M21 39l7-6 5 4 4-3 6 5"/></svg>
+        <h3>Encadrement sur mesure</h3>
+        <p>Affiches, photographies, aquarelles, gravures, diplômes. Plus de trois cents baguettes en bois massif, aluminium ou dorure, essayées directement sur votre œuvre.</p>
+        <ul><li>Passe-partout biseautés à la main</li><li>Montage de conservation, sans acide</li><li>Verre clair, anti-reflet ou musée</li></ul>
+        <p class="des"><small>À partir de</small><strong>46&nbsp;€</strong></p>
+      </article>
+      <article class="metier rv">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="6" y="8" width="52" height="48"/><rect x="14" y="16" width="36" height="32"/><path d="M6 8l8 8M58 8l-8 8M6 56l8-8M58 56l-8-8"/><path d="M27 16l5 10 5-10" stroke-width="1.2"/><circle cx="32" cy="33" r="7"/><circle cx="32" cy="33" r="3.5" stroke-width="1"/></svg>
+        <h3>Vitrines &amp; objets</h3>
+        <p>Maillots, médailles, éventails, souvenirs de famille&nbsp;: montés sans colle ni perçage, en caisse américaine ou en vitrine profonde, sur fond de lin ou de velours.</p>
+        <ul><li>Fixations réversibles, cousues main</li><li>Profondeur jusqu'à 12 cm</li><li>Fond de lin, velours ou papier</li></ul>
+        <p class="des"><small>À partir de</small><strong>120&nbsp;€</strong></p>
+      </article>
+      <article class="metier rv">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 58V20Q8 8 20 8h38"/><path d="M16 58V24q0-8 8-8h34"/><path d="M22 30c-1-6 5-9 9-6s1 9-4 7"/><path d="M30 22c3-5 10-5 12-1"/><path d="M22 30c-5 2-5 9-1 11"/><circle cx="12" cy="40" r="1.6"/><circle cx="12" cy="47" r="1.6"/><circle cx="12" cy="54" r="1.6"/><circle cx="40" cy="12" r="1.6"/><circle cx="47" cy="12" r="1.6"/><circle cx="54" cy="12" r="1.6"/></svg>
+        <h3>Restauration de cadres anciens</h3>
+        <p>Nettoyage, refixage de l'apprêt, reprise des ornements manquants moulés sur les parties intactes, patine à l'identique. Pour les particuliers comme pour les antiquaires du quartier.</p>
+        <ul><li>Constat et devis à l'atelier</li><li>Ornements en pâte, moulés sur place</li><li>Patine accordée à l'âge du cadre</li></ul>
+        <p class="des"><small>À partir de</small><strong>90&nbsp;€</strong></p>
+      </article>
+      <article class="metier rv">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M30 8l24 4-3 24-24-4z"/><path d="M33 14l15 2.5M32 20l15 2.5M31 26l15 2.5" stroke-width="1" opacity=".7"/><path d="M8 58l16-16"/><path d="M21 39c2-6 8-9 12-7-1 5-5 9-12 7z"/><path d="M5 55l6 6" stroke-width="2.4"/></svg>
+        <h3>Dorure à la feuille</h3>
+        <p>Dorure à l'eau sur apprêt traditionnel, or 23 carats, argent ou cuivre, brunie à la pierre d'agate. Pour un cadre, un miroir ou une pièce de mobilier.</p>
+        <ul><li>Or 23 carats, à l'eau ou à la mixtion</li><li>Brunissage à l'agate</li><li>Feuille d'argent, de cuivre, d'or blanc</li></ul>
+        <p class="des"><small>À partir de</small><strong>160&nbsp;€</strong></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESTAURATION ============ -->
+<section class="bloc sombre" id="restauration" aria-labelledby="titre-resto">
+  <div class="conteneur resto">
+    <div class="texte">
+      <p class="kicker">03 — Restauration &amp; dorure</p>
+      <h2 id="titre-resto">Rendre l'or <em>à un cadre de 1860.</em></h2>
+      <p>Ce cadre Napoléon&nbsp;III nous a été confié par une famille de Caudéran&nbsp;: apprêt soulevé, ornement d'angle brisé, dorure éteinte par un siècle de cheminée. Six semaines plus tard, il a retrouvé sa place au-dessus du salon, autour du portrait qu'il protège depuis quatre générations.</p>
+      <ol>
+        <li>Constat à l'atelier, photos et devis détaillé sous 48&nbsp;h.</li>
+        <li>Dépoussiérage, nettoyage doux, refixage de l'apprêt qui se soulève.</li>
+        <li>Reprise des ornements manquants, moulés sur les parties intactes.</li>
+        <li>Dorure à l'eau, or 23 carats, brunie à l'agate puis patinée.</li>
+      </ol>
+      <p class="tarifs-resto"><span>Nettoyage et refixage <b>dès 90&nbsp;€</b></span><span>Reprise d'ornements <b>dès 140&nbsp;€</b></span><span>Redorure <b>dès 160&nbsp;€</b></span></p>
+    </div>
+    <div>
+      <div class="aa rv" id="aa" style="--pos:36%">
+        <div class="aa-couche aa-avant" id="aa-avant" aria-hidden="true"></div>
+        <div class="aa-couche aa-apres" id="aa-apres" aria-hidden="true"></div>
+        <span class="aa-etiq g" aria-hidden="true">Avant</span><span class="aa-etiq d" aria-hidden="true">Après</span>
+        <span class="aa-trait" aria-hidden="true"></span>
+        <input type="range" id="aa-range" min="0" max="100" value="36" aria-label="Comparer avant et après restauration : faites glisser vers la gauche pour voir le cadre restauré">
+        <span class="aa-poignee" aria-hidden="true"><svg width="22" height="14" viewBox="0 0 22 14"><path d="M6 1L1 7l5 6M16 1l5 6-5 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
+      </div>
+      <p class="legende-aa">Angle supérieur gauche, cadre Napoléon III en bois et stuc doré, 62 × 78 cm. Faites glisser pour comparer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EN PRATIQUE / TARIFS ============ -->
+<section class="bloc" id="tarifs" aria-labelledby="titre-pratique">
+  <div class="conteneur">
+    <div class="titre-section">
+      <div>
+        <p class="kicker">04 — En pratique</p>
+        <h2 id="titre-pratique">Simple, du dépôt <em>à l'accrochage.</em></h2>
+      </div>
+      <p>Pas de catalogue à rallonge ni de mauvaise surprise au retrait&nbsp;: un devis ligne par ligne, un délai tenu, un cadre prêt à accrocher.</p>
+    </div>
+    <div class="pratique">
+      <ol class="deroule">
+        <li><h3>Vous passez à l'atelier</h3><p>Avec l'œuvre, ou une photo et ses dimensions. Nous posons les baguettes sur l'œuvre elle-même, à la lumière du jour, et nous choisissons ensemble.</p></li>
+        <li><h3>Le devis est ferme</h3><p>Chaque ligne est détaillée&nbsp;: moulure, passe-partout, verre, montage. Le prix annoncé est le prix payé.</p></li>
+        <li><h3>L'atelier fabrique</h3><p>Coupe d'onglets, assemblage, passe-partout biseauté à la main, montage sur carton de conservation. Dix jours en moyenne.</p></li>
+        <li><h3>Vous repartez prêt à accrocher</h3><p>Accroche posée, conseils de hauteur et de lumière. Livraison et pose possibles sur Bordeaux Métropole.</p></li>
+      </ol>
+      <div class="tarifs rv">
+        <h3>Quelques prix</h3>
+        <p>Exemples réels de l'atelier, TTC, fabrication et montage compris.</p>
+        <table>
+          <caption class="sr">Exemples de prix d'encadrement</caption>
+          <tbody>
+            <tr><th scope="row">Diplôme ou document A4<span>Noir mat · verre clair</span></th><td><small>dès</small>46&nbsp;€</td></tr>
+            <tr><th scope="row">Affiche 50 × 70 cm<span>Noir mat · verre clair</span></th><td><small>dès</small>99&nbsp;€</td></tr>
+            <tr><th scope="row">Photographie 30 × 40 cm<span>Blanc laqué · passe-partout 5 cm · verre clair</span></th><td>113&nbsp;€</td></tr>
+            <tr><th scope="row">Aquarelle 24 × 32 cm<span>Noyer · passe-partout 6 cm · anti-reflet</span></th><td>161&nbsp;€</td></tr>
+            <tr><th scope="row">Gravure ancienne 30 × 40 cm<span>Doré à la feuille · passe-partout 7 cm · verre musée</span></th><td>388&nbsp;€</td></tr>
+            <tr><th scope="row">Vitrine pour maillot<span>Noyer · fond de lin · verre clair</span></th><td><small>dès</small>240&nbsp;€</td></tr>
+          </tbody>
+        </table>
+        <p class="pied">Les cinq premiers prix sont calculés avec la même grille que le configurateur ci-dessus.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AVIS ============ -->
+<section class="bloc avis" aria-labelledby="titre-avis">
+  <div class="conteneur">
+    <div class="titre-section">
+      <div>
+        <p class="kicker">05 — Ils nous ont confié</p>
+        <h2 id="titre-avis">Des œuvres, <em>et leurs histoires.</em></h2>
+      </div>
+    </div>
+    <div class="avis-grille">
+      <figure class="rv">
+        <blockquote><p>J'ai apporté l'affiche du concert où mes parents se sont rencontrés, pliée en quatre depuis 1978. Claire a trouvé comment l'aplanir sans la coller. Elle est au-dessus du buffet, et tout le monde demande d'où elle vient.</p></blockquote>
+        <figcaption>Hélène M., Caudéran<span>Affiche · chêne naturel · anti-reflet</span></figcaption>
+      </figure>
+      <figure class="rv">
+        <blockquote><p>Le maillot du titre de 1999, signé par toute l'équipe, dormait dans une housse. Il est maintenant dans une vitrine en noyer, sur fond de lin. Mon fils dit que c'est la plus belle chose de l'appartement.</p></blockquote>
+        <figcaption>Julien R., La Bastide<span>Vitrine · noyer massif · fond de lin</span></figcaption>
+      </figure>
+      <figure class="rv">
+        <blockquote><p>Je leur confie les cadres anciens de la boutique depuis des années. Les reprises sont invisibles et la dorure ne fait jamais neuve&nbsp;: elle a l'âge du cadre. C'est exactement ce qu'on leur demande.</p></blockquote>
+        <figcaption>Bertrand D., antiquaire aux Chartrons<span>Restauration · redorure à la feuille</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEVIS ============ -->
+<section class="bloc devis" id="devis" aria-labelledby="titre-devis">
+  <div class="conteneur">
+    <div class="titre-section">
+      <div>
+        <p class="kicker">06 — Devis &amp; contact</p>
+        <h2 id="titre-devis">Parlons de <em>votre œuvre.</em></h2>
+      </div>
+      <p>Votre configuration est déjà reprise ci-dessous. Ajoutez un mot&nbsp;: votre messagerie s'ouvre avec le message rédigé, il ne reste qu'à l'envoyer, avec la photo de l'œuvre si vous l'avez.</p>
+    </div>
+    <div class="devis-grille">
+      <aside class="recap" aria-labelledby="titre-recap">
+        <div class="scene scene-mini" id="scene-mini" data-mur="blanc" data-lumiere="jour" data-verre="antireflet" role="img" aria-label="Aperçu de votre configuration"></div>
+        <h3 id="titre-recap">Votre configuration</h3>
+        <p class="titre" data-r="oeuvre-nom">Estuaire, fin d'après-midi</p>
+        <ul>
+          <li><span>Œuvre</span><span data-r="r-oeuvre">40 × 50 cm</span></li>
+          <li><span>Moulure</span><span data-r="moulure-nom">Chêne naturel</span></li>
+          <li><span>Passe-partout</span><span data-r="pp-court">Crème, 6 cm</span></li>
+          <li><span>Verre</span><span data-r="verre-nom">Anti-reflet</span></li>
+          <li><span>Hors-tout</span><span data-r="r-hors-tout">58 × 68 cm</span></li>
+        </ul>
+        <div class="total"><span>Estimation <small>TTC</small></span><strong data-r="total">185&nbsp;€</strong></div>
+        <a class="lien modif" href="#composer">Modifier la configuration</a>
+      </aside>
+
+      <form class="formulaire" id="form-devis" novalidate>
+        <div class="champ"><label for="f-nom">Votre nom</label><input type="text" id="f-nom" name="nom" autocomplete="name" required></div>
+        <div class="champ"><label for="f-tel">Téléphone <small>(facultatif)</small></label><input type="tel" id="f-tel" name="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="champ large"><label for="f-type">Ce que vous souhaitez encadrer</label>
+          <select id="f-type" name="type">
+            <option>Une affiche</option><option>Une photographie</option><option selected>Une aquarelle ou un dessin</option><option>Une gravure ou une estampe</option><option>Une toile</option><option>Un objet (vitrine)</option><option>Un cadre ancien à restaurer</option><option>Autre chose</option>
+          </select>
+        </div>
+        <fieldset class="champ large"><legend>Comment nous la confier</legend>
+          <div class="choix-ligne">
+            <label><input class="sr" type="radio" name="depot" value="Je passe à l'atelier" checked><span class="rond" aria-hidden="true"></span>Je passe à l'atelier</label>
+            <label><input class="sr" type="radio" name="depot" value="Enlèvement à domicile (Bordeaux Métropole)"><span class="rond" aria-hidden="true"></span>Enlèvement à domicile</label>
+          </div>
+        </fieldset>
+        <div class="champ large"><label for="f-msg">Votre message <small>(facultatif)</small></label><textarea id="f-msg" name="message" placeholder="Une date à respecter, une hésitation entre deux moulures, l'histoire de l'œuvre…"></textarea></div>
+        <label class="case large" style="grid-column:1/-1"><input type="checkbox" id="f-config" checked>Joindre ma configuration et l'estimation en ligne au message</label>
+        <div class="envoi">
+          <button class="btn" type="submit">Préparer mon e-mail <span class="fl" aria-hidden="true">→</span></button>
+          <button class="btn btn-ligne" type="button" id="copier-texte">Copier le texte</button>
+        </div>
+        <p class="confirm" id="confirm" role="status"></p>
+      </form>
+    </div>
+
+    <div class="infos">
+      <div>
+        <h3>L'atelier</h3>
+        <p class="grand">7 rue des Doreurs<br>33300 Bordeaux</p>
+        <p>Quartier des Chartrons, tram B arrêt Chartrons, à quatre minutes à pied.</p>
+        <svg class="plan" viewBox="0 0 360 200" role="img" aria-label="Plan : l'atelier est rue des Doreurs, entre le cours du Médoc et le quai des Chartrons, près de la Garonne.">
+          <rect width="360" height="200" fill="#EFE8DC"/>
+          <path d="M318 -10 C 280 40 268 100 286 150 S 336 210 330 230" fill="none" stroke="#BCC8CD" stroke-width="58"/>
+          <path d="M270 -10 C 236 40 224 100 242 150 S 290 210 286 230" fill="none" stroke="#FBF8F2" stroke-width="6"/>
+          <g stroke="#DCD2C2" stroke-width="3" fill="none"><path d="M0 36L236 26"/><path d="M0 132L232 132"/><path d="M0 176L258 182"/><path d="M58 -10L52 210"/><path d="M122 -10L118 210"/><path d="M186 -10L182 210"/></g>
+          <path d="M0 82L228 76" stroke="#FBF8F2" stroke-width="8"/>
+          <path d="M258 -10 C 224 40 212 100 230 150 S 278 210 274 230" fill="none" stroke="#8A7F70" stroke-width="1.5" stroke-dasharray="3 4"/>
+          <circle cx="224" cy="118" r="4" fill="#FBF8F2" stroke="#5C5449" stroke-width="1.5"/>
+          <text x="212" y="114" fill="#5C5449" style="font:500 8.5px 'DM Mono',monospace;letter-spacing:.5px" text-anchor="end">TRAM B</text>
+          <text x="212" y="125" fill="#5C5449" style="font:500 8.5px 'DM Mono',monospace;letter-spacing:.5px" text-anchor="end">CHARTRONS</text>
+          <text x="14" y="72" fill="#5C5449" style="font:500 8.5px 'DM Mono',monospace;letter-spacing:.5px">COURS DU MÉDOC</text>
+          <text transform="translate(300 120) rotate(78)" fill="#4F6670" style="font:500 10px 'DM Mono',monospace;letter-spacing:4px">GARONNE</text>
+          <path d="M90 82V132" stroke="#FBF8F2" stroke-width="5"/>
+          <circle cx="90" cy="108" r="17" fill="none" stroke="#B58B43" stroke-width="1.5"/>
+          <circle cx="90" cy="108" r="6" fill="#1E1A15"/>
+          <text x="90" y="156" text-anchor="middle" fill="#1E1A15" style="font:italic 400 16px 'Instrument Serif',serif">Cadre &amp; Lumière</text>
+        </svg>
+      </div>
+      <div>
+        <h3>Horaires</h3>
+        <dl>
+          <div><dt>Mardi au vendredi</dt><dd>10&nbsp;h – 13&nbsp;h<br>14&nbsp;h&nbsp;30 – 19&nbsp;h</dd></div>
+          <div><dt>Samedi</dt><dd>10&nbsp;h – 18&nbsp;h</dd></div>
+          <div><dt>Dimanche, lundi</dt><dd>Sur rendez-vous</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h3>Nous joindre</h3>
+        <p class="grand"><a href="tel:+33199002714" style="text-decoration:none">01 99 00 27 14</a></p>
+        <p><a class="lien" href="mailto:atelier@cadre-et-lumiere.fr">atelier@cadre-et-lumiere.fr</a></p>
+        <p style="margin-top:12px;color:var(--encre-2);font-size:14.5px">Pour une restauration, une photo de face et une photo de l'angle abîmé suffisent pour un premier avis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied-page">
+  <div class="conteneur">
+    <p class="pied-marque" aria-hidden="true">Cadre <em>&amp;</em> Lumière</p>
+    <div class="pied-bas">
+      <span>Encadrement sur mesure, restauration et dorure à la feuille · Bordeaux, Chartrons</span>
+      <nav aria-label="Pied de page"><a href="#composer">Configurateur</a><a href="#atelier">L'atelier</a><a href="#restauration">Restauration</a><a href="#devis">Contact</a></nav>
+      <p class="fictif" style="margin:0">Commerce fictif · site d'exemple conçu par <a href="../../index.html">DBWeb</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Données ---------- */
+  var EMAIL = 'atelier@cadre-et-lumiere.fr';
+  var MOULURES = {
+    chene:  { nom: 'Chêne naturel',     court: 'chêne naturel',     detail: 'Profil plat, huilé',        largeur: 3,   ml: 42 },
+    noyer:  { nom: 'Noyer massif',      court: 'noyer massif',      detail: 'Profil arrondi, ciré',      largeur: 3.5, ml: 58 },
+    noir:   { nom: 'Noir mat',          court: 'noir mat',          detail: 'Profil fin, teinté',        largeur: 2,   ml: 26 },
+    blanc:  { nom: 'Blanc laqué',       court: 'blanc laqué',       detail: 'Profil plat, laqué',        largeur: 2.5, ml: 32 },
+    dore:   { nom: 'Doré à la feuille', court: 'doré à la feuille', detail: 'Gorge, or 23 carats',       largeur: 5,   ml: 118 },
+    argent: { nom: 'Argent patiné',     court: 'argent patiné',     detail: 'Bombé, feuille d\'argent',  largeur: 4,   ml: 72 }
+  };
+  var VERRES = {
+    standard:   { nom: 'Verre clair', court: 'verre clair', m2: 40 },
+    antireflet: { nom: 'Anti-reflet', court: 'verre anti-reflet', m2: 90 },
+    musee:      { nom: 'Verre musée', court: 'verre musée', m2: 280 }
+  };
+  var PP = { blanc: { nom: 'Blanc', hex: '#F7F4EE' }, creme: { nom: 'Crème', hex: '#EFE5CF' }, noir: { nom: 'Noir', hex: '#1C1B19' } };
+  var MURS = { blanc: 'Blanc cassé', sauge: 'Sauge', argile: 'Argile', encre: 'Bleu encre' };
+  var OEUVRES = {
+    estuaire: { nom: 'Estuaire, fin d\'après-midi', type: 'Composition', vb: '0 0 480 600', l: 40, h: 50 },
+    affiche:  { nom: 'Les Chartrons en fête, 1974', type: 'Affiche', vb: '0 0 500 700', l: 50, h: 70 },
+    dune:     { nom: 'Dune, 6 h 40', type: 'Photographie', vb: '0 0 600 450', l: 40, h: 30 },
+    perso:    { nom: 'Votre œuvre', type: 'Votre image', vb: '0 0 480 600' }
+  };
+  var TARIF = { ppForfait: 14, ppM2: 55, montageForfait: 12, montageM2: 18, verreMinM2: 0.06 };
+  var MIN = 10, MAX = 150;
+  var TYPES = { estuaire: 'Une aquarelle ou un dessin', affiche: 'Une affiche', dune: 'Une photographie' };
+  var typeChoisi = false;
+
+  var etat = { oeuvre: 'estuaire', l: 40, h: 50, moulure: 'chene', pp: 6, ppc: 'creme', verre: 'antireflet', mur: 'blanc', lumiere: 'jour', image: null, ratio: null };
+
+  /* ---------- Outils ---------- */
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  var NB = ' ';
+  function cm(v) { return (Math.round(v * 10) / 10).toLocaleString('fr-FR'); }
+  function euros(v) { return Math.round(v).toLocaleString('fr-FR') + NB + '€'; }
+  function lireNombre(txt) {
+    var v = parseFloat(String(txt).replace(/\s/g, '').replace(',', '.'));
+    return isFinite(v) ? v : NaN;
+  }
+  var reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- Calcul du prix ---------- */
+  function calculer(c) {
+    var m = MOULURES[c.moulure];
+    var L = c.l + 2 * c.pp, H = c.h + 2 * c.pp;
+    var longueur = (2 * (L + H) + 8 * m.largeur) / 100;   // mètres, chutes d'onglets comprises
+    var surface = (L * H) / 10000;                         // m² de verre et de dos
+    var p = {
+      moulure: Math.round(longueur * m.ml),
+      pp: c.pp > 0 ? Math.round(TARIF.ppForfait + surface * TARIF.ppM2) : 0,
+      verre: Math.round(Math.max(surface, TARIF.verreMinM2) * VERRES[c.verre].m2),
+      montage: Math.round(TARIF.montageForfait + surface * TARIF.montageM2)
+    };
+    p.total = p.moulure + p.pp + p.verre + p.montage;
+    p.longueur = longueur; p.surface = surface;
+    p.horsL = L + 2 * m.largeur; p.horsH = H + 2 * m.largeur;
+    return p;
+  }
+
+  /* ---------- Construction des scènes ---------- */
+  function htmlCadre(cotes) {
+    return '<div class="plinthe" aria-hidden="true"></div>' +
+      '<div class="accroche" aria-hidden="true">' +
+        '<div class="applique"><span class="cone"></span></div>' +
+        '<div class="frame m-chene">' +
+          '<i class="sd t"></i><i class="sd r"></i><i class="sd b"></i><i class="sd l"></i>' +
+          '<div class="mat"><div class="bevel"><div class="art">' +
+            '<svg viewBox="0 0 480 600" preserveAspectRatio="xMidYMid slice"><use href="#art-estuaire"></use></svg>' +
+            '<img alt="" hidden>' +
+          '</div></div></div>' +
+          '<span class="lip"></span><span class="glass"></span><span class="sheen"></span>' +
+        '</div>' +
+        (cotes ? '<div class="cote cote-h"><span></span></div><div class="cote cote-v"><span></span></div>' : '') +
+      '</div>' +
+      '<div class="nuit" aria-hidden="true"></div>';
+  }
+  var scene = $('#scene'), sceneMini = $('#scene-mini');
+  scene.insertAdjacentHTML('afterbegin', htmlCadre(true));
+  sceneMini.insertAdjacentHTML('afterbegin', htmlCadre(false));
+  var scenes = [
+    { el: scene, rw: 0.6, rh: 0.62, rwM: 0.66, rhM: 0.54, max: 11 },
+    { el: sceneMini, rw: 0.66, rh: 0.66, rwM: 0.66, rhM: 0.66, max: 7 }
+  ];
+
+  /* Cartes de moulure */
+  var boiteMoulures = $('#moulures');
+  Object.keys(MOULURES).forEach(function (k) {
+    var m = MOULURES[k];
+    var lab = document.createElement('label');
+    lab.className = 'carte';
+    lab.innerHTML = '<input class="sr" type="radio" name="moulure" value="' + k + '"' + (k === etat.moulure ? ' checked' : '') + '>' +
+      '<span class="coin m-' + k + '" style="--mw:' + Math.round(m.largeur * 4.4) + 'px" aria-hidden="true"><i class="sd t"></i><i class="sd l"></i><span class="sheen"></span></span>' +
+      '<span class="carte-txt"><span class="carte-nom">' + m.nom + '</span><span class="carte-info">' + String(m.largeur).replace('.', ',') + ' cm · ' + m.ml + NB + '€/m</span></span>';
+    boiteMoulures.appendChild(lab);
+  });
+
+  /* ---------- Mise en page du cadre ---------- */
+  function placer(sc) {
+    var w = sc.el.clientWidth, h = sc.el.clientHeight;
+    if (!w || !h) return;
+    var m = MOULURES[etat.moulure];
+    var tl = etat.l + 2 * etat.pp + 2 * m.largeur;
+    var th = etat.h + 2 * etat.pp + 2 * m.largeur;
+    var petit = w < 560;
+    var s = Math.min(w * (petit ? sc.rwM : sc.rw) / tl, h * (petit ? sc.rhM : sc.rh) / th, sc.max);
+    var st = sc.el.style;
+    st.setProperty('--s', s.toFixed(3) + 'px');
+    st.setProperty('--fw', (tl * s).toFixed(2) + 'px');
+    st.setProperty('--fh', (th * s).toFixed(2) + 'px');
+    st.setProperty('--mw', Math.max(m.largeur * s, 4).toFixed(2) + 'px');
+    st.setProperty('--pp', (etat.pp * s).toFixed(2) + 'px');
+    var bv = etat.pp > 0 ? Math.min(Math.max(0.22 * s, 1.5), 4, etat.pp * s) : 0;
+    st.setProperty('--bv', bv.toFixed(2) + 'px');
+    st.setProperty('--d', Math.min(Math.max(2.6 * s, 6), 34).toFixed(2) + 'px');
+  }
+
+  function majScene(sc, p) {
+    var el = sc.el;
+    el.setAttribute('data-mur', etat.mur);
+    el.setAttribute('data-lumiere', etat.lumiere);
+    el.setAttribute('data-verre', etat.verre);
+    var fr = $('.frame', el);
+    fr.className = 'frame m-' + etat.moulure;
+    el.style.setProperty('--ppc', PP[etat.ppc].hex);
+    var svg = $('.art svg', el), img = $('.art img', el);
+    if (etat.oeuvre === 'perso' && etat.image) {
+      if (img.getAttribute('src') !== etat.image) img.src = etat.image;
+      img.hidden = false; svg.style.display = 'none';
+    } else {
+      img.hidden = true; svg.style.display = '';
+      svg.setAttribute('viewBox', OEUVRES[etat.oeuvre].vb);
+      $('use', svg).setAttribute('href', '#art-' + etat.oeuvre);
+    }
+    var ch = $('.cote-h span', el), cv = $('.cote-v span', el);
+    if (ch) ch.textContent = cm(p.horsL) + ' cm';
+    if (cv) cv.textContent = cm(p.horsH) + ' cm';
+    placer(sc);
+  }
+
+  /* ---------- Textes liés ---------- */
+  function ecrire(cle, txt) { $$('[data-r="' + cle + '"]').forEach(function (e) { e.textContent = txt; }); }
+  function libellePP() { return etat.pp > 0 ? PP[etat.ppc].nom + ', ' + cm(etat.pp) + ' cm' : 'Sans passe-partout'; }
+  function nomOeuvre() { return OEUVRES[etat.oeuvre].nom; }
+
+  var minuteur = null;
+  function rendre(annoncer) {
+    var p = calculer(etat);
+    scenes.forEach(function (sc) { majScene(sc, p); });
+    var m = MOULURES[etat.moulure], v = VERRES[etat.verre];
+    ecrire('total', euros(p.total));
+    ecrire('p-moulure', euros(p.moulure));
+    ecrire('p-pp', p.pp ? euros(p.pp) : '—');
+    ecrire('p-verre', euros(p.verre));
+    ecrire('p-montage', euros(p.montage));
+    ecrire('l-moulure', m.nom + ' · ' + p.longueur.toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' m');
+    ecrire('l-pp', etat.pp > 0 ? PP[etat.ppc].nom + ' · ' + cm(etat.pp) + ' cm' : 'Aucun');
+    ecrire('l-verre', v.nom + ' · ' + p.surface.toLocaleString('fr-FR', { maximumFractionDigits: 2 }) + ' m²');
+    ecrire('moulure-nom', m.nom);
+    ecrire('verre-nom', v.nom);
+    ecrire('pp-court', libellePP());
+    ecrire('mur-nom', MURS[etat.mur] + ', ' + (etat.lumiere === 'jour' ? 'jour' : 'soir'));
+    ecrire('oeuvre-nom', nomOeuvre());
+    ecrire('oeuvre-type', OEUVRES[etat.oeuvre].type + ' · ' + cm(etat.l) + ' × ' + cm(etat.h));
+    ecrire('r-oeuvre', cm(etat.l) + ' × ' + cm(etat.h) + ' cm');
+    ecrire('hors-tout', 'Hors-tout ' + cm(p.horsL) + ' × ' + cm(p.horsH) + ' cm');
+    ecrire('r-hors-tout', cm(p.horsL) + ' × ' + cm(p.horsH) + ' cm');
+    ecrire('cartel-ligne', m.nom + ' · ' + (etat.pp > 0 ? 'passe-partout ' + PP[etat.ppc].nom.toLowerCase() + ' ' + cm(etat.pp) + ' cm' : 'sans passe-partout') + ' · ' + v.court);
+    var desc = 'Aperçu : ' + nomOeuvre() + ', ' + cm(etat.l) + ' sur ' + cm(etat.h) + ' centimètres, encadrée en ' + m.court +
+      (etat.pp > 0 ? ', passe-partout ' + PP[etat.ppc].nom.toLowerCase() + ' de ' + cm(etat.pp) + ' centimètres' : ', sans passe-partout') +
+      ', ' + v.court + ', sur un mur ' + MURS[etat.mur].toLowerCase() + '. Estimation ' + p.total + ' euros.';
+    scene.setAttribute('aria-label', desc);
+    sceneMini.setAttribute('aria-label', desc);
+    $$('.formats button').forEach(function (b) {
+      var f = b.getAttribute('data-f').split('x').map(Number);
+      var ok = (f[0] === etat.l && f[1] === etat.h) || (f[1] === etat.l && f[0] === etat.h);
+      b.setAttribute('aria-pressed', ok ? 'true' : 'false');
+    });
+    $('#tuile-perso').classList.toggle('actif', etat.oeuvre === 'perso');
+    $$('.couleurs-pp input').forEach(function (i) { i.disabled = etat.pp === 0; });
+    if (annoncer) {
+      clearTimeout(minuteur);
+      minuteur = setTimeout(function () { $('#annonce').textContent = 'Estimation mise à jour : ' + p.total + ' euros.'; }, 700);
+      enregistrerLien();
+    }
+  }
+
+  /* ---------- Lien partageable ---------- */
+  function codeConfig() {
+    return 'c=' + [etat.oeuvre, cm(etat.l).replace(',', '.') + 'x' + cm(etat.h).replace(',', '.'), etat.moulure, etat.pp, etat.ppc, etat.verre, etat.mur, etat.lumiere].join('_');
+  }
+  function lienConfig() { return location.href.split('#')[0] + '#' + codeConfig(); }
+  function enregistrerLien() { try { history.replaceState(null, '', '#' + codeConfig()); } catch (e) { /* fichier local : sans importance */ } }
+  function lireLien() {
+    var m = /c=([^&]+)/.exec(location.hash || '');
+    if (!m) return false;
+    var p = decodeURIComponent(m[1]).split('_');
+    if (p[0] && OEUVRES[p[0]] && p[0] !== 'perso') etat.oeuvre = p[0];
+    if (p[1]) {
+      var d = p[1].split('x').map(lireNombre);
+      if (d[0] >= MIN && d[0] <= MAX && d[1] >= MIN && d[1] <= MAX) { etat.l = d[0]; etat.h = d[1]; }
+    }
+    if (MOULURES[p[2]]) etat.moulure = p[2];
+    var pp = lireNombre(p[3]); if (pp >= 0 && pp <= 12) etat.pp = Math.round(pp * 2) / 2;
+    if (PP[p[4]]) etat.ppc = p[4];
+    if (VERRES[p[5]]) etat.verre = p[5];
+    if (MURS[p[6]]) etat.mur = p[6];
+    if (p[7] === 'jour' || p[7] === 'soir') etat.lumiere = p[7];
+    return true;
+  }
+
+  /* ---------- Synchronisation des contrôles ---------- */
+  var form = $('#configurateur');
+  var inL = $('#dim-l'), inH = $('#dim-h'), ppRange = $('#pp');
+  function cocher(nom, val) { $$('input[name="' + nom + '"]').forEach(function (i) { i.checked = i.value === val; }); }
+  function majCurseur() {
+    ppRange.value = etat.pp;
+    ppRange.style.setProperty('--pc', (etat.pp / 12 * 100) + '%');
+    $('#pp-sortie').textContent = etat.pp > 0 ? cm(etat.pp) + ' cm' : 'Sans';
+  }
+  function syncControles() {
+    cocher('oeuvre', etat.oeuvre); cocher('moulure', etat.moulure); cocher('ppc', etat.ppc);
+    cocher('verre', etat.verre); cocher('mur', etat.mur); cocher('lumiere', etat.lumiere);
+    inL.value = cm(etat.l); inH.value = cm(etat.h);
+    inL.removeAttribute('aria-invalid'); inH.removeAttribute('aria-invalid');
+    majCurseur(); noteDims();
+  }
+  function noteDims(msg) {
+    var n = $('#note-dim');
+    if (msg) { n.textContent = msg; return; }
+    n.textContent = Math.max(etat.l, etat.h) > 120 ? 'Grand format : nous vous conseillons la livraison et la pose, chiffrées dans le devis.' : '';
+  }
+
+  form.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.type !== 'radio') return;
+    if (t.name === 'oeuvre') {
+      etat.oeuvre = t.value;
+      if (!typeChoisi) $('#f-type').value = TYPES[t.value];
+      etat.l = OEUVRES[t.value].l; etat.h = OEUVRES[t.value].h;
+      inL.value = cm(etat.l); inH.value = cm(etat.h); noteDims();
+    } else if (t.name in etat) {
+      etat[t.name] = t.value;
+    }
+    if (t.name === 'moulure') briller();
+    rendre(true);
+  });
+
+  ppRange.addEventListener('input', function () {
+    etat.pp = parseFloat(ppRange.value) || 0;
+    majCurseur(); rendre(true);
+  });
+
+  function saisieDim(input, cle) {
+    var v = lireNombre(input.value);
+    if (isNaN(v) || v < MIN || v > MAX) {
+      input.setAttribute('aria-invalid', 'true');
+      noteDims('Indiquez une dimension entre ' + MIN + ' et ' + MAX + ' cm. Au-delà, appelez-nous : nous encadrons aussi les très grands formats.');
+      return;
+    }
+    input.removeAttribute('aria-invalid');
+    etat[cle] = Math.round(v * 10) / 10;
+    noteDims(); rendre(true);
+  }
+  inL.addEventListener('input', function () { saisieDim(inL, 'l'); });
+  inH.addEventListener('input', function () { saisieDim(inH, 'h'); });
+  [inL, inH].forEach(function (i) {
+    i.addEventListener('blur', function () { inL.value = cm(etat.l); inH.value = cm(etat.h); i.removeAttribute('aria-invalid'); noteDims(); });
+  });
+  $('#pivoter').addEventListener('click', function () {
+    var t = etat.l; etat.l = etat.h; etat.h = t;
+    inL.value = cm(etat.l); inH.value = cm(etat.h); rendre(true);
+  });
+  $$('.formats button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-f').split('x').map(Number);
+      var paysage = etat.l > etat.h;
+      etat.l = paysage ? f[1] : f[0]; etat.h = paysage ? f[0] : f[1];
+      inL.value = cm(etat.l); inH.value = cm(etat.h); noteDims(); rendre(true);
+    });
+  });
+
+  /* ---------- Reflet doré au changement de moulure ---------- */
+  function briller() {
+    if (reduit || !scene.animate) return;
+    try { scene.animate([{ '--px': 0 }, { '--px': 1 }], { duration: 1300, easing: 'cubic-bezier(.3,.6,.3,1)' }); } catch (e) { /* navigateur ancien : pas de reflet animé */ }
+  }
+
+  /* ---------- « Essayez avec votre image » ---------- */
+  var fichier = $('#fichier'), msgImport = $('#message-import');
+  function charger(f) {
+    if (!f) return;
+    if (!/^image\//.test(f.type)) { msgImport.textContent = 'Ce fichier n\'est pas une image. Essayez une photo au format JPG ou PNG.'; return; }
+    if (f.size > 30 * 1024 * 1024) { msgImport.textContent = 'Cette image est très lourde (plus de 30 Mo). Essayez une version plus légère.'; return; }
+    msgImport.textContent = 'Chargement de votre image…';
+    var lecteur = new FileReader();
+    lecteur.onerror = function () { msgImport.textContent = 'Impossible de lire ce fichier. Essayez une autre image.'; };
+    lecteur.onload = function () {
+      var img = new Image();
+      img.onload = function () {
+        etat.image = lecteur.result;
+        etat.ratio = img.naturalWidth / img.naturalHeight;
+        etat.oeuvre = 'perso';
+        // On garde le plus grand côté actuel et on applique les proportions de l'image.
+        var grand = Math.max(etat.l, etat.h);
+        if (etat.ratio >= 1) { etat.l = grand; etat.h = Math.max(MIN, Math.round(grand / etat.ratio * 2) / 2); }
+        else { etat.h = grand; etat.l = Math.max(MIN, Math.round(grand * etat.ratio * 2) / 2); }
+        $('#vis-perso').innerHTML = '';
+        var mini = new Image(); mini.src = etat.image; mini.alt = '';
+        $('#vis-perso').appendChild(mini);
+        $('#nom-perso').textContent = 'Votre image · changer';
+        $('#tuile-perso').classList.remove('tuile-import');
+        cocher('oeuvre', '');
+        syncControles();
+        msgImport.textContent = 'Votre image est encadrée. Proportions reprises : ' + cm(etat.l) + ' × ' + cm(etat.h) + ' cm, à ajuster aux dimensions réelles.';
+        rendre(true);
+      };
+      img.onerror = function () { msgImport.textContent = 'Ce format d\'image n\'est pas lu par votre navigateur. Essayez un JPG ou un PNG.'; };
+      img.src = lecteur.result;
+    };
+    lecteur.readAsDataURL(f);
+  }
+  fichier.addEventListener('change', function () { charger(fichier.files && fichier.files[0]); fichier.value = ''; });
+  // Si une image est déjà chargée, la tuile la ré-affiche au lieu d'ouvrir le sélecteur.
+  $('#tuile-perso').addEventListener('click', function (e) {
+    if (etat.image && etat.oeuvre !== 'perso') {
+      e.preventDefault();
+      etat.oeuvre = 'perso';
+      var grand = Math.max(etat.l, etat.h);
+      if (etat.ratio >= 1) { etat.l = grand; etat.h = Math.max(MIN, Math.round(grand / etat.ratio * 2) / 2); }
+      else { etat.h = grand; etat.l = Math.max(MIN, Math.round(grand * etat.ratio * 2) / 2); }
+      cocher('oeuvre', ''); syncControles(); rendre(true);
+    }
+  });
+  // Glisser-déposer sur le mur
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    scene.addEventListener(ev, function (e) { e.preventDefault(); scene.classList.add('survol'); });
+  });
+  ['dragleave', 'drop'].forEach(function (ev) {
+    scene.addEventListener(ev, function (e) { e.preventDefault(); if (ev === 'dragleave' && scene.contains(e.relatedTarget)) return; scene.classList.remove('survol'); });
+  });
+  scene.addEventListener('drop', function (e) { var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; charger(f); });
+
+  /* ---------- Lumière qui suit le pointeur ---------- */
+  function suivre(zone) {
+    zone.addEventListener('pointermove', function (e) {
+      if (e.pointerType === 'touch') return;
+      var r = zone.getBoundingClientRect();
+      zone.style.setProperty('--px', ((e.clientX - r.left) / r.width).toFixed(3));
+      zone.style.setProperty('--py', ((e.clientY - r.top) / r.height).toFixed(3));
+    });
+    zone.addEventListener('pointerleave', function () { zone.style.removeProperty('--px'); zone.style.removeProperty('--py'); });
+  }
+  suivre(scene); suivre($('#mur-heros'));
+
+  /* ---------- Copier le lien ---------- */
+  function copier(txt, ok) {
+    function repli() {
+      var t = document.createElement('textarea'); t.value = txt; t.setAttribute('readonly', '');
+      t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); ok(true); } catch (e) { ok(false); }
+      document.body.removeChild(t);
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(function () { ok(true); }, repli);
+    else repli();
+  }
+  $('#copier-lien').addEventListener('click', function () {
+    var b = this;
+    copier(lienConfig(), function (r) { b.textContent = r ? 'Lien copié dans le presse-papiers' : 'Copie impossible, utilisez la barre d\'adresse'; setTimeout(function () { b.textContent = 'Copier le lien de cette configuration'; }, 2600); });
+  });
+
+  /* ---------- Demande de devis (mailto) ---------- */
+  var formDevis = $('#form-devis'), confirm = $('#confirm');
+  $('#f-type').addEventListener('change', function () { typeChoisi = true; });
+  function messageDevis() {
+    var p = calculer(etat), m = MOULURES[etat.moulure], v = VERRES[etat.verre];
+    var nom = $('#f-nom').value.trim(), tel = $('#f-tel').value.trim(), msg = $('#f-msg').value.trim();
+    var depot = (($('input[name="depot"]:checked') || {}).value || '').replace(/^./, function (c) { return c.toLowerCase(); });
+    var l = ['Bonjour,', '', 'Je souhaite un devis d\'encadrement.', ''];
+    l.push('Ce que je souhaite encadrer : ' + $('#f-type').value.toLowerCase());
+    l.push('Dépôt : ' + depot);
+    if ($('#f-config').checked) {
+      l.push('', 'Configuration choisie sur votre site :');
+      l.push('— Œuvre : ' + (etat.oeuvre === 'perso' ? 'mon image (je vous joins la photo)' : nomOeuvre()) + ', ' + cm(etat.l) + ' × ' + cm(etat.h) + ' cm');
+      l.push('— Moulure : ' + m.nom + ' (' + cm(m.largeur) + ' cm)');
+      l.push('— Passe-partout : ' + (etat.pp > 0 ? PP[etat.ppc].nom.toLowerCase() + ', ' + cm(etat.pp) + ' cm' : 'aucun'));
+      l.push('— Verre : ' + v.nom.toLowerCase());
+      l.push('— Dimensions hors-tout : ' + cm(p.horsL) + ' × ' + cm(p.horsH) + ' cm');
+      l.push('— Estimation en ligne : ' + p.total + ' € TTC');
+      l.push('— Lien de la configuration : ' + lienConfig());
+    }
+    if (msg) l.push('', msg);
+    l.push('', 'Merci,', nom);
+    if (tel) l.push(tel);
+    return l.join('\n');
+  }
+  function sujetDevis() { return 'Demande de devis — encadrement ' + cm(etat.l) + ' × ' + cm(etat.h) + ' cm'; }
+  formDevis.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nom = $('#f-nom');
+    if (!nom.value.trim()) {
+      nom.setAttribute('aria-invalid', 'true');
+      confirm.textContent = 'Indiquez votre nom pour que l\'atelier sache à qui répondre.';
+      nom.focus(); return;
+    }
+    nom.removeAttribute('aria-invalid');
+    var href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(sujetDevis()) + '&body=' + encodeURIComponent(messageDevis().replace(/\n/g, '\r\n'));
+    window.location.href = href;
+    confirm.textContent = 'Votre messagerie s\'ouvre avec le message prêt. Rien ne s\'est ouvert ? Copiez le texte et envoyez-le à ' + EMAIL + '.' + (etat.oeuvre === 'perso' ? ' Pensez à joindre la photo de votre œuvre.' : '');
+  });
+  $('#copier-texte').addEventListener('click', function () {
+    copier(sujetDevis() + '\n\n' + messageDevis(), function (r) {
+      confirm.textContent = r ? 'Texte copié. Collez-le dans un e-mail à ' + EMAIL + '.' : 'Copie impossible. Écrivez-nous à ' + EMAIL + '.';
+    });
+  });
+
+  /* ---------- Avant / après ---------- */
+  function coin(etatC) {
+    var A = etatC === 'apres', u = function (s) { return s + '-' + etatC; };
+    var P = A ? {
+      listel: [['#4a3109', 0], ['#c79c43', .35], ['#f8e4a0', .55], ['#b7892f', .8], ['#6a4a10', 1]],
+      fond: '#4a3309', perle: ['#fff6c8', '#e2bd5e', '#7f5a16'],
+      gorge: [['#3e2a06', 0], ['#7d5a17', .2], ['#c69d45', .55], ['#f3dc93', .8], ['#fbeab0', .88], ['#b88b31', 1]],
+      plat: [['#b98e37', 0], ['#ecd283', .5], ['#c49a41', 1]],
+      tore: [['#6b4a10', 0], ['#d6b158', .3], ['#fff2bd', .5], ['#c79b3e', .7], ['#5c3f0c', 1]],
+      vue: [['#2a1c05', 0], ['#0f0a03', 1]], orn: ['#fff3c0', '#d9ae4f', '#7f5a16'], trait: '#4d3509'
+    } : {
+      listel: [['#2d2415', 0], ['#6b5a3a', .4], ['#8c7850', .55], ['#5f4e31', .8], ['#2b2213', 1]],
+      fond: '#2e2516', perle: ['#a3916d', '#73623e', '#3a2f1c'],
+      gorge: [['#231b0e', 0], ['#43361f', .2], ['#6a5835', .55], ['#88754c', .8], ['#8f7b52', .88], ['#5d4c2d', 1]],
+      plat: [['#62512e', 0], ['#7f6c45', .5], ['#65532e', 1]],
+      tore: [['#33291a', 0], ['#6c5a38', .3], ['#928055', .5], ['#685633', .7], ['#2c2314', 1]],
+      vue: [['#1d160c', 0], ['#0c0905', 1]], orn: ['#a08d66', '#76633d', '#3d321d'], trait: '#2a2114'
+    };
+    function lg(id, stops) { return '<linearGradient id="' + u(id) + '" x1="0" y1="0" x2="0" y2="1">' + stops.map(function (s) { return '<stop offset="' + s[1] + '" stop-color="' + s[0] + '"/>'; }).join('') + '</linearGradient>'; }
+    var defs = '<defs>' + lg('listel', P.listel) + lg('gorge', P.gorge) + lg('plat', P.plat) + lg('tore', P.tore) + lg('vue', P.vue) +
+      '<radialGradient id="' + u('perle') + '" cx=".38" cy=".32" r=".7"><stop offset="0" stop-color="' + P.perle[0] + '"/><stop offset=".45" stop-color="' + P.perle[1] + '"/><stop offset="1" stop-color="' + P.perle[2] + '"/></radialGradient>' +
+      '<radialGradient id="' + u('orn') + '" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="' + P.orn[0] + '"/><stop offset=".5" stop-color="' + P.orn[1] + '"/><stop offset="1" stop-color="' + P.orn[2] + '"/></radialGradient>' +
+      '<radialGradient id="' + u('toile') + '" cx=".62" cy=".7" r=".75"><stop offset="0" stop-color="#5d4628"/><stop offset=".6" stop-color="#33261a"/><stop offset="1" stop-color="#1a130b"/></radialGradient>' +
+      '<linearGradient id="' + u('ombre') + '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>' +
+      '<clipPath id="' + u('mitre') + '"><path d="M0 0H640V150H150Z"/></clipPath>' +
+      '<filter id="' + u('flou') + '" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>' +
+      (A ? '' : '<filter id="' + u('crasse') + '" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="4" seed="8" result="n"/><feColorMatrix in="n" values="0 0 0 0 .1  0 0 0 0 .08  0 0 0 0 .05  -2.4 0 0 0 1.55" result="c"/><feComposite in="c" in2="SourceGraphic" operator="in"/></filter>') +
+      '</defs>';
+
+    // Bande supérieure (la bande gauche en est le reflet par la diagonale)
+    var perles = '', oves = '';
+    var manquePerle = A ? {} : { 12: 1, 13: 1, 27: 1 };
+    for (var i = 0, x = 30; x < 660; x += 17, i++) {
+      if (manquePerle[i]) continue;
+      perles += '<circle cx="' + x + '" cy="28" r="7.6" fill="url(#' + u('perle') + ')"/>';
+    }
+    var manqueOve = A ? {} : { 9: 1, 17: 1 };
+    for (var j = 0, xo = 150; xo < 660; xo += 24, j++) {
+      if (manqueOve[j]) continue;
+      oves += '<path d="M' + (xo - 10) + ' 98 q 0 22 10 22 q 10 0 10 -22" fill="none" stroke="url(#' + u('orn') + ')" stroke-width="2.2"/>' +
+        '<ellipse cx="' + xo + '" cy="108" rx="6.4" ry="8.6" fill="url(#' + u('orn') + ')" stroke="' + P.trait + '" stroke-width=".9"/>' +
+        '<path d="M' + (xo + 10.5) + ' 99 l 1.5 0 l -1.5 19 l -1.5 -19z" fill="' + P.trait + '"/>';
+    }
+    var feuille = '<path d="M104 70 C 130 40 180 38 232 58 C 200 58 172 68 150 88 C 140 78 122 72 104 70Z" fill="url(#' + u('orn') + ')" stroke="' + P.trait + '" stroke-width="1.2"/>' +
+      '<path d="M110 70 C 140 60 176 54 226 58" fill="none" stroke="' + P.trait + '" stroke-width="1"/>' +
+      '<path d="M232 58 c 12 4 14 20 0 22 c -9 1 -12 -9 -4 -11" fill="none" stroke="url(#' + u('orn') + ')" stroke-width="5"/>';
+    var bande = '<g id="' + u('bande') + '" clip-path="url(#' + u('mitre') + ')">' +
+      '<rect width="640" height="16" fill="url(#' + u('listel') + ')"/>' +
+      '<rect y="16" width="640" height="24" fill="' + P.fond + '"/>' + perles +
+      '<rect y="40" width="640" height="56" fill="url(#' + u('gorge') + ')"/>' +
+      '<rect y="96" width="640" height="26" fill="url(#' + u('plat') + ')"/>' + oves +
+      '<rect y="122" width="640" height="16" fill="url(#' + u('tore') + ')"/>' +
+      '<rect y="138" width="640" height="12" fill="url(#' + u('vue') + ')"/>' + feuille +
+      '</g>';
+
+    var toile = '<rect x="150" y="150" width="490" height="330" fill="url(#' + u('toile') + ')"/>' +
+      '<g filter="url(#' + u('flou') + ')"><ellipse cx="470" cy="360" rx="58" ry="46" fill="#8e5f26" opacity=".7"/><ellipse cx="350" cy="330" rx="34" ry="62" fill="#6f5a3b" opacity=".6"/><ellipse cx="540" cy="250" rx="70" ry="30" fill="#3d2f1f" opacity=".8"/></g>' +
+      '<rect x="150" y="150" width="490" height="22" fill="url(#' + u('ombre') + ')"/>';
+
+    var petales = '';
+    [-68, -45, -22, 0, 22, 45, 68].forEach(function (a, k) {
+      if (!A && (k === 1 || k === 5)) return;
+      petales += '<path d="M0 0 C -13 18 -11 48 0 60 C 11 48 13 18 0 0Z" transform="rotate(' + a + ')" fill="url(#' + u('orn') + ')" stroke="' + P.trait + '" stroke-width="1.3"/>';
+    });
+    var ornement = '<g transform="translate(62 62) rotate(-45)">' + petales +
+      '<circle r="15" fill="url(#' + u('orn') + ')" stroke="' + P.trait + '" stroke-width="1.3"/><circle r="6" fill="none" stroke="' + P.trait + '" stroke-width="1"/></g>';
+
+    var lacunes = '', usure = '';
+    if (!A) {
+      var graine = 7;
+      function alea() { graine = (graine * 9301 + 49297) % 233280; return graine / 233280; }
+      function eclat(cx, cy, r) {
+        var pts = [], n = 13;
+        for (var q = 0; q < n; q++) {
+          var ang = q / n * Math.PI * 2, rr = r * (0.55 + alea() * 0.6);
+          pts.push((cx + Math.cos(ang) * rr * 1.25).toFixed(1) + ' ' + (cy + Math.sin(ang) * rr).toFixed(1));
+        }
+        var d = 'M' + pts.join('L') + 'Z';
+        return '<path d="' + d + '" fill="#9A4A2A" transform="translate(1.6 1.8)"/>' +
+          '<path d="' + d + '" fill="#E3D9C3" stroke="#8A3F24" stroke-width="1.6" stroke-linejoin="round"/>' +
+          '<path d="' + d + '" fill="#000" opacity=".12" transform="translate(' + (cx * 0.06).toFixed(1) + ' ' + (cy * 0.06).toFixed(1) + ') scale(.94)"/>';
+      }
+      lacunes = eclat(292, 62, 13) + eclat(468, 108, 8) + eclat(556, 6, 9) + eclat(60, 318, 12) + eclat(112, 424, 9) + eclat(82, 46, 10) + eclat(96, 96, 6) + eclat(380, 132, 5);
+      usure =
+        '<path d="M0 0H640V150H150V480H0Z" fill="#000" filter="url(#' + u('crasse') + ')"/>' +
+        '<path d="M0 0H640V150H150V480H0Z" fill="#5a5040" opacity=".28"/>' +
+        '<g fill="none" stroke="#1a130a" stroke-width="1.4" opacity=".85"><path d="M352 42l7 11-3 9 9 12-4 11"/><path d="M590 96l-6 9 4 8-7 10"/><path d="M40 210l11 6 8-3 12 8 10-4"/><path d="M118 300l-6 10 3 9"/><path d="M210 118l8 6 4 12"/></g>';
+    }
+    return '<svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">' + defs + toile + bande +
+      '<use href="#' + u('bande') + '" transform="matrix(0 1 1 0 0 0)"/>' +
+      '<path d="M0 0L150 150V480H0Z" fill="#000" opacity=".12"/>' +
+      '<path d="M0 0L150 150" stroke="#000" stroke-opacity=".35" stroke-width="1.2"/>' +
+      ornement + usure + lacunes +
+      (A ? '<path d="M0 0H640V150H150V480H0Z" fill="none"/><rect x="0" y="80" width="640" height="3" fill="#fff8d8" opacity=".25"/>' : '') +
+      '</svg>';
+  }
+  $('#aa-avant').innerHTML = coin('avant');
+  $('#aa-apres').innerHTML = coin('apres');
+  var aa = $('#aa'), aaRange = $('#aa-range');
+  function posAA(v) { v = Math.max(0, Math.min(100, v)); aa.style.setProperty('--pos', v + '%'); aaRange.value = Math.round(v); }
+  aaRange.addEventListener('input', function () { posAA(+aaRange.value); });
+  var glisse = false;
+  function depuisPointeur(e) { var r = aa.getBoundingClientRect(); posAA((e.clientX - r.left) / r.width * 100); }
+  aa.addEventListener('pointerdown', function (e) { glisse = true; try { aa.setPointerCapture(e.pointerId); } catch (x) {} depuisPointeur(e); });
+  aa.addEventListener('pointermove', function (e) { if (glisse) depuisPointeur(e); });
+  aa.addEventListener('pointerup', function () { glisse = false; });
+  aa.addEventListener('pointercancel', function () { glisse = false; });
+
+  /* ---------- En-tête et menu ---------- */
+  var entete = $('#entete'), menuBtn = $('#menu-btn'), nav = $('#nav');
+  window.addEventListener('scroll', function () { entete.classList.toggle('defile', window.scrollY > 8); }, { passive: true });
+  menuBtn.addEventListener('click', function () {
+    var ouvert = nav.classList.toggle('ouvert');
+    menuBtn.setAttribute('aria-expanded', ouvert ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) { nav.classList.remove('ouvert'); menuBtn.setAttribute('aria-expanded', 'false'); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('ouvert')) { nav.classList.remove('ouvert'); menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.focus(); } });
+  if (!('ondragstart' in document.createElement('div')) || window.matchMedia('(hover: none)').matches) $$('.desktop-seul').forEach(function (e) { e.hidden = true; });
+
+  /* ---------- Apparitions au défilement ---------- */
+  if (!reduit && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('js-rv');
+    var io = new IntersectionObserver(function (entrees) {
+      entrees.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('vu'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    $$('.rv').forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- Démarrage ---------- */
+  lireLien();
+  if (TYPES[etat.oeuvre]) $('#f-type').value = TYPES[etat.oeuvre];
+  syncControles();
+  rendre(false);
+  requestAnimationFrame(function () { requestAnimationFrame(function () { scenes.forEach(function (sc) { sc.el.classList.add('anime'); }); }); });
+  if ('ResizeObserver' in window) {
+    var ro = new ResizeObserver(function () { scenes.forEach(placer); });
+    scenes.forEach(function (sc) { ro.observe(sc.el); });
+  } else {
+    window.addEventListener('resize', function () { scenes.forEach(placer); });
+  }
+  window.addEventListener('hashchange', function () { if (lireLien()) { syncControles(); rendre(false); } });
+})();
+</script>
+</body>
+</html>

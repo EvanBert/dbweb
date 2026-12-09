@@ -1,0 +1,1700 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Velours &amp; Crin · Tapissiers d'ameublement à Lyon</title>
+<meta name="description" content="Réfection de fauteuils et canapés, garnissage traditionnel crin et ressorts ou mousse, restauration de sièges anciens, coussins et têtes de lit sur mesure. Atelier de tapisserie à la Croix-Rousse, Lyon 4e.">
+<meta name="theme-color" content="#1d4532">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231d4532'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='28' fill='%23f4ede1'%3EV%26C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.replace('no-js','js');</script>
+<style>
+:root{
+  --paper:#f4ede1; --paper-2:#ebe1cf; --card:#fbf7ef; --ink:#2b1f19; --ink-soft:#5a4a3f;
+  --line:rgba(43,31,25,.16); --line-strong:rgba(43,31,25,.32);
+  --green:#1d4532; --green-deep:#12301f; --green-soft:#2b5a44;
+  --garance:#8f2d24; --garance-deep:#6f2019;
+  --brass:#b48a3e; --brass-light:#dcb86f; --cream:#f6efe2;
+  --f-display:"Fraunces", "Iowan Old Style", Georgia, serif;
+  --f-body:"Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --f-mono:"DM Mono", ui-monospace, Menlo, monospace;
+  --gutter:clamp(16px, 4vw, 56px);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0; color:var(--ink); font:400 1.0625rem/1.62 var(--f-body);
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .17 0 0 0 0 .12 0 0 0 0 .08 0 0 0 .9 -.32'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E");
+  overflow-x:hidden;
+}
+img,svg{max-width:100%}
+a{color:inherit}
+::selection{background:var(--green);color:var(--cream)}
+:focus-visible{outline:3px solid var(--garance);outline-offset:3px;border-radius:4px}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--cream);padding:10px 16px;border-radius:8px;text-decoration:none}
+.skip:focus{top:12px}
+.wrap{width:min(1320px, 100% - 2*var(--gutter));margin-inline:auto}
+
+h1,h2,h3{font-family:var(--f-display);font-weight:380;line-height:1.02;letter-spacing:-.018em;margin:0;font-variation-settings:"SOFT" 40,"WONK" 0;text-wrap:balance}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:360;color:var(--garance);font-variation-settings:"SOFT" 100,"WONK" 1}
+p{margin:0 0 1em}
+.kicker{font:500 .74rem/1.35 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 1.1rem}
+.kicker sup{font-size:.7em}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:48px;padding:.75em 1.35em;
+  border-radius:999px;border:1.5px solid var(--green);background:var(--green);color:var(--cream);
+  font:600 1rem/1.1 var(--f-body);text-decoration:none;cursor:pointer;transition:background .25s,transform .25s var(--ease),box-shadow .25s;
+  box-shadow:0 1px 0 rgba(255,255,255,.15) inset,0 8px 18px -10px rgba(18,48,31,.7);
+}
+.btn:hover{background:var(--green-deep);transform:translateY(-1px)}
+.btn--ghost{background:transparent;color:var(--green);box-shadow:none}
+.btn--ghost:hover{background:var(--green);color:var(--cream)}
+.btn--small{min-height:40px;padding:.5em 1.05em;font-size:.92rem}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.link-arrow{display:inline-flex;align-items:center;gap:.5em;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--line-strong);padding:.2em 0;min-height:44px}
+.link-arrow:hover{border-color:var(--garance);color:var(--garance)}
+
+/* ---------- Header ---------- */
+.site-head{position:sticky;top:0;z-index:50;background:rgba(244,237,225,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:20px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;min-width:0}
+.brand-mark{width:42px;height:42px;flex:none;color:var(--green)}
+.brand-txt{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.brand-name{font:420 1.32rem/1 var(--f-display);letter-spacing:-.01em;white-space:nowrap}
+.brand-name i{color:var(--garance);font-variation-settings:"WONK" 1}
+.brand-sub{font:400 .66rem/1.3 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-top:4px}
+.nav{display:flex;gap:4px}
+.nav a{font-weight:550;font-size:.95rem;text-decoration:none;padding:.55em .8em;border-radius:999px;transition:background .2s}
+.nav a:hover{background:rgba(43,31,25,.07)}
+.nav-toggle{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line-strong);background:transparent;font:600 .92rem var(--f-body);color:var(--ink);cursor:pointer}
+.nav-toggle span{display:block;width:16px;height:2px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(28px,4vw,44px) 0 clamp(48px,6vw,84px);position:relative}
+.hero-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,4.5vw,72px);align-items:center}
+.hero-copy{padding-top:8px}
+.hero h1{font-size:clamp(2.75rem,1.4rem + 4.3vw,5.6rem);font-weight:360;font-variation-settings:"SOFT" 30,"WONK" 0,"opsz" 144}
+.hero h1 em{display:block}
+.lead{font-size:clamp(1.06rem,1rem + .3vw,1.24rem);line-height:1.6;color:var(--ink-soft);max-width:34em;margin:1.4rem 0 1.8rem}
+.lead strong{color:var(--ink);font-weight:600}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.hero-facts{list-style:none;display:flex;flex-wrap:wrap;gap:0;margin:2.4rem 0 0;padding:0;border-top:1px solid var(--line)}
+.hero-facts li{flex:1 1 0;min-width:110px;padding:16px 16px 0 0}
+.hero-facts li + li{padding-left:18px;border-left:1px solid var(--line)}
+.hero-facts strong{display:block;font:400 1.9rem/1 var(--f-display);font-variation-settings:"opsz" 144}
+.hero-facts span{display:block;font:400 .72rem/1.35 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-top:6px}
+
+/* Configurator */
+.conf{position:relative}
+.stage{
+  position:relative;aspect-ratio:640/455;overflow:hidden;isolation:isolate;
+  border-radius:50% 50% 14px 14px / 36% 36% 14px 14px;
+  background:
+    radial-gradient(58% 52% at 46% 36%, rgba(255,250,240,.9) 0%, rgba(255,250,240,0) 70%),
+    repeating-linear-gradient(90deg, rgba(120,90,55,.05) 0 2px, transparent 2px 26px),
+    linear-gradient(180deg,#e7d9c1 0%,#dccaa9 78%);
+  box-shadow:inset 0 0 0 1px rgba(43,31,25,.12),0 30px 60px -40px rgba(43,31,25,.6);
+}
+.stage::before{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:20%;z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(255,240,215,.25),rgba(60,35,15,.18)),
+    repeating-linear-gradient(90deg,transparent 0 74px,rgba(70,40,20,.22) 74px 75px),
+    linear-gradient(180deg,#b9976a,#a2804f);
+  border-top:6px solid #8a6844;
+  box-shadow:0 -1px 0 rgba(255,255,255,.35);
+}
+.stage::after{
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;
+  box-shadow:inset 0 0 70px rgba(70,45,20,.22);
+}
+.chair{position:absolute;left:44%;bottom:3.5%;height:91%;width:auto;aspect-ratio:420/430;transform:translateX(-50%);z-index:1;overflow:visible}
+.chair-sheen{transition:opacity .7s var(--ease)}
+
+.tag{
+  position:absolute;top:22px;right:-14px;z-index:3;width:190px;padding:30px 18px 16px;
+  background:linear-gradient(180deg,#fffaf0,#f6eedd);color:var(--ink);
+  clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%,0 18px);
+  filter:drop-shadow(0 10px 14px rgba(43,31,25,.22));
+  transform:rotate(4deg);transform-origin:50% 0;
+}
+.tag-wrap{position:absolute;top:0;right:0;z-index:3;filter:drop-shadow(0 12px 16px rgba(43,31,25,.18))}
+.tag::before{content:"";position:absolute;top:11px;left:50%;width:11px;height:11px;margin-left:-5.5px;border-radius:50%;background:#d8c9ad;box-shadow:inset 0 1px 2px rgba(0,0,0,.35),0 0 0 3px #e9dcc2}
+.tag::after{content:"";position:absolute;left:12px;right:12px;bottom:8px;border-top:1px dashed rgba(43,31,25,.25)}
+.tag-ref{font:500 .66rem/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--garance);margin:0 0 .5rem}
+.tag-name{font:italic 400 1.38rem/1.08 var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;margin:0 0 .45rem}
+.tag-compo{font-size:.78rem;line-height:1.4;color:var(--ink-soft);margin:0 0 .7rem}
+.tag-price{font:500 1.3rem/1 var(--f-mono);margin:0 0 .6rem;letter-spacing:-.02em}
+.tag-price small{font:400 .7rem var(--f-mono);letter-spacing:.06em;color:var(--ink-soft)}
+.tag.swing{animation:swing 1s var(--ease)}
+@keyframes swing{0%{transform:rotate(4deg)}25%{transform:rotate(-3deg)}55%{transform:rotate(6deg)}80%{transform:rotate(2.5deg)}100%{transform:rotate(4deg)}}
+.tag-string{position:absolute;top:-4px;right:78px;z-index:2;width:2px;height:30px;background:linear-gradient(#8f2d24,#6f2019);transform:rotate(4deg)}
+
+.conf-hint{display:flex;align-items:center;gap:10px;margin:18px 0 10px;font:italic 400 1.08rem/1.3 var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1;color:var(--ink-soft)}
+.conf-hint svg{width:38px;height:26px;flex:none;color:var(--garance)}
+
+.swatches{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
+.sw{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sw input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.sw-chip{position:relative;display:block;width:100%;aspect-ratio:1;transition:transform .35s var(--ease),filter .35s}
+.sw-chip svg{display:block;width:100%;height:100%;filter:drop-shadow(0 3px 3px rgba(43,31,25,.22))}
+.sw-chip::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fbe7b0 0 18%,#c99a45 45%,#6b4c1a 100%);box-shadow:0 2px 3px rgba(0,0,0,.35);
+  opacity:0;transform:scale(.4);transition:opacity .25s,transform .35s var(--ease)}
+.sw:hover .sw-chip{transform:translateY(-3px)}
+.sw input:checked + .sw-chip{transform:translateY(-7px) rotate(-4deg);filter:drop-shadow(0 10px 10px rgba(43,31,25,.28))}
+.sw input:checked + .sw-chip::after{opacity:1;transform:scale(1)}
+.sw input:focus-visible + .sw-chip{outline:3px solid var(--garance);outline-offset:4px;border-radius:4px}
+.sw-name{font:400 .68rem/1.15 var(--f-mono);letter-spacing:.04em;text-align:center;color:var(--ink-soft)}
+.sw input:checked ~ .sw-name{color:var(--ink);font-weight:500}
+
+.est{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:20px;padding:16px 18px;border-radius:16px;background:rgba(251,247,239,.85);border:1px solid var(--line)}
+.seg{border:0;margin:0;padding:3px;display:inline-flex;border-radius:999px;background:rgba(43,31,25,.07)}
+.seg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.seg label{position:relative;cursor:pointer}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:block;padding:.55em .95em;border-radius:999px;font:600 .82rem/1.1 var(--f-body);white-space:nowrap;transition:background .2s,color .2s}
+.seg input:checked + span{background:var(--ink);color:var(--cream)}
+.seg input:focus-visible + span{outline:3px solid var(--garance);outline-offset:2px}
+.est-out{flex:1 1 230px;min-width:0}
+.est .seg,.est .btn{flex:none}
+.est-label{margin:0;font:400 .7rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.est-total{margin:.15rem 0 .1rem;font:400 1.02rem/1.2 var(--f-body)}
+.est-total strong{font:420 1.7rem/1 var(--f-display);font-variation-settings:"opsz" 144;color:var(--green);white-space:nowrap}
+.est-detail{margin:0;font-size:.8rem;color:var(--ink-soft)}
+
+/* ---------- Galon (marquee) ---------- */
+.galon{position:relative;background:var(--garance);color:#f8e9d8;overflow:hidden;padding:20px 0}
+.galon::before,.galon::after{content:"";position:absolute;left:0;right:0;height:9px;
+  background:radial-gradient(circle at 50% 50%,#f5dc9c 0 1.2px,#c99a45 1.8px 3px,#5d3f12 3.5px,transparent 4.1px) 0 0/11px 9px repeat-x}
+.galon::before{top:3px}.galon::after{bottom:3px}
+.galon-track{display:flex;width:max-content;animation:defile 60s linear infinite}
+.galon-track p{margin:0;padding-right:1.2em;white-space:nowrap;font:italic 400 1.35rem/1.3 var(--f-display);font-variation-settings:"SOFT" 100,"WONK" 1}
+.galon-track b{font:500 .78rem var(--f-mono);font-style:normal;letter-spacing:.2em;color:var(--brass-light);padding:0 .9em;vertical-align:.18em}
+@keyframes defile{to{transform:translateX(-50%)}}
+
+/* ---------- Sections ---------- */
+.sec{padding:clamp(64px,9vw,128px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(32px,4vw,56px)}
+.sec-num{display:flex;align-items:center;gap:12px;font:500 .74rem/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--garance);margin:0 0 1.2rem}
+.sec-num::after{content:"";width:46px;height:0;border-top:1.5px dashed currentColor}
+.sec-head h2,.ba-copy h2,.devis-copy h2{font-size:clamp(2.1rem,1.3rem + 2.8vw,3.9rem);font-variation-settings:"SOFT" 40,"opsz" 144}
+.sec-lead{font-size:1.12rem;color:var(--ink-soft);margin-top:1.2rem;max-width:36em}
+
+.pinked{--t:9px;
+  -webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(2*var(--t)) var(--t) repeat-x,
+       conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--t)) var(--t) repeat-x,
+       linear-gradient(#000 0 0) 0 var(--t)/100% calc(100% - 2*var(--t)) no-repeat;
+  mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(2*var(--t)) var(--t) repeat-x,
+       conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--t)) var(--t) repeat-x,
+       linear-gradient(#000 0 0) 0 var(--t)/100% calc(100% - 2*var(--t)) no-repeat;
+}
+
+/* Avant / après */
+.ba-sec{background:var(--green-deep);color:var(--cream);position:relative;
+  background-image:radial-gradient(80% 60% at 85% 20%,rgba(64,120,90,.35),transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Cpath d='M0 6L6 0' stroke='%23ffffff' stroke-opacity='.035'/%3E%3C/svg%3E")}
+.ba-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,5vw,80px);align-items:center}
+.ba-sec .sec-num{color:var(--brass-light)}
+.ba-copy h2 em{color:var(--brass-light)}
+.ba-copy .sec-lead{color:rgba(246,239,226,.78)}
+.fiche{margin:2rem 0 0;padding:20px 22px;border:1px dashed rgba(220,184,111,.5);border-radius:14px;display:grid;grid-template-columns:auto 1fr;gap:10px 18px;font-size:.95rem}
+.fiche dt{font:500 .68rem/1.9 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--brass-light)}
+.fiche dd{margin:0;color:rgba(246,239,226,.9)}
+.fiche .total{font:420 1.35rem/1.2 var(--f-display);color:var(--cream)}
+
+.ba{position:relative;aspect-ratio:600/440;border-radius:22px;overflow:hidden;--pos:50%;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;box-shadow:0 40px 80px -40px rgba(0,0,0,.7);background:#cfc5b5}
+.ba-layer{position:absolute;inset:0}
+.ba-layer svg{display:block;width:100%;height:100%}
+.ba-after{clip-path:inset(0 0 0 var(--pos))}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--pos);width:0;pointer-events:none;z-index:2}
+.ba-handle::before{content:"";position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:var(--cream);box-shadow:0 0 12px rgba(0,0,0,.35)}
+.ba-knob{position:absolute;top:50%;left:0;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:var(--cream);color:var(--green);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.35);transition:transform .2s var(--ease)}
+.ba-knob svg{width:30px;height:30px}
+.ba.dragging .ba-knob{transform:scale(1.08)}
+.ba-range{position:absolute;opacity:0;pointer-events:none;width:1px;height:1px;left:50%;bottom:0}
+.ba-range:focus-visible ~ .ba-handle .ba-knob{outline:3px solid var(--brass-light);outline-offset:4px}
+.ba-label{position:absolute;top:16px;z-index:3;font:500 .7rem/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;padding:8px 12px;border-radius:999px;pointer-events:none}
+.ba-label--before{left:16px;background:rgba(43,31,25,.78);color:#efe6d8}
+.ba-label--after{right:16px;background:var(--cream);color:var(--green)}
+.ba-help{margin:14px 0 0;font-size:.85rem;color:rgba(246,239,226,.7);display:flex;gap:8px;align-items:center}
+
+/* Métier */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:18px;border:1px solid var(--line);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(43,31,25,.5)}
+.card-strip{display:block;width:100%;height:58px;--t:6px;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--t)) var(--t) repeat-x,linear-gradient(#000 0 0) 0 0/100% calc(100% - var(--t)) no-repeat;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/calc(2*var(--t)) var(--t) repeat-x,linear-gradient(#000 0 0) 0 0/100% calc(100% - var(--t)) no-repeat}
+.card-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.6rem;font-variation-settings:"SOFT" 60,"opsz" 72;margin-bottom:.6rem}
+.card p{color:var(--ink-soft);font-size:.98rem}
+.price{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line-strong);display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.price small{font:400 .7rem/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.price strong{font:420 1.55rem/1 var(--f-display);color:var(--garance);font-variation-settings:"opsz" 144}
+.price span{font-size:.82rem;color:var(--ink-soft)}
+.note{font-size:.88rem;color:var(--ink-soft);margin-top:22px}
+
+/* Sous le tissu */
+.xs-sec{background:var(--paper-2)}
+.xs-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,64px);align-items:center}
+.xs-fig{margin:0}
+.xs-fig svg{display:block;width:100%;height:auto}
+.xs-layer{transition:transform .9s var(--ease),opacity .9s var(--ease);transition-delay:calc(var(--i) * 110ms)}
+.js .xs-fig:not(.is-in) .xs-layer{transform:translateY(-26px);opacity:0}
+.xs-fig[data-active] .xs-layer{opacity:.22;transition-delay:0s;transition-duration:.3s}
+.xs-fig[data-active="1"] [data-l="1"],.xs-fig[data-active="2"] [data-l="2"],.xs-fig[data-active="3"] [data-l="3"],.xs-fig[data-active="4"] [data-l="4"],
+.xs-fig[data-active="5"] [data-l="5"],.xs-fig[data-active="6"] [data-l="6"],.xs-fig[data-active="7"] [data-l="7"],.xs-fig[data-active="8"] [data-l="8"]{opacity:1}
+.xs-list{list-style:none;margin:0;padding:0;counter-reset:xs;display:grid;gap:2px}
+.xs-list li{position:relative;padding:12px 12px 12px 52px;border-radius:12px;transition:background .2s;cursor:default}
+.xs-list li:hover,.xs-list li:focus{background:rgba(251,247,239,.75)}
+.xs-list li::before{counter-increment:xs;content:counter(xs);position:absolute;left:10px;top:12px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--cream);font:500 .78rem/1 var(--f-mono)}
+.xs-list b{display:block;font:420 1.12rem/1.25 var(--f-display);font-variation-settings:"SOFT" 60}
+.xs-list span{display:block;font-size:.9rem;color:var(--ink-soft);line-height:1.5;margin-top:2px}
+
+/* Étapes */
+.steps{--gap:clamp(18px,2.4vw,32px);list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap);position:relative}
+.step:not(:last-child)::after{content:"";position:absolute;top:31px;left:76px;right:calc(12px - var(--gap));border-top:2px dashed rgba(143,45,36,.45)}
+.step{position:relative}
+.step-num{position:relative;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--paper);border:1.5px solid var(--garance);color:var(--garance);font:italic 400 1.6rem/1 var(--f-display);font-variation-settings:"WONK" 1;margin-bottom:20px}
+.step h3{font-size:1.42rem;margin-bottom:.5rem;font-variation-settings:"SOFT" 60}
+.step p{color:var(--ink-soft);font-size:.97rem;margin:0}
+
+/* Atelier */
+.atelier-sec{background:var(--paper-2)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,30px)}
+.person{display:grid;grid-template-columns:132px minmax(0,1fr);gap:22px;align-items:start;padding:26px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.medal{width:132px;height:132px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2e6049,#163a29 70%);display:grid;place-items:center;box-shadow:inset 0 0 0 5px rgba(220,184,111,.55),inset 0 0 0 7px rgba(22,58,41,1),inset 0 0 0 8px rgba(220,184,111,.35)}
+.medal svg{width:100%;height:100%}
+.person h3{font-size:1.7rem}
+.person .role{font:500 .7rem/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--garance);margin:.5rem 0 .8rem}
+.person p{color:var(--ink-soft);font-size:.98rem}
+.person .quirk{margin:0;font-size:.9rem;color:var(--ink);padding-top:10px;border-top:1px dashed var(--line-strong)}
+.person .quirk b{font:500 .68rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);margin-right:6px}
+
+.signature{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center;margin-top:clamp(28px,3vw,40px);padding:26px 28px;border-radius:20px;border:1.5px dashed rgba(143,45,36,.4)}
+.signature p{margin:0;color:var(--ink-soft);max-width:38em}
+.signature p strong{color:var(--ink);font-family:var(--f-display);font-weight:420;font-size:1.25rem;display:block;margin-bottom:.3rem}
+.woven{position:relative;padding:14px 26px;background:linear-gradient(180deg,#f9f3e6,#efe5d0);color:var(--green-deep);border-radius:2px;transform:rotate(-2deg);
+  box-shadow:0 8px 16px -8px rgba(43,31,25,.45);font:500 .64rem/1.7 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;text-align:center;
+  background-image:repeating-linear-gradient(0deg,rgba(29,69,50,.05) 0 1px,transparent 1px 3px),linear-gradient(180deg,#f9f3e6,#efe5d0)}
+.woven::before{content:"";position:absolute;inset:5px;border:1px dashed rgba(143,45,36,.55)}
+.woven em{display:block;font:italic 400 1.15rem/1.2 var(--f-display);letter-spacing:0;text-transform:none;color:var(--garance);margin:2px 0}
+
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,26px);margin-top:clamp(44px,5vw,72px)}
+.quote{margin:0;padding:28px 26px 24px;border-radius:18px;background:var(--paper);border:1px solid var(--line);position:relative}
+.quote::before{content:"«";position:absolute;top:-6px;left:20px;font:400 4rem/1 var(--f-display);color:var(--garance);opacity:.9}
+.quote blockquote{margin:18px 0 16px;font:400 1.14rem/1.45 var(--f-display);font-variation-settings:"SOFT" 80,"opsz" 24}
+.quote figcaption{font:500 .72rem/1.4 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+
+/* Devis */
+.devis-grid{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:clamp(28px,4.5vw,72px);align-items:start}
+.devis-copy{position:sticky;top:110px}
+.tips{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;gap:12px}
+.tips li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;font-size:.96rem;color:var(--ink-soft)}
+.tips svg{width:40px;height:40px;color:var(--green)}
+.privacy{margin-top:1.6rem;padding:14px 16px;border-radius:12px;background:rgba(29,69,50,.08);font-size:.88rem;color:var(--ink);display:flex;gap:10px}
+.privacy svg{flex:none;width:20px;height:20px;color:var(--green);margin-top:2px}
+
+.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,3vw,36px);box-shadow:0 30px 60px -48px rgba(43,31,25,.6)}
+.fgroup{border:0;margin:0 0 26px;padding:0;min-width:0}
+.fgroup > legend,.flabel{display:block;font:600 1rem/1.3 var(--f-body);margin:0 0 12px;padding:0}
+.flabel small,.fgroup > legend small{font-weight:400;color:var(--ink-soft);font-size:.85rem}
+.req{color:var(--garance)}
+.types{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.opt{position:relative;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opt-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:92px;padding:12px 6px;border:1.5px solid var(--line-strong);border-radius:14px;text-align:center;font-size:.86rem;font-weight:550;line-height:1.2;transition:border-color .2s,background .2s,color .2s}
+.opt-box svg{width:44px;height:30px;color:var(--ink-soft);transition:color .2s}
+.opt:hover .opt-box{border-color:var(--green)}
+.opt input:checked + .opt-box{border-color:var(--green);background:var(--green);color:var(--cream)}
+.opt input:checked + .opt-box svg{color:var(--brass-light)}
+.opt input:focus-visible + .opt-box{outline:3px solid var(--garance);outline-offset:3px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{position:relative;cursor:pointer}
+.pill input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.pill > span{display:inline-flex;align-items:center;min-height:44px;padding:.55em 1em;border:1.5px solid var(--line-strong);border-radius:999px;font-size:.92rem;font-weight:550;transition:all .2s}
+.pill:hover > span{border-color:var(--green)}
+.pill input:checked + span{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.pill input:focus-visible + span{outline:3px solid var(--garance);outline-offset:3px}
+.pill-txt{display:inline}
+.pill-swatch{flex:none;display:inline-block;width:18px;height:18px;border-radius:4px;margin-right:8px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
+
+.drop{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 18px;border:2px dashed var(--line-strong);border-radius:16px;text-align:center;cursor:pointer;transition:border-color .2s,background .2s;background:rgba(244,237,225,.5)}
+.drop:hover,.drop.over{border-color:var(--green);background:rgba(29,69,50,.06)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.drop:focus-within{outline:3px solid var(--garance);outline-offset:3px}
+.drop svg{width:42px;height:42px;color:var(--green)}
+.drop b{font-weight:600}
+.drop small{color:var(--ink-soft);font-size:.84rem}
+.thumbs{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
+.thumbs:empty{display:none}
+.thumb{position:relative;border-radius:12px;overflow:hidden;background:var(--paper-2);aspect-ratio:1;box-shadow:0 0 0 1px var(--line);animation:pop .35s var(--ease)}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.thumb figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 5px;font:400 .62rem/1.2 var(--f-mono);color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thumb button{position:absolute;top:5px;right:5px;width:30px;height:30px;border-radius:50%;border:0;background:rgba(43,31,25,.78);color:#fff;font-size:18px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.thumb button:hover{background:var(--garance)}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.photo-count{margin:8px 0 0;font-size:.85rem;color:var(--ink-soft);min-height:1.2em}
+
+.frow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field label{font-weight:600;font-size:.92rem}
+.input{width:100%;min-height:48px;padding:.7em .9em;border:1.5px solid var(--line-strong);border-radius:12px;background:#fffdf8;color:var(--ink);font:400 1rem/1.4 var(--f-body);transition:border-color .2s,box-shadow .2s}
+.input:hover{border-color:rgba(43,31,25,.5)}
+.input:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(29,69,50,.2)}
+.input:focus-visible{outline:none}
+textarea.input{min-height:132px;resize:vertical}
+.input[aria-invalid="true"]{border-color:var(--garance)}
+.err{color:var(--garance);font-size:.85rem;margin:6px 0 0;min-height:0}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:8px;padding-top:22px;border-top:1px dashed var(--line-strong)}
+.form-foot p{margin:0;font-size:.84rem;color:var(--ink-soft);flex:1 1 240px}
+.status{margin:16px 0 0;padding:14px 16px;border-radius:12px;background:rgba(29,69,50,.1);color:var(--green-deep);font-size:.94rem}
+.status:empty{display:none}
+
+/* Infos */
+.infos-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.map{margin:0;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#eadfcb}
+.map svg{display:block;width:100%;height:auto}
+.coords{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 28px;margin:28px 0 30px}
+.coords h3{font:500 .72rem/1.3 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--garance);margin:0 0 8px}
+.coords p{margin:0;font-size:1rem}
+.coords a{text-decoration:none;border-bottom:1px solid var(--line-strong)}
+.coords a:hover{color:var(--garance);border-color:var(--garance)}
+.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:.96rem}
+.hours dt{color:var(--ink-soft)}
+.hours dd{margin:0}
+
+/* Footer */
+.site-foot{background:var(--ink);color:#e9dfcf;padding:56px 0 30px}
+.foot-grid{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
+.foot-stamp{width:130px;height:130px;color:var(--brass-light)}
+.foot-grid h2{font-size:clamp(1.6rem,1.2rem + 1.4vw,2.3rem);color:var(--cream)}
+.foot-grid h2 em{color:var(--brass-light)}
+.foot-grid p{margin:.6rem 0 0;color:rgba(233,223,207,.75);font-size:.95rem}
+.foot-links{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.foot-links a{text-decoration:none;border-bottom:1px solid rgba(233,223,207,.3)}
+.foot-links a:hover{color:var(--brass-light);border-color:var(--brass-light)}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(233,223,207,.18);font-size:.86rem;color:rgba(233,223,207,.72)}
+.foot-bottom p{margin:0}
+.foot-bottom a{color:var(--brass-light)}
+.foot-bottom :focus-visible,.site-foot :focus-visible{outline-color:var(--brass-light)}
+
+/* Reveal */
+.js [data-hero]{animation:rise .9s var(--ease) both;animation-delay:var(--d,0s)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.js [data-reveal]{transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js [data-reveal]:not(.is-in){opacity:0;transform:translateY(22px)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1280px){
+  .tag{width:160px;padding:26px 14px 12px;right:-10px}
+  .tag-name{font-size:1.12rem}
+  .tag-compo{font-size:.72rem}
+  .tag-price{font-size:1.1rem}
+  .tag-string{right:66px}
+}
+@media (max-width:1180px){
+  .nav a{padding:.5em .6em;font-size:.9rem}
+  .brand-sub{display:none}
+}
+@media (max-width:1100px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-copy{max-width:680px}
+  .conf{max-width:760px;width:100%}
+}
+@media (max-width:1020px){
+  .ba-grid,.xs-grid,.devis-grid,.infos-grid{grid-template-columns:minmax(0,1fr)}
+  .devis-copy{position:static}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+  .step::after{display:none}
+  .duo,.quotes{grid-template-columns:minmax(0,1fr)}
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px var(--gutter) 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(43,31,25,.4);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:14px 4px;border-bottom:1px solid var(--line);border-radius:0;font-size:1.05rem}
+  .head-in{position:relative}
+}
+@media (max-width:700px){
+  body{font-size:1rem}
+  .head-in{gap:10px;min-height:64px}
+  .brand-mark{width:36px;height:36px}
+  .brand-name{font-size:1.12rem}
+  .btn--small{padding:.5em .85em}
+  .nav-toggle{padding:0 12px}
+  .nav-toggle .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .hero h1{font-size:clamp(2.5rem,10.4vw,3.2rem)}
+  .hero-facts strong{font-size:1.55rem}
+  .hero-facts li{min-width:0;padding-right:10px}
+  .hero-facts li + li{padding-left:12px}
+  .stage{aspect-ratio:1/1;border-radius:50% 50% 12px 12px / 30% 30% 12px 12px}
+  .chair{left:50%;height:86%;bottom:4%}
+  .tag-wrap{position:static;filter:none}
+  .tag{position:relative;top:auto;right:auto;width:auto;margin:-36px 10px 0;transform:rotate(-1.2deg);padding:26px 18px 16px}
+  .tag.swing{animation:none}
+  .tag-string{display:none}
+  .tag::before{top:9px}
+  .swatches{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:16px}
+  .est{flex-direction:column;align-items:stretch}
+  .est-out{flex:none}
+  .est .btn{width:100%}
+  .seg{justify-self:start}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr);row-gap:26px}
+  .step{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px}
+  .step-num{width:52px;height:52px;font-size:1.3rem;margin:0;grid-row:span 2}
+  .step h3{align-self:center;margin:0 0 .3rem}
+  .step p{grid-column:2}
+  .person{grid-template-columns:minmax(0,1fr);padding:22px}
+  .medal{width:96px;height:96px}
+
+  .signature{grid-template-columns:minmax(0,1fr)}
+  .woven{justify-self:start}
+  .types{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .opt-box{flex-direction:row;justify-content:flex-start;min-height:56px;padding:8px 10px;text-align:left;gap:8px;font-size:.84rem}
+  .opt-box svg{width:34px;height:24px;flex:none}
+  .frow{grid-template-columns:minmax(0,1fr)}
+  .coords{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-stamp{width:104px;height:104px}
+  .fiche{grid-template-columns:minmax(0,1fr);gap:2px}
+  .fiche dd{margin-bottom:8px}
+  .ba-knob{width:48px;height:48px;margin:-24px 0 0 -24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js [data-reveal]:not(.is-in),.js .xs-fig:not(.is-in) .xs-layer{opacity:1;transform:none}
+  .galon-track{flex-wrap:wrap;width:auto}
+  .galon-track p[aria-hidden]{display:none}
+  .galon-track p{white-space:normal;text-align:center;padding:0 var(--gutter)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<!-- ============ Bibliothèque SVG : tissus, bois, fauteuil ============ -->
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false">
+<defs>
+  <!-- Bord cranté (ciseaux cranteurs) -->
+  <clipPath id="pinked" clipPathUnits="objectBoundingBox">
+    <polygon points=".035,.035 .093,0 .151,.035 .209,0 .267,.035 .326,0 .384,.035 .442,0 .5,.035 .558,0 .616,.035 .674,0 .733,.035 .791,0 .849,.035 .907,0 .965,.035 1,.093 .965,.151 1,.209 .965,.267 1,.326 .965,.384 1,.442 .965,.5 1,.558 .965,.616 1,.674 .965,.733 1,.791 .965,.849 1,.907 .965,.965 .907,1 .849,.965 .791,1 .732,.965 .674,1 .616,.965 .558,1 .5,.965 .442,1 .384,.965 .326,1 .267,.965 .209,1 .151,.965 .093,1 .035,.965 0,.907 .035,.849 0,.791 .035,.732 0,.674 .035,.616 0,.558 .035,.5 0,.442 .035,.384 0,.326 .035,.267 0,.209 .035,.151 0,.093"/>
+  </clipPath>
+
+  <!-- Filtres -->
+  <filter id="f-blur8" x="-30%" y="-200%" width="160%" height="500%"><feGaussianBlur stdDeviation="8"/></filter>
+  <filter id="f-blur2" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="f-blur5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="f-grain" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="t"/>
+    <feColorMatrix in="t" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.7 0 0 0 -.86" result="d"/>
+    <feComposite in="d" in2="SourceAlpha" operator="in"/>
+  </filter>
+  <filter id="f-old-wood" color-interpolation-filters="sRGB">
+    <feColorMatrix type="saturate" values=".38"/>
+    <feComponentTransfer><feFuncR type="linear" slope=".82" intercept=".1"/><feFuncG type="linear" slope=".82" intercept=".09"/><feFuncB type="linear" slope=".82" intercept=".08"/></feComponentTransfer>
+  </filter>
+  <filter id="f-soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".6"/></filter>
+
+  <!-- Dégradés : bois, laiton, volumes -->
+  <linearGradient id="g-wood" x1="0" x2="1" y1="0" y2="0">
+    <stop offset="0" stop-color="#3a170b"/><stop offset=".3" stop-color="#7a3a20"/><stop offset=".48" stop-color="#a95d37"/><stop offset=".66" stop-color="#6c311b"/><stop offset="1" stop-color="#32130a"/>
+  </linearGradient>
+  <linearGradient id="g-wood-v" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#a95d37"/><stop offset=".4" stop-color="#7a3a20"/><stop offset="1" stop-color="#3d180c"/>
+  </linearGradient>
+  <linearGradient id="g-wood-dark" x1="0" x2="1">
+    <stop offset="0" stop-color="#2a1007"/><stop offset=".5" stop-color="#5a2a17"/><stop offset="1" stop-color="#240e06"/>
+  </linearGradient>
+  <radialGradient id="g-frame" cx=".5" cy=".02" r=".95">
+    <stop offset="0" stop-color="#b8693f"/><stop offset=".3" stop-color="#874224"/><stop offset=".75" stop-color="#4f2213"/><stop offset="1" stop-color="#2f1209"/>
+  </radialGradient>
+  <linearGradient id="g-brass" x1="0" x2="1">
+    <stop offset="0" stop-color="#6e5020"/><stop offset=".45" stop-color="#e6c274"/><stop offset="1" stop-color="#8c672a"/>
+  </linearGradient>
+  <radialGradient id="g-puff" cx=".48" cy=".38" r=".64">
+    <stop offset="0" stop-color="#fff" stop-opacity=".1"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset=".86" stop-color="#000" stop-opacity=".2"/><stop offset="1" stop-color="#000" stop-opacity=".46"/>
+  </radialGradient>
+  <linearGradient id="g-back-low" x1="0" x2="0" y1="0" y2="1">
+    <stop offset=".68" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".42"/>
+  </linearGradient>
+  <radialGradient id="g-sheen"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="g-seat-top" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset=".45" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/>
+  </linearGradient>
+  <linearGradient id="g-seat-front" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".22" stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".48"/>
+  </linearGradient>
+  <linearGradient id="g-ends" x1="0" x2="1">
+    <stop offset="0" stop-color="#000" stop-opacity=".4"/><stop offset=".13" stop-color="#000" stop-opacity="0"/><stop offset=".87" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/>
+  </linearGradient>
+  <linearGradient id="g-manch" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".42"/>
+  </linearGradient>
+  <radialGradient id="g-crater" cx=".5" cy=".5" r=".5">
+    <stop offset="0" stop-color="#1b0f09" stop-opacity=".55"/><stop offset="1" stop-color="#1b0f09" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="g-rib" x1="0" x2="1">
+    <stop offset="0" stop-color="#ad7819"/><stop offset=".5" stop-color="#dfab4b"/><stop offset="1" stop-color="#ad7819"/>
+  </linearGradient>
+  <linearGradient id="g-chip" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/>
+  </linearGradient>
+
+  <!-- ===== Tissus ===== -->
+  <pattern id="pt-velours" width="40" height="40" patternUnits="userSpaceOnUse">
+    <rect width="40" height="40" fill="#1f4835"/>
+    <path d="M0 10C10 7 30 13 40 10M0 30C12 27 28 33 40 30" stroke="#2a5a43" stroke-width="5" opacity=".35" fill="none"/>
+  </pattern>
+
+  <pattern id="pt-lin-w" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="4" fill="#cdbf9f"/>
+    <path d="M0 1.2H4" stroke="#ddd2b9" stroke-width="1"/>
+    <path d="M2.6 0V4" stroke="#b5a47f" stroke-width=".7" opacity=".7"/>
+  </pattern>
+  <pattern id="pt-lin" width="60" height="60" patternUnits="userSpaceOnUse">
+    <rect width="60" height="60" fill="url(#pt-lin-w)"/>
+    <path d="M4 9H22M30 23H51M8 38H20M36 47H58M14 55H28" stroke="#b9a883" stroke-width="1.1" opacity=".8"/>
+    <path d="M40 6H55M2 28H15M22 44H32" stroke="#e4dac3" stroke-width="1"/>
+  </pattern>
+
+  <pattern id="pt-boucle" width="14" height="14" patternUnits="userSpaceOnUse">
+    <rect width="14" height="14" fill="#ece3d0"/>
+    <g fill="none" stroke-width="1.25">
+      <circle cx="3.5" cy="3.5" r="2.4" stroke="#d1c2a2"/><circle cx="10.5" cy="5.8" r="2.2" stroke="#d6c8aa"/>
+      <circle cx="5.6" cy="10.4" r="2.5" stroke="#cbbb98"/><circle cx="11.8" cy="11.9" r="1.8" stroke="#d1c2a2"/>
+    </g>
+    <g fill="none" stroke="#fffaf0" stroke-width=".8"><path d="M2 2.6a2 2 0 0 1 3 0M9 4.9a2 2 0 0 1 3 0M4 9.5a2 2 0 0 1 3 0M10.6 11.1a1.6 1.6 0 0 1 2.4 0"/></g>
+  </pattern>
+
+  <pattern id="pt-jouy" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="scale(.8)">
+    <rect width="120" height="120" fill="#f3ebd9"/>
+    <g fill="none" stroke="#8b2d26" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round">
+      <!-- arbre -->
+      <path d="M24 66C25 56 23 48 26 38M26 50C30 46 34 44 38 43M25 56C21 52 18 51 15 51"/>
+      <path d="M12 38C7 33 11 25 18 27C18 19 29 16 32 23C37 18 46 23 43 30C49 33 45 42 38 41C35 47 26 46 25 42C19 46 11 44 12 38Z"/>
+      <path d="M17 33l3-2M22 29l3-2M30 28l3-2M36 32l3-2M20 38l3-2M30 36l3-2M38 37l2-1.5M26 33l3-2" stroke-width=".7"/>
+      <!-- rotonde -->
+      <path d="M52 52C53 45 65 45 66 52M51 52H67M53.5 53V62M59 53V62M64.5 53V62M50 62.5H68M49 64.5H69M59 45.6V43"/>
+      <path d="M55 49C56.5 47.6 58 47 60 46.8M56 53v9M62 53v9" stroke-width=".5"/>
+      <!-- sol -->
+      <path d="M6 67C20 64 42 69 76 65M10 70h8M30 70h10M50 69h12M64 70h8" stroke-width=".7"/>
+      <path d="M14 66l1-4 1 4M17 66l1.5-3M72 65l1-3 1 3M44 67l1-3 1 3"/>
+      <!-- oiseau sur branche -->
+      <path d="M64 110C76 106 92 103 114 96"/>
+      <path d="M74 107C72 102 76 100 78 105M96 101C95 96 99 94 101 99M106 98c3-4 7-3 6 1M84 106c-1 4 2 6 4 3" stroke-width=".7"/>
+      <path d="M84 101C85 93 95 90 100 94C103 91 108 91 110 93L105 96C104 101 95 105 86 102Z"/>
+      <path d="M84 101L75 104L77 99ZM90 97C94 96 97 97 99 99M92 100c2-.5 4-.4 6 .5" stroke-width=".7"/>
+      <circle cx="104" cy="93.4" r=".7" fill="#8b2d26" stroke="none"/>
+      <!-- brins fleuris -->
+      <path d="M96 22c-2-3 1-6 3-3 2-3 5 0 3 3 3 1 1 5-2 3-1 3-5 2-4-1-3 0-3-4 0-2ZM99 24v12M99 30c3-2 5-1 6 1M99 33c-3-2-5-1-6 1"/>
+      <path d="M26 92c-2-3 1-6 3-3 2-3 5 0 3 3 3 1 1 5-2 3-1 3-5 2-4-1-3 0-3-4 0-2ZM29 94v12M29 100c3-2 5-1 6 1M29 103c-3-2-5-1-6 1"/>
+      <circle cx="99" cy="21.8" r=".9" fill="#8b2d26" stroke="none"/><circle cx="29" cy="91.8" r=".9" fill="#8b2d26" stroke="none"/>
+      <path d="M48 88l2 1.5M52 84l1.5 2M58 90l-2 1" stroke-width=".7"/>
+    </g>
+  </pattern>
+
+  <pattern id="pt-tennis" width="14" height="4" patternUnits="userSpaceOnUse">
+    <rect width="14" height="4" fill="#1d2a45"/>
+    <rect width="14" height="1" fill="#233150"/>
+    <rect x="6.4" width="1.3" height="4" fill="#ebe2cf"/>
+  </pattern>
+
+  <pattern id="pt-cotele" width="7" height="10" patternUnits="userSpaceOnUse">
+    <rect width="7" height="10" fill="#94640f"/>
+    <rect x=".9" width="5.4" height="10" fill="url(#g-rib)"/>
+  </pattern>
+
+  <g id="palm">
+    <path d="M0-12C5-7 6-1 0 9C-6-1-5-7 0-12Z" fill="#3d7d86"/>
+    <path d="M0 5C6 3 10 5 11 9C7 9 3 8 0 5ZM0 5C-6 3-10 5-11 9C-7 9-3 8 0 5Z" fill="#3d7d86"/>
+    <circle cy="-3" r="1.4" fill="#cdb06a"/>
+  </g>
+  <g id="fleur">
+    <circle r="3.2" fill="#2f6c76"/><circle r="1.1" fill="#cdb06a"/>
+  </g>
+  <pattern id="pt-lampas" width="60" height="84" patternUnits="userSpaceOnUse" patternTransform="scale(.85)">
+    <rect width="60" height="84" fill="#1b4c56"/>
+    <path d="M60 0C60 17 0 25 0 42C0 59 60 67 60 84M0 0C0 17 60 25 60 42C60 59 0 67 0 84" fill="none" stroke="#2c6872" stroke-width="3.4"/>
+    <path d="M60 0C60 17 0 25 0 42C0 59 60 67 60 84M0 0C0 17 60 25 60 42C60 59 0 67 0 84" fill="none" stroke="#cdb06a" stroke-width=".6" opacity=".8"/>
+    <use href="#palm" x="30" y="42"/><use href="#palm" x="30" y="0"/><use href="#palm" x="30" y="84"/>
+    <use href="#fleur" x="0" y="21"/><use href="#fleur" x="60" y="21"/><use href="#fleur" x="0" y="63"/><use href="#fleur" x="60" y="63"/>
+  </pattern>
+
+  <pattern id="pt-chevron" width="12" height="6" patternUnits="userSpaceOnUse">
+    <rect width="12" height="6" fill="#38383b"/>
+    <path d="M-1 7L7-1M-1 1L1-1M5 7L7 5" stroke="#5c5c60" stroke-width="1.8"/>
+    <path d="M6 3L9 6M9 0L12 3M5.5 -3.5L9.5 0.5" stroke="#6a6a6e" stroke-width="1.8"/>
+    <path d="M6 0V6" stroke="#2c2c2e" stroke-width=".5"/>
+  </pattern>
+
+  <pattern id="pt-worn" width="54" height="54" patternUnits="userSpaceOnUse">
+    <rect width="54" height="54" fill="#8b6d63"/>
+    <path d="M14 8c6 4 6 12 0 16-6-4-6-12 0-16ZM41 35c6 4 6 12 0 16-6-4-6-12 0-16Z" fill="#7e6057" opacity=".6"/>
+    <path d="M0 27h54M27 0v54" stroke="#94776c" stroke-width=".6" opacity=".5"/>
+  </pattern>
+
+  <pattern id="pt-jute" width="6" height="6" patternUnits="userSpaceOnUse">
+    <rect width="6" height="6" fill="#b4955f"/>
+    <path d="M0 1.5H6M0 4.5H6" stroke="#9d7f4b" stroke-width="1"/>
+    <path d="M1.5 0V6M4.5 0V6" stroke="#c9ad78" stroke-width=".9"/>
+  </pattern>
+  <pattern id="pt-crin-veg" width="26" height="22" patternUnits="userSpaceOnUse">
+    <rect width="26" height="22" fill="#7b5634"/>
+    <g fill="none" stroke-width="1.1" stroke-linecap="round">
+      <path d="M2 4c4-2 8 2 12 0M12 12c4 2 8-2 12 0M3 17c3 2 6-1 9 1" stroke="#5a3b1f"/>
+      <path d="M15 5c3-1 6 1 9-1M1 10c3 1 6-1 9 1M14 18c3-2 7 1 10-1" stroke="#9d7148"/>
+    </g>
+  </pattern>
+  <pattern id="pt-crin" width="20" height="18" patternUnits="userSpaceOnUse">
+    <rect width="20" height="18" fill="#2c2420"/>
+    <g fill="none" stroke-width="1" stroke-linecap="round">
+      <path d="M2 5c2-4 6-4 6 0s4 4 6 0M4 13c2-3 5-3 5 0s3 3 5 0" stroke="#55483f"/>
+      <path d="M12 9c1-3 4-3 5 0M0 16c2-2 4-1 5 1" stroke="#171210"/>
+    </g>
+  </pattern>
+
+  <g id="spring"><ellipse cx="0" cy="56" rx="22" ry="4.5"/><ellipse cx="0" cy="45" rx="16" ry="3.8"/><ellipse cx="0" cy="34" rx="10.5" ry="3.2"/><ellipse cx="0" cy="23" rx="10.5" ry="3.2"/><ellipse cx="0" cy="12" rx="16" ry="3.8"/><ellipse cx="0" cy="1" rx="22" ry="4.5"/></g>
+  <!-- ===== Géométrie du fauteuil (vue de face) ===== -->
+  <path id="fp-back" d="M141 230C132 182 118 124 124 91C130 61 166 41 210 41C254 41 290 61 296 91C302 124 288 182 279 230Z"/>
+  <path id="fp-arm" d="M124 140C114 130 95 129 84 135C80 138 82 143 89 144C101 145 113 144 124 146Z"/>
+  <path id="fp-seat-top" d="M136 214C170 207 250 207 284 214C302 222 322 232 338 240C300 253 120 253 82 240C98 232 118 222 136 214Z"/>
+  <path id="fp-seat-front" d="M82 240C120 253 300 253 338 240C345 247 345 262 337 268C300 280 120 280 83 268C75 262 75 247 82 240Z"/>
+  <g id="fp-seat"><use href="#fp-seat-top"/><use href="#fp-seat-front"/></g>
+
+  <path id="np-back" d="M141 230C132 182 118 124 124 91C130 61 166 41 210 41C254 41 290 61 296 91C302 124 288 182 279 230"/>
+  <path id="np-rail" d="M86 268C120 280 300 280 334 268"/>
+  <path id="np-arm" d="M88 144C100 145.6 112 145 123 146.4"/>
+
+  <g id="w-backlegs" fill="url(#g-wood-dark)" stroke="#1e0b05" stroke-width=".8">
+    <path d="M136 272L149 272C147 318 141 360 134 398L126 398C131 360 135 318 136 272Z"/>
+    <path d="M284 272L271 272C273 318 279 360 286 398L294 398C289 360 285 318 284 272Z"/>
+  </g>
+  <g id="w-frame">
+    <path d="M128 228C119 180 104 120 110 84C117 46 160 26 210 26C260 26 303 46 310 84C316 120 301 180 292 228Z" fill="url(#g-frame)" stroke="#250d05" stroke-width=".9"/>
+    <path d="M116 88C121 53 162 32 210 32C258 32 299 53 304 88" fill="none" stroke="#e09a6a" stroke-width="1.4" opacity=".45"/>
+    <path d="M194 30C197 19 206 14 210 11C214 14 223 19 226 30C220 27 215 26 210 26C205 26 200 27 194 30Z" fill="url(#g-wood-v)" stroke="#250d05" stroke-width=".8"/>
+    <path d="M203 24C206 19 210 16.5 210 16.5C210 16.5 214 19 217 24" fill="none" stroke="#e09a6a" stroke-width=".8" opacity=".55"/>
+  </g>
+  <g id="w-arm" stroke="#250d05" stroke-width=".8">
+    <path d="M62 160C55 178 57 197 71 212C79 221 85 232 86 248L101 248C100 231 94 218 85 207C74 193 71 178 77 162Z" fill="url(#g-wood)"/>
+    <path d="M126 137C112 141 94 143 78 140C69 138 60 143 59 151C58 160 66 166 75 164C92 161 109 160 127 159Z" fill="url(#g-wood-v)"/>
+    <circle cx="68" cy="152" r="10" fill="url(#g-wood-v)"/>
+    <path d="M68 152m-1 3a3 3 0 1 1 4-3.5a5.5 5.5 0 1 1-8-4" fill="none" stroke-width=".9"/>
+    <path d="M80 142C96 145 110 143 124 140M64 176C63 190 68 200 78 210" fill="none" stroke="#e09a6a" stroke-width="1" opacity=".5"/>
+  </g>
+  <g id="w-arms"><use href="#w-arm"/><use href="#w-arm" transform="translate(420 0) scale(-1 1)"/></g>
+  <g id="w-rail">
+    <path d="M84 266C120 278 300 278 336 266L336 283C300 296 222 296 210 302C198 296 120 296 84 283Z" fill="url(#g-wood-v)" stroke="#250d05" stroke-width=".9"/>
+    <path d="M87 272C120 283 300 283 333 272" fill="none" stroke="#e09a6a" stroke-width="1.1" opacity=".4"/>
+  </g>
+  <g id="w-leg">
+    <path d="M81 281L108 285C107 311 101 331 99 353C97 375 99 391 101 401L87 403C84 391 81 375 81 353C81 327 78 305 81 281Z" fill="url(#g-wood)" stroke="#250d05" stroke-width=".9"/>
+    <path d="M91 292C92 322 88 360 92 397" fill="none" stroke="#e09a6a" stroke-width="1.2" opacity=".4"/>
+    <rect x="85" y="400" width="18" height="6" rx="1.5" fill="url(#g-brass)"/>
+    <ellipse cx="94" cy="408.5" rx="6.5" ry="3" fill="#2b1d12"/>
+  </g>
+  <g id="w-legs"><use href="#w-leg"/><use href="#w-leg" transform="translate(420 0) scale(-1 1)"/></g>
+
+  <g id="shadows">
+    <ellipse cx="212" cy="404" rx="170" ry="14" fill="#2a1a10" opacity=".38" filter="url(#f-blur8)"/>
+    <g fill="#1a0f08" opacity=".5" filter="url(#f-blur2)">
+      <ellipse cx="94" cy="410" rx="15" ry="3.5"/><ellipse cx="326" cy="410" rx="15" ry="3.5"/>
+      <ellipse cx="130" cy="398" rx="9" ry="2.5"/><ellipse cx="290" cy="398" rx="9" ry="2.5"/>
+    </g>
+  </g>
+
+  <g id="sh-back">
+    <use href="#fp-back" fill="url(#g-puff)"/>
+    <use href="#fp-back" fill="url(#g-back-low)"/>
+    <use href="#fp-back" filter="url(#f-grain)" opacity=".16"/>
+    <ellipse class="chair-sheen" style="opacity:var(--sheen,.6)" cx="198" cy="102" rx="54" ry="64" fill="url(#g-sheen)"/>
+    <use href="#fp-back" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+  <g id="sh-arm">
+    <use href="#fp-arm" fill="url(#g-manch)"/>
+    <use href="#fp-arm" filter="url(#f-grain)" opacity=".16"/>
+    <ellipse class="chair-sheen" style="opacity:var(--sheen,.6)" cx="102" cy="134" rx="14" ry="3.5" fill="url(#g-sheen)"/>
+  </g>
+  <g id="sh-seat">
+    <use href="#fp-seat-top" fill="url(#g-seat-top)"/>
+    <use href="#fp-seat-front" fill="url(#g-seat-front)"/>
+    <use href="#fp-seat-front" fill="url(#g-ends)"/>
+    <use href="#fp-seat" filter="url(#f-grain)" opacity=".16"/>
+    <ellipse class="chair-sheen" style="opacity:var(--sheen,.6)" cx="206" cy="238" rx="96" ry="8" fill="url(#g-sheen)"/>
+    <ellipse class="chair-sheen" style="opacity:var(--sheen,.6)" cx="196" cy="253" rx="104" ry="4" fill="url(#g-sheen)"/>
+    <path d="M83 241C120 254 300 254 337 241" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="1.6"/>
+    <path d="M86 243.5C120 256 300 256 334 243.5" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1"/>
+  </g>
+
+  <g id="nails" fill="none" stroke-linecap="round">
+    <g stroke-dasharray="0 5.6">
+      <use href="#np-back" stroke="#4a3412" stroke-width="5.6"/>
+      <use href="#np-back" stroke="#c39a4c" stroke-width="4.5"/>
+      <use href="#np-back" stroke="#f4df9f" stroke-width="1.5" transform="translate(-.7 -.7)"/>
+    </g>
+  </g>
+  <g id="nails-rail" fill="none" stroke-linecap="round" stroke-dasharray="0 5.6">
+    <use href="#np-rail" stroke="#4a3412" stroke-width="5.6"/>
+    <use href="#np-rail" stroke="#c39a4c" stroke-width="4.5"/>
+    <use href="#np-rail" stroke="#f4df9f" stroke-width="1.5" transform="translate(-.7 -.7)"/>
+  </g>
+  <g id="nails-arm" fill="none" stroke-linecap="round" stroke-dasharray="0 4.6">
+    <use href="#np-arm" stroke="#4a3412" stroke-width="4.4"/>
+    <use href="#np-arm" stroke="#c39a4c" stroke-width="3.5"/>
+    <use href="#np-arm" stroke="#f4df9f" stroke-width="1.1" transform="translate(-.5 -.5)"/>
+  </g>
+</defs>
+</svg>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top" aria-label="Atelier Velours et Crin, retour en haut de page">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="22.5" fill="currentColor"/>
+        <circle cx="24" cy="24" r="18.6" fill="none" stroke="#dcb86f" stroke-width="1" stroke-dasharray="1.6 2.2"/>
+        <text x="24" y="30" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="16.5" fill="#f6efe2">V&amp;C</text>
+      </svg>
+      <span class="brand-txt">
+        <span class="brand-name">Velours <i>&amp;</i> Crin</span>
+        <span class="brand-sub">Tapissiers · Lyon 4<sup>e</sup></span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#nuancier">Nuancier</a>
+      <a href="#avant-apres">Avant / après</a>
+      <a href="#metier">Le métier</a>
+      <a href="#atelier">L'atelier</a>
+      <a href="#infos">Infos pratiques</a>
+    </nav>
+    <a class="btn btn--small" href="#devis">Devis gratuit</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav"><span aria-hidden="true"></span><b class="lbl">Menu</b></button>
+  </div>
+</header>
+
+<main id="contenu">
+<!-- ============ HERO + NUANCIER ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy" data-hero>
+      <p class="kicker">Tapissiers d'ameublement · Croix-Rousse, Lyon 4<sup>e</sup></p>
+      <h1>On ne jette pas un fauteuil. <em>On le refait.</em></h1>
+      <p class="lead">Garnissage traditionnel <strong>au crin et aux ressorts</strong> ou mousse taillée sur mesure&nbsp;: Margaux et Hugo redonnent tenue et allure à vos sièges, dans un ancien atelier de canut de la rue du Bistanclaque.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#devis">Demander un devis
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="link-arrow" href="tel:+33199004712">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+          01 99 00 47 12</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>2014</strong><span>Atelier ouvert</span></li>
+        <li><strong>1 900+</strong><span>Sièges refaits</span></li>
+        <li><strong>72 h</strong><span>Pour un devis</span></li>
+      </ul>
+    </div>
+
+    <div class="conf" id="nuancier" data-hero style="--d:.12s">
+      <h2 class="sr-only">Nuancier interactif : essayez un tissu sur le fauteuil</h2>
+      <div class="stage">
+        <svg class="chair" id="chair" viewBox="0 0 420 430" role="img" aria-labelledby="chair-title" style="--sheen:.95">
+          <title id="chair-title">Fauteuil Louis-Philippe recouvert de velours vert bouteille</title>
+          <defs>
+            <clipPath id="reveal" clipPathUnits="userSpaceOnUse">
+              <path id="reveal-path" d="M-20-1000H440V0C425 12 410 12 395 0S365-12 350 0S320 12 305 0S275-12 260 0S230 12 215 0S185-12 170 0S140 12 125 0S95-12 80 0S50 12 35 0S5-12-20 0Z"/>
+            </clipPath>
+          </defs>
+          <use href="#shadows"/>
+          <use href="#w-backlegs"/>
+          <use href="#w-frame"/>
+          <use href="#fp-back" class="fa" fill="url(#pt-velours)"/>
+          <use href="#fp-back" class="fb" fill="url(#pt-velours)" clip-path="url(#reveal)"/>
+          <use href="#sh-back"/>
+          <use href="#nails"/>
+          <use href="#w-arms"/>
+          <use href="#fp-arm" class="fa" fill="url(#pt-velours)"/>
+          <use href="#fp-arm" class="fb" fill="url(#pt-velours)" clip-path="url(#reveal)"/>
+          <use href="#sh-arm"/>
+          <use href="#nails-arm"/>
+          <g transform="translate(420 0) scale(-1 1)">
+            <use href="#fp-arm" class="fa" fill="url(#pt-velours)"/>
+            <use href="#fp-arm" class="fb" fill="url(#pt-velours)" clip-path="url(#reveal)"/>
+            <use href="#sh-arm"/>
+            <use href="#nails-arm"/>
+          </g>
+          <use href="#fp-seat" class="fa" fill="url(#pt-velours)"/>
+          <use href="#fp-seat" class="fb" fill="url(#pt-velours)" clip-path="url(#reveal)"/>
+          <use href="#sh-seat"/>
+          <use href="#w-rail"/>
+          <use href="#nails-rail"/>
+          <use href="#w-legs"/>
+        </svg>
+      </div>
+      <div class="tag-wrap">
+        <span class="tag-string" aria-hidden="true"></span>
+        <div class="tag" id="tag">
+          <p class="tag-ref" id="tag-ref">Réf. VC-01</p>
+          <p class="tag-name" id="tag-name">Velours vert bouteille</p>
+          <p class="tag-compo" id="tag-compo">Velours ras 100&nbsp;% coton · 140&nbsp;cm · 40&nbsp;000 tours</p>
+          <p class="tag-price"><span id="tag-price">68&nbsp;€</span> <small>le mètre</small></p>
+        </div>
+      </div>
+
+      <p class="conf-hint" aria-hidden="true">
+        <svg viewBox="0 0 38 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 4c10 1 20 5 26 16"/><path d="M22 18l7 3 1-7"/></svg>
+        Choisissez un échantillon&nbsp;: le fauteuil se rhabille.
+      </p>
+      <fieldset class="swatches" id="swatches">
+        <legend class="sr-only">Choisir un tissu pour le fauteuil</legend>
+        <label class="sw"><input type="radio" name="fabric" value="velours" checked><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-velours)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Velours<span class="sr-only"> vert bouteille</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="lin"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-lin)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Lin<span class="sr-only"> naturel lavé</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="bouclette"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-boucle)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Bouclette<span class="sr-only"> crème</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="jouy"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-jouy)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Jouy<span class="sr-only">, toile de Jouy</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="tennis"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-tennis)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Tennis<span class="sr-only">, rayure marine</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="cotele"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-cotele)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Côtelé<span class="sr-only">, velours moutarde</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="lampas"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-lampas)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Lampas<span class="sr-only"> de soie bleu paon</span></span></label>
+        <label class="sw"><input type="radio" name="fabric" value="chevron"><span class="sw-chip"><svg viewBox="0 0 64 64" aria-hidden="true"><g clip-path="url(#pinked)"><rect width="64" height="64" fill="url(#pt-chevron)"/><rect width="64" height="64" fill="url(#g-chip)"/></g></svg></span><span class="sw-name">Chevron<span class="sr-only"> laine anthracite</span></span></label>
+      </fieldset>
+
+      <div class="est">
+        <fieldset class="seg">
+          <legend>Type de garnissage</legend>
+          <label><input type="radio" name="garn" value="trad" checked><span>Crin &amp; ressorts</span></label>
+          <label><input type="radio" name="garn" value="mousse"><span>Mousse</span></label>
+        </fieldset>
+        <div class="est-out">
+          <p class="est-label">Ce fauteuil, refait à neuf</p>
+          <p class="est-total">à partir de <strong id="est-total">750&nbsp;€</strong></p>
+          <p class="est-detail" id="est-detail">580&nbsp;€ de main-d’œuvre + 2,5&nbsp;m × 68&nbsp;€</p>
+        </div>
+        <a class="btn btn--ghost btn--small" href="#devis" id="est-cta">Devis avec ce tissu</a>
+      </div>
+      <p class="sr-only" id="conf-live" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALON ============ -->
+<div class="galon" aria-label="Nos savoir-faire">
+  <div class="galon-track">
+    <p>Garnissage crin &amp; ressorts <b>✦</b> Mousse haute résilience <b>✦</b> Capitonnage <b>✦</b> Clous jointifs <b>✦</b> Passepoil &amp; galon <b>✦</b> Restauration des bois <b>✦</b> Têtes de lit sur mesure <b>✦</b> Coussins &amp; galettes <b>✦</b></p>
+    <p aria-hidden="true">Garnissage crin &amp; ressorts <b>✦</b> Mousse haute résilience <b>✦</b> Capitonnage <b>✦</b> Clous jointifs <b>✦</b> Passepoil &amp; galon <b>✦</b> Restauration des bois <b>✦</b> Têtes de lit sur mesure <b>✦</b> Coussins &amp; galettes <b>✦</b></p>
+  </div>
+</div>
+
+<!-- ============ AVANT / APRÈS ============ -->
+<section class="sec ba-sec" id="avant-apres" aria-labelledby="ba-title">
+  <div class="wrap ba-grid">
+    <div class="ba-copy" data-reveal>
+      <p class="sec-num">N° 01 — Avant / après</p>
+      <h2 id="ba-title">Né sous <span style="white-space:nowrap">Louis-Philippe</span>, <em>reparti pour cinquante ans.</em></h2>
+      <p class="sec-lead">Il dormait au grenier, sangles rompues et crin à l'air. Faites glisser le curseur pour voir ce qu'en a fait l'atelier.</p>
+      <dl class="fiche">
+        <dt>Siège</dt><dd>Fauteuil Louis-Philippe en acajou, vers 1850</dd>
+        <dt>État</dt><dd>Assise effondrée, sangles rompues, tissu élimé et déchiré, bois terni</dd>
+        <dt>Travaux</dt><dd>Dégarnissage complet, 7 ressorts guindés à la main, crin d'origine lavé et recardé, vernis au tampon, 214 clous dorés</dd>
+        <dt>Tissu</dt><dd>Toile de Jouy «&nbsp;Les Canuts&nbsp;», 3&nbsp;m</dd>
+        <dt>Facture</dt><dd class="total">1&nbsp;120&nbsp;€ <small style="font:400 .8rem var(--f-body);color:rgba(246,239,226,.7)">tissu compris · 38 h d'atelier</small></dd>
+      </dl>
+    </div>
+
+    <div data-reveal style="--d:.1s">
+      <div class="ba" id="ba">
+        <div class="ba-layer ba-before">
+          <svg viewBox="0 0 600 440" role="img" aria-label="Avant : le fauteuil usé, tissu terne et déchiré, assise affaissée, une sangle pend sous l'assise">
+            <defs>
+              <radialGradient id="g-wall-old" cx=".42" cy=".3" r=".9"><stop offset="0" stop-color="#d6cdbf"/><stop offset=".7" stop-color="#b9ae9d"/><stop offset="1" stop-color="#978b7a"/></radialGradient>
+              <linearGradient id="g-floor-old" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9b8d79"/><stop offset="1" stop-color="#7f7262"/></linearGradient>
+            </defs>
+            <rect width="600" height="440" fill="url(#g-wall-old)"/>
+            <path d="M0 0L70 0M0 0L0 60M0 0L60 50M0 0L30 60M0 22C14 22 22 14 22 0M0 40C26 40 40 26 40 0M0 56C36 56 56 36 56 0" stroke="#efe9de" stroke-width=".7" fill="none" opacity=".55"/>
+            <rect y="352" width="600" height="88" fill="url(#g-floor-old)"/>
+            <rect y="346" width="600" height="7" fill="#7c6c58"/>
+            <path d="M75 353V440M175 353V440M275 353V440M375 353V440M475 353V440M575 353V440" stroke="#6e6252" stroke-width="1" opacity=".6"/>
+            <g transform="translate(90 6)">
+              <use href="#shadows"/>
+              <g filter="url(#f-old-wood)"><use href="#w-backlegs"/><use href="#w-frame"/></g>
+              <use href="#fp-back" fill="url(#pt-worn)"/>
+              <use href="#sh-back" style="--sheen:.15"/>
+              <!-- usure du dossier -->
+              <ellipse cx="208" cy="96" rx="46" ry="34" fill="#cdb7a8" opacity=".4" filter="url(#f-blur5)"/>
+              <path d="M236 70c10-4 24 2 26 12 2 12-8 18-18 16-12-2-18-8-16-16 1-6 3-10 8-12Z" fill="#5a3c2c" opacity=".13"/>
+              <path d="M236 70c10-4 24 2 26 12 2 12-8 18-18 16-12-2-18-8-16-16 1-6 3-10 8-12Z" fill="none" stroke="#5a3c2c" stroke-opacity=".32" stroke-width="2" filter="url(#f-soft)"/>
+              <g fill="none" stroke-linecap="round">
+                <path d="M146 214C156 200 168 192 186 188M150 196C158 188 166 184 176 182M274 214C266 202 256 196 244 193M132 150C142 156 150 166 154 178" stroke="#3a2418" stroke-opacity=".3" stroke-width="2.2"/>
+                <path d="M149 216C159 202 171 194 189 190M153 198C161 190 169 186 179 184M277 212C269 200 259 194 247 191" stroke="#e8d6c8" stroke-opacity=".22" stroke-width="1.3"/>
+              </g>
+              <path d="M246 146C252 158 248 166 257 178C262 186 258 193 265 202C256 197 251 189 249 181C245 170 250 160 246 146Z" fill="#efe6d6" stroke="#3a2418" stroke-width="1.2"/>
+              <path d="M250 160c3 4 1 8 4 12M253 182c2 3 5 6 6 10" stroke="#2c2420" stroke-width="1" fill="none"/>
+              <!-- clous : il en manque, ternis -->
+              <g fill="none" stroke-linecap="round" stroke-dasharray="0 5.6 0 5.6 0 5.6 0 22.4 0 5.6 0 16.8">
+                <use href="#np-back" stroke="#3a2c18" stroke-width="5.2"/>
+                <use href="#np-back" stroke="#7d6a45" stroke-width="4.2"/>
+              </g>
+              <g filter="url(#f-old-wood)"><use href="#w-arms"/></g>
+              <use href="#fp-arm" fill="url(#pt-worn)"/>
+              <use href="#sh-arm" style="--sheen:.1"/>
+              <ellipse cx="102" cy="137.5" rx="8" ry="3" fill="url(#pt-jute)" stroke="#3a2418" stroke-width=".8"/>
+              <g transform="translate(420 0) scale(-1 1)"><use href="#fp-arm" fill="url(#pt-worn)"/><use href="#sh-arm" style="--sheen:.1"/><ellipse cx="104" cy="136" rx="12" ry="3" fill="#c9b2a3" opacity=".55"/></g>
+              <g filter="url(#f-old-wood)">
+                <use href="#w-rail"/>
+                <path d="M81 281L108 285C107 311 101 331 99 353C97 375 99 391 101 401L87 403C84 391 81 375 81 353C81 327 78 305 81 281Z" fill="url(#g-wood)" stroke="#250d05" stroke-width=".9"/>
+                <rect x="85" y="400" width="18" height="6" rx="1.5" fill="#6f5c3c"/>
+                <ellipse cx="94" cy="408.5" rx="6.5" ry="3" fill="#2b1d12"/>
+                <path d="M339 281L312 285C313 311 319 331 321 353C323 375 321 391 319 401L333 403C336 391 339 375 339 353C339 327 342 305 339 281Z" fill="url(#g-wood)" stroke="#250d05" stroke-width=".9"/>
+              </g>
+              <!-- rayures du bois -->
+              <path d="M90 300l6 18M95 330l-3 14M330 296l-5 12M326 340l3 10M140 287l18 3M262 288l22-2M110 196l6 10M306 186l-4 9" stroke="#ead8c4" stroke-opacity=".55" stroke-width=".8" fill="none"/>
+              <!-- assise affaissée -->
+              <path d="M136 216C170 212 250 212 284 216C302 224 322 236 338 246C300 266 120 266 82 246C98 236 118 224 136 216Z" fill="url(#pt-worn)"/>
+              <path d="M82 246C120 266 300 266 338 246C343 254 343 267 337 274C300 298 120 298 84 274C77 267 77 254 82 246Z" fill="url(#pt-worn)"/>
+              <path d="M136 216C170 212 250 212 284 216C302 224 322 236 338 246C300 266 120 266 82 246C98 236 118 224 136 216Z" fill="url(#g-seat-top)"/>
+              <path d="M82 246C120 266 300 266 338 246C343 254 343 267 337 274C300 298 120 298 84 274C77 267 77 254 82 246Z" fill="url(#g-seat-front)"/>
+              <path d="M82 246C120 266 300 266 338 246C343 254 343 267 337 274C300 298 120 298 84 274C77 267 77 254 82 246Z" fill="url(#g-ends)"/>
+              <ellipse cx="210" cy="236" rx="84" ry="14" fill="url(#g-crater)"/>
+              <ellipse cx="200" cy="256" rx="110" ry="6" fill="#d2bcae" opacity=".35" filter="url(#f-blur2)"/>
+              <ellipse cx="150" cy="234" rx="20" ry="6" fill="none" stroke="#4a2f22" stroke-opacity=".35" stroke-width="2"/>
+              <!-- déchirure : crin et ouate qui s'échappent -->
+              <path d="M236 270C248 264 268 264 292 268C287 277 271 283 253 282C244 281 238 277 236 270Z" fill="#24170f" stroke="#3a2418" stroke-width="1"/>
+              <g fill="none" stroke="#2f241d" stroke-width="1.1" stroke-linecap="round">
+                <path d="M246 278c-2 6 3 9 0 15s3 8 1 12M258 280c2 5-3 9 1 14M270 279c3 6-2 10 2 16s-1 6 1 9M281 275c3 4 0 8 4 11"/>
+              </g>
+              <path d="M244 271c2-6 9-7 13-3 3-5 11-5 14 0 4-4 12-2 13 3 4 1 4 6 0 8-6 3-12 1-16 3-5 2-12 2-17-1-4-2-8-5-7-10Z" fill="#efe6d4" opacity=".92" filter="url(#f-soft)"/>
+              <g fill="none" stroke="#2f241d" stroke-width=".9" stroke-linecap="round"><path d="M252 272c4-3 8 2 12-1s7 1 10-1M258 276c3-2 6 1 9-1"/></g>
+              <!-- sangle rompue qui pend -->
+              <path d="M196 296C199 312 194 326 200 344L211 345C206 327 211 312 208 296Z" fill="url(#pt-jute)" stroke="#5a4426" stroke-width=".8"/>
+              <path d="M200 344l-2 6M203 345l0 7M206 345l1 6M209 345l3 5" stroke="#7a6038" stroke-width=".8"/>
+              <g fill="none" stroke-linecap="round" stroke-dasharray="0 11 0 27 0 17 0 41">
+                <use href="#np-rail" stroke="#3a2c18" stroke-width="5.2"/>
+                <use href="#np-rail" stroke="#7d6a45" stroke-width="4.2"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="ba-layer ba-after">
+          <svg viewBox="0 0 600 440" role="img" aria-label="Après : le même fauteuil refait, garni de crin, recouvert de toile de Jouy et cloué de clous dorés">
+            <defs>
+              <radialGradient id="g-wall-new" cx=".46" cy=".3" r=".85"><stop offset="0" stop-color="#f6eddc"/><stop offset=".65" stop-color="#e4d4b8"/><stop offset="1" stop-color="#cdb791"/></radialGradient>
+              <linearGradient id="g-floor-new" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#bf9b68"/><stop offset="1" stop-color="#a2804f"/></linearGradient>
+            </defs>
+            <rect width="600" height="440" fill="url(#g-wall-new)"/>
+            <path d="M0 0H600" stroke="none"/>
+            <rect y="352" width="600" height="88" fill="url(#g-floor-new)"/>
+            <rect y="346" width="600" height="7" fill="#8a6844"/>
+            <path d="M75 353V440M175 353V440M275 353V440M375 353V440M475 353V440M575 353V440" stroke="#6f4f2c" stroke-width="1" opacity=".35"/>
+            <g transform="translate(90 6)" style="--sheen:.35">
+              <use href="#shadows"/>
+              <use href="#w-backlegs"/><use href="#w-frame"/>
+              <use href="#fp-back" fill="url(#pt-jouy)"/><use href="#sh-back"/><use href="#nails"/>
+              <use href="#w-arms"/>
+              <use href="#fp-arm" fill="url(#pt-jouy)"/><use href="#sh-arm"/><use href="#nails-arm"/>
+              <g transform="translate(420 0) scale(-1 1)"><use href="#fp-arm" fill="url(#pt-jouy)"/><use href="#sh-arm"/><use href="#nails-arm"/></g>
+              <use href="#fp-seat" fill="url(#pt-jouy)"/><use href="#sh-seat"/>
+              <use href="#w-rail"/><use href="#nails-rail"/><use href="#w-legs"/>
+            </g>
+          </svg>
+        </div>
+        <input class="ba-range" id="ba-range" type="range" min="0" max="100" value="50" step="1" aria-label="Comparer avant et après : déplacer le curseur">
+        <div class="ba-handle" aria-hidden="true"><span class="ba-knob"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 9l-6 6 6 6M19 9l6 6-6 6"/></svg></span></div>
+        <span class="ba-label ba-label--before" aria-hidden="true">Avant</span>
+        <span class="ba-label ba-label--after" aria-hidden="true">Après</span>
+      </div>
+      <p class="ba-help"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 12h8M5 9l-3 3 3 3M19 9l3 3-3 3"/></svg> Glissez le curseur, ou utilisez les flèches du clavier.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LE MÉTIER ============ -->
+<section class="sec" id="metier" aria-labelledby="metier-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-num">N° 02 — Le métier</p>
+      <h2 id="metier-title">Tout ce qui se garnit, <em>se tend et se coud.</em></h2>
+      <p class="sec-lead">Du tabouret de piano au canapé trois places, on travaille chaque siège selon son époque et l'usage que vous en avez. Les prix ci-dessous sont des points de départ honnêtes&nbsp;; le devis, lui, est ferme.</p>
+    </header>
+    <div class="cards">
+      <article class="card" data-reveal>
+        <svg class="card-strip" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#pt-velours)"/><rect width="400" height="58" fill="url(#g-chip)"/></svg>
+        <div class="card-body">
+          <h3>Réfection traditionnelle</h3>
+          <p>Sangles de jute, ressorts guindés à la ficelle, crin végétal et crin animal. La méthode d'origine&nbsp;: elle tient cinquante ans et se répare.</p>
+          <p class="price"><small>Fauteuil, à partir de</small> <strong>580&nbsp;€</strong> <span>hors tissu</span></p>
+        </div>
+      </article>
+      <article class="card" data-reveal style="--d:.08s">
+        <svg class="card-strip" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#pt-lin)"/><rect width="400" height="58" fill="url(#g-chip)"/></svg>
+        <div class="card-body">
+          <h3>Réfection en mousse</h3>
+          <p>Mousse haute résilience découpée à la cote, ouate et tissu. Le bon choix pour les chaises de salle à manger et les sièges du quotidien.</p>
+          <p class="price"><small>Chaise, à partir de</small> <strong>140&nbsp;€</strong> <span>hors tissu</span></p>
+        </div>
+      </article>
+      <article class="card" data-reveal style="--d:.16s">
+        <svg class="card-strip" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#pt-lampas)"/><rect width="400" height="58" fill="url(#g-chip)"/></svg>
+        <div class="card-body">
+          <h3>Sièges anciens</h3>
+          <p>Recollage des assemblages, reprise des bois, teinte et vernis au tampon. On respecte l'époque, du cabriolet Louis&nbsp;XV au fauteuil club.</p>
+          <p class="price"><small>Remise en état du bâti, dès</small> <strong>120&nbsp;€</strong></p>
+        </div>
+      </article>
+      <article class="card" data-reveal>
+        <svg class="card-strip" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#pt-chevron)"/><rect width="400" height="58" fill="url(#g-chip)"/></svg>
+        <div class="card-body">
+          <h3>Canapés</h3>
+          <p>Regarnissage complet ou simple recouverture, coussins d'assise refaits, passepoils et finitions cousues main.</p>
+          <p class="price"><small>3 places, à partir de</small> <strong>1&nbsp;250&nbsp;€</strong> <span>hors tissu</span></p>
+        </div>
+      </article>
+      <article class="card" data-reveal style="--d:.08s">
+        <svg class="card-strip" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#pt-boucle)"/><rect width="400" height="58" fill="url(#g-chip)"/></svg>
+        <div class="card-body">
+          <h3>Têtes de lit sur mesure</h3>
+          <p>Droites, cintrées ou capitonnées, sur un bâti fabriqué à l'atelier à la largeur exacte de votre lit. Fixation murale fournie.</p>
+          <p class="price"><small>160 cm, à partir de</small> <strong>390&nbsp;€</strong> <span>hors tissu</span></p>
+        </div>
+      </article>
+      <article class="card" data-reveal style="--d:.16s">
+        <svg class="card-strip" viewBox="0 0 400 58" preserveAspectRatio="none" aria-hidden="true"><rect width="400" height="58" fill="url(#pt-tennis)"/><rect width="400" height="58" fill="url(#g-chip)"/></svg>
+        <div class="card-body">
+          <h3>Coussins &amp; galettes</h3>
+          <p>Coussins de banquette, galettes de chaise, coussins déco avec passepoil ou volant. Housses déhoussables sur demande.</p>
+          <p class="price"><small>Coussin 45 × 45, dès</small> <strong>48&nbsp;€</strong> <span>hors tissu</span></p>
+        </div>
+      </article>
+    </div>
+    <p class="note" data-reveal>Prix TTC indicatifs, constatés sur des sièges courants. Enlèvement et livraison dans la Métropole de Lyon&nbsp;: 40&nbsp;€ aller-retour, offerts dès 900&nbsp;€ de travaux.</p>
+  </div>
+</section>
+
+<!-- ============ SOUS LE TISSU ============ -->
+<section class="sec xs-sec pinked" aria-labelledby="xs-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-num">N° 03 — Sous le tissu</p>
+      <h2 id="xs-title">Huit couches, <em>posées une à une.</em></h2>
+      <p class="sec-lead">Un garnissage traditionnel, c'est une architecture. Voici l'assise d'un fauteuil vue en éclaté, dans l'ordre où nous la montons. Survolez ou touchez une couche de la légende pour la repérer sur le dessin.</p>
+    </header>
+    <div class="xs-grid">
+      <figure class="xs-fig" id="xs-fig" data-reveal-xs>
+        <svg viewBox="0 0 640 470" role="img" aria-label="Vue éclatée d'une assise garnie en traditionnel, de bas en haut : sangles, ressorts, toile forte, crin végétal et bourrelets, crin animal, toile blanche, ouate, tissu">
+          <!-- 1 Sangles -->
+          <g class="xs-layer" data-l="1" style="--i:0"><g transform="translate(0 24)">
+            <path d="M80 424L154 390L534 390L460 424Z" fill="#000" opacity=".06"/>
+            <g fill="url(#pt-jute)" stroke="#6b5430" stroke-width=".8">
+              <path d="M95 416L169 382L196 382L122 416Z"/><path d="M198 416L272 382L299 382L225 416Z"/><path d="M301 416L375 382L402 382L328 416Z"/><path d="M404 416L478 382L505 382L431 416Z"/>
+              <path d="M93 410L473 410L481 406L101 406Z"/><path d="M114 400L494 400L502 396L122 396Z"/><path d="M135 390L515 390L523 386L143 386Z"/>
+            </g>
+            <g fill="#8a6c3d"><rect x="95" y="416" width="27" height="5"/><rect x="198" y="416" width="27" height="5"/><rect x="301" y="416" width="27" height="5"/><rect x="404" y="416" width="27" height="5"/></g>
+          </g></g>
+          <!-- 2 Ressorts -->
+          <g class="xs-layer" data-l="2" style="--i:1" fill="none" stroke-width="1.6">
+            <g stroke="#8d9296" opacity=".7"><use href="#spring" x="186" y="335"/><use href="#spring" x="262" y="335"/><use href="#spring" x="338" y="335"/><use href="#spring" x="414" y="335"/><use href="#spring" x="490" y="335"/></g>
+            <g stroke="#5b6166"><use href="#spring" x="149" y="352"/><use href="#spring" x="225" y="352"/><use href="#spring" x="301" y="352"/><use href="#spring" x="377" y="352"/><use href="#spring" x="453" y="352"/></g>
+            <path d="M127 353L171 353L203 353L247 353L279 353L323 353L355 353L399 353L431 353L475 353M171 353L208 336M247 353L284 336M323 353L360 336M399 353L436 336" stroke="#c7a873" stroke-width="1.2"/>
+          </g>
+          <!-- 3 Toile forte -->
+          <g class="xs-layer" data-l="3" style="--i:2">
+            <path d="M80 322L154 288L534 288L460 322Z" fill="url(#pt-jute)"/>
+            <rect x="80" y="322" width="380" height="5" fill="#8f7240"/>
+            <path d="M460 322L534 288L534 293L460 327Z" fill="#6f5730"/>
+          </g>
+          <!-- 4 Crin végétal + bourrelet -->
+          <g class="xs-layer" data-l="4" style="--i:3">
+            <path d="M80 268L154 234L534 234L460 268Z" fill="url(#pt-crin-veg)"/>
+            <path d="M80 268L154 234L534 234L460 268Z" fill="#fff" opacity=".08"/>
+            <rect x="80" y="268" width="380" height="24" fill="url(#pt-crin-veg)"/>
+            <rect x="80" y="268" width="380" height="24" fill="#000" opacity=".18"/>
+            <path d="M460 268L534 234L534 258L460 292Z" fill="url(#pt-crin-veg)"/>
+            <path d="M460 268L534 234L534 258L460 292Z" fill="#000" opacity=".35"/>
+            <rect x="72" y="262" width="396" height="32" rx="16" fill="url(#pt-jute)" stroke="#6b5430" stroke-width="1"/>
+            <rect x="72" y="262" width="396" height="32" rx="16" fill="url(#g-seat-front)"/>
+            <path d="M88 278H452" stroke="#5a4426" stroke-width="1.2" stroke-dasharray="4 6"/>
+          </g>
+          <!-- 5 Crin animal -->
+          <g class="xs-layer" data-l="5" style="--i:4">
+            <path d="M80 206L154 172L534 172L460 206Z" fill="url(#pt-crin)"/>
+            <path d="M80 206L154 172L534 172L460 206Z" fill="#fff" opacity=".07"/>
+            <rect x="80" y="206" width="380" height="22" fill="url(#pt-crin)"/>
+            <path d="M460 206L534 172L534 194L460 228Z" fill="url(#pt-crin)"/>
+            <path d="M460 206L534 172L534 194L460 228Z" fill="#000" opacity=".35"/>
+          </g>
+          <!-- 6 Toile blanche -->
+          <g class="xs-layer" data-l="6" style="--i:5">
+            <path d="M80 160L154 126L534 126L460 160Z" fill="#efe9dc"/>
+            <rect x="80" y="160" width="380" height="4" fill="#cfc6b3"/>
+            <path d="M460 160L534 126L534 130L460 164Z" fill="#b9af9a"/>
+          </g>
+          <!-- 7 Ouate -->
+          <g class="xs-layer" data-l="7" style="--i:6" filter="url(#f-soft)">
+            <path d="M80 112L154 78L534 78L460 112Z" fill="#fbf8f1"/>
+            <rect x="80" y="112" width="380" height="13" rx="5" fill="#ece6da"/>
+            <path d="M460 112L534 78L534 91L460 125Z" fill="#d9d1c1"/>
+          </g>
+          <!-- 8 Tissu -->
+          <g class="xs-layer" data-l="8" style="--i:7">
+            <path d="M80 62L154 28L534 28L460 62Z" fill="url(#pt-velours)"/>
+            <path d="M80 62L154 28L534 28L460 62Z" fill="url(#g-sheen)" opacity=".5"/>
+            <path d="M80 62H460V70C380 76 160 76 80 70Z" fill="url(#pt-velours)"/>
+            <path d="M80 62H460V70C380 76 160 76 80 70Z" fill="#000" opacity=".3"/>
+            <path d="M460 62L534 28L534 36L460 70Z" fill="#0c2016"/>
+          </g>
+          <!-- repères -->
+          <g font-family="DM Mono, monospace" font-size="15" font-weight="500" text-anchor="middle">
+            <g stroke="#2b1f19" stroke-width="1" stroke-dasharray="2 3"><path d="M538 427H578M540 375H578M538 304H578M538 262H578M538 196H578M538 140H578M538 96H578M538 46H578"/></g>
+            <g fill="#2b1f19"><circle cx="594" cy="427" r="16"/><circle cx="594" cy="375" r="16"/><circle cx="594" cy="304" r="16"/><circle cx="594" cy="262" r="16"/><circle cx="594" cy="196" r="16"/><circle cx="594" cy="140" r="16"/><circle cx="594" cy="96" r="16"/><circle cx="594" cy="46" r="16"/></g>
+            <g fill="#f6efe2"><text x="594" y="432">1</text><text x="594" y="380">2</text><text x="594" y="309">3</text><text x="594" y="267">4</text><text x="594" y="201">5</text><text x="594" y="145">6</text><text x="594" y="101">7</text><text x="594" y="51">8</text></g>
+          </g>
+        </svg>
+      </figure>
+      <ol class="xs-list" id="xs-list" data-reveal>
+        <li data-l="1" tabindex="0"><b>Sangles de jute</b><span>Tendues à l'étire-sangle et clouées sur le bâti&nbsp;: elles portent tout le reste.</span></li>
+        <li data-l="2" tabindex="0"><b>Ressorts biconiques</b><span>Cousus aux sangles puis guindés à la ficelle, huit nœuds par ressort.</span></li>
+        <li data-l="3" tabindex="0"><b>Toile forte</b><span>Elle coiffe les ressorts et leur est cousue un à un.</span></li>
+        <li data-l="4" tabindex="0"><b>Crin végétal &amp; bourrelets</b><span>Fibre de palmier piquée en bourrelets qui dessinent l'arête du siège.</span></li>
+        <li data-l="5" tabindex="0"><b>Crin animal</b><span>Crin de cheval cardé à la main&nbsp;: souple, aéré, il ne s'écrase pas.</span></li>
+        <li data-l="6" tabindex="0"><b>Toile blanche</b><span>Elle fixe la forme définitive de l'assise.</span></li>
+        <li data-l="7" tabindex="0"><b>Ouate de coton</b><span>Elle adoucit le toucher et empêche le crin de traverser.</span></li>
+        <li data-l="8" tabindex="0"><b>Tissu</b><span>Tendu au droit-fil, fini aux clous dorés, au galon ou au passepoil.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ÉTAPES ============ -->
+<section class="sec" aria-labelledby="steps-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-num">N° 04 — Comment ça se passe</p>
+      <h2 id="steps-title">De votre salon à l'atelier, <em>et retour.</em></h2>
+    </header>
+    <ol class="steps">
+      <li class="step" data-reveal><span class="step-num" aria-hidden="true">i</span><h3>On regarde ensemble</h3><p>Envoyez trois photos ou passez à l'atelier avec votre chaise sous le bras. On évalue le bâti, la garniture et le tissu.</p></li>
+      <li class="step" data-reveal style="--d:.08s"><span class="step-num" aria-hidden="true">ii</span><h3>Devis sous 72&nbsp;h</h3><p>Poste par poste, avec le métrage exact de tissu. Gratuit, détaillé, et sans engagement.</p></li>
+      <li class="step" data-reveal style="--d:.16s"><span class="step-num" aria-hidden="true">iii</span><h3>Trois à six semaines</h3><p>Selon la saison et le délai du tissu. On vous envoie des photos des étapes, crin compris.</p></li>
+      <li class="step" data-reveal style="--d:.24s"><span class="step-num" aria-hidden="true">iv</span><h3>Livraison</h3><p>On rapporte votre siège chez vous dans la Métropole de Lyon, ou vous le récupérez à l'atelier.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ L'ATELIER ============ -->
+<section class="sec atelier-sec pinked" id="atelier" aria-labelledby="atelier-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-num">N° 05 — L'atelier</p>
+      <h2 id="atelier-title">Deux paires de mains, <em>un seul établi.</em></h2>
+      <p class="sec-lead">Un ancien atelier de canut, quatre mètres sous plafond&nbsp;: la hauteur qu'il fallait aux métiers Jacquard. Aujourd'hui, on y entend surtout le marteau.</p>
+    </header>
+    <div class="duo">
+      <article class="person" data-reveal>
+        <div class="medal" aria-hidden="true">
+          <svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="33" fill="none" stroke="#dcb86f" stroke-width=".8" stroke-dasharray="1.5 2.5" opacity=".8"/><text x="45" y="58" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="44" fill="#f6efe2" dy="2">M</text></svg>
+        </div>
+        <div>
+          <h3>Margaux Lefebvre</h3>
+          <p class="role">Tapissière en siège · garniture traditionnelle</p>
+          <p>CAP et brevet des métiers d'art, douze ans chez un tapissier du 6<sup>e</sup> avant d'ouvrir l'atelier. C'est elle qui guinde les ressorts et monte les bourrelets.</p>
+          <p class="quirk"><b>Signe particulier</b> Reconnaît un crin de cheval d'un crin de bœuf au toucher, les yeux fermés.</p>
+        </div>
+      </article>
+      <article class="person" data-reveal style="--d:.1s">
+        <div class="medal" aria-hidden="true">
+          <svg viewBox="0 0 90 90"><circle cx="45" cy="45" r="33" fill="none" stroke="#dcb86f" stroke-width=".8" stroke-dasharray="1.5 2.5" opacity=".8"/><text x="45" y="58" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="44" fill="#f6efe2" dy="2">H</text></svg>
+        </div>
+        <div>
+          <h3>Hugo Peyrache</h3>
+          <p class="role">Ébéniste de formation · couture &amp; bois</p>
+          <p>Compagnon du Devoir passé par la restauration de meubles anciens. Il reprend les bâtis, vernit au tampon et coud coussins, passepoils et têtes de lit.</p>
+          <p class="quirk"><b>Signe particulier</b> Prétend dater un fauteuil à l'odeur de sa colle. Il a souvent raison.</p>
+        </div>
+      </article>
+    </div>
+    <div class="signature" data-reveal>
+      <p><strong>Chaque siège repart signé.</strong> Sous l'assise, on coud notre étiquette&nbsp;: la date, le nom du tapissier, les matériaux employés. Le prochain artisan qui l'ouvrira, dans quarante ans, saura exactement à quoi s'attendre.</p>
+      <div class="woven" aria-hidden="true">Atelier Velours &amp; Crin<em>réfection n° 412</em>Crin animal · M.L. · 2026</div>
+    </div>
+    <div class="quotes">
+      <figure class="quote" data-reveal>
+        <blockquote><p>Le fauteuil de ma grand-mère était bon pour la déchetterie. Il est revenu plus beau qu'à l'origine, et Margaux m'a montré chaque couche pendant le chantier.</p></blockquote>
+        <figcaption>Hélène D. · Caluire-et-Cuire</figcaption>
+      </figure>
+      <figure class="quote" data-reveal style="--d:.08s">
+        <blockquote><p>Devis clair, délai tenu à la semaine près. Notre canapé a gagné dix ans, et on a enfin osé le velours moutarde.</p></blockquote>
+        <figcaption>Karim B. · Lyon 7<sup>e</sup></figcaption>
+      </figure>
+      <figure class="quote" data-reveal style="--d:.16s">
+        <blockquote><p>Ils m'ont déconseillé le tissu que j'avais choisi, trop fragile avec un chat à la maison. Ils avaient raison, et le chevron a tenu.</p></blockquote>
+        <figcaption>Sophie M. · Villeurbanne</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEVIS ============ -->
+<section class="sec" id="devis" aria-labelledby="devis-title">
+  <div class="wrap devis-grid">
+    <div class="devis-copy" data-reveal>
+      <p class="sec-num">N° 06 — Votre devis</p>
+      <h2 id="devis-title">Montrez-nous <em>votre siège.</em></h2>
+      <p class="sec-lead">Trois photos suffisent pour un premier chiffrage. Réponse sous 72&nbsp;h ouvrées, devis gratuit et détaillé.</p>
+      <ul class="tips">
+        <li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="10" width="32" height="22" rx="4"/><circle cx="20" cy="21" r="6"/><path d="M14 10l2-4h8l2 4"/></svg>De face, de profil, et le dessous de l'assise si vous pouvez le retourner.</li>
+        <li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 30L30 5l5 5L10 35z"/><path d="M11 24l3 3M15 20l3 3M19 16l3 3M23 12l3 3"/></svg>Les dimensions approximatives (largeur, hauteur, profondeur).</li>
+        <li><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 8h24v24H8z"/><path d="M8 16h24M8 24h24M16 8v24M24 8v24"/></svg>Une idée de tissu&nbsp;? Dites-le, sinon on vous montre nos 600 références.</li>
+      </ul>
+      <p class="privacy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Ce formulaire n'envoie rien. Il prépare un <span style="white-space:nowrap">e-mail</span> dans votre messagerie&nbsp;; vos photos restent sur votre appareil, vous les joignez vous-même.</span></p>
+    </div>
+
+    <form class="form" id="devis-form" novalidate data-reveal style="--d:.1s">
+      <fieldset class="fgroup">
+        <legend>Quel siège&nbsp;? <span class="req" aria-hidden="true">*</span></legend>
+        <div class="types">
+          <label class="opt"><input type="radio" name="siege" value="Chaise" required><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M16 2v26M28 2v26M16 4h12M16 17h12"/><path d="M13 17h18v3H13z"/></svg>Chaise</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Fauteuil"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M14 18V7c0-4 16-4 16 0v11"/><path d="M9 13h5v6H9zM30 13h5v6h-5z"/><path d="M11 19h22v4H11zM13 23l-1 5M31 23l1 5"/></svg>Fauteuil</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Bergère / crapaud"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 20c-3-12 5-18 14-18s17 6 14 18"/><path d="M10 18h24v6H10zM13 24v4M31 24v4"/></svg>Bergère / crapaud</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Canapé"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M7 17V9c0-3 30-3 30 0v8"/><path d="M3 13h4v9H3zM37 13h4v9h-4z"/><path d="M7 17h30v5H7zM22 17v5M6 22v5M38 22v5"/></svg>Canapé</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Tête de lit"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 28V8c0-5 32-5 32 0v20"/><circle cx="15" cy="12" r=".8" fill="currentColor"/><circle cx="22" cy="12" r=".8" fill="currentColor"/><circle cx="29" cy="12" r=".8" fill="currentColor"/><circle cx="18.5" cy="18" r=".8" fill="currentColor"/><circle cx="25.5" cy="18" r=".8" fill="currentColor"/></svg>Tête de lit</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Coussins"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 6c6 2 14 2 20 0-2 6-2 12 0 18-6-2-14-2-20 0 2-6 2-12 0-18z"/><path d="M26 10c4 1 8 1 11 0-1 4-1 8 0 12-3-1-7-1-11 0"/></svg>Coussins</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Banquette"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 15h36v6H4zM7 21v7M37 21v7"/><path d="M6 15c0-3 32-3 32 0"/></svg>Banquette</span></label>
+          <label class="opt"><input type="radio" name="siege" value="Autre"><span class="opt-box"><svg viewBox="0 0 44 30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="15" r="1.8" fill="currentColor"/><circle cx="22" cy="15" r="1.8" fill="currentColor"/><circle cx="31" cy="15" r="1.8" fill="currentColor"/></svg>Autre</span></label>
+        </div>
+        <p class="err" id="err-siege" hidden>Choisissez le type de siège.</p>
+      </fieldset>
+
+      <fieldset class="fgroup">
+        <legend>Garnissage souhaité</legend>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="garnissage" value="Traditionnel (crin et ressorts)"><span>Traditionnel, crin &amp; ressorts</span></label>
+          <label class="pill"><input type="radio" name="garnissage" value="Mousse"><span>Mousse</span></label>
+          <label class="pill"><input type="radio" name="garnissage" value="À conseiller" checked><span>Je ne sais pas, conseillez-moi</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="fgroup">
+        <legend>Le tissu</legend>
+        <div class="pills">
+          <label class="pill"><input type="radio" name="tissu" value="nuancier" id="tissu-nuancier"><span><i class="pill-swatch" id="pill-swatch" aria-hidden="true" style="background:#1f4835"></i><span class="pill-txt"><span id="pill-fabric">Velours vert bouteille</span>, vu sur le nuancier</span></span></label>
+          <label class="pill"><input type="radio" name="tissu" value="À choisir à l'atelier" checked><span>À choisir à l'atelier</span></label>
+          <label class="pill"><input type="radio" name="tissu" value="Je fournis mon tissu"><span>Je fournis mon tissu</span></label>
+        </div>
+      </fieldset>
+
+      <div class="fgroup">
+        <span class="flabel" id="photos-label">Vos photos <small>(jusqu'à 8, facultatif)</small></span>
+        <label class="drop" id="drop" for="photos">
+          <input type="file" id="photos" accept="image/*" multiple aria-describedby="photos-help">
+          <svg viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="9" width="32" height="26" rx="4"/><path d="M5 28l9-8 7 6 5-4 11 9"/><circle cx="28" cy="17" r="3"/><path d="M33 3v10M28 8h10"/></svg>
+          <b>Ajouter des photos</b>
+          <small id="photos-help">Touchez pour choisir, ou glissez vos images ici. Aperçu seulement&nbsp;: rien n'est envoyé.</small>
+        </label>
+        <ul class="thumbs" id="thumbs" aria-label="Photos ajoutées"></ul>
+        <p class="photo-count" id="photo-count" aria-live="polite"></p>
+      </div>
+
+      <div class="fgroup">
+        <label class="flabel" for="projet">Votre projet <span class="req" aria-hidden="true">*</span> <small>(état actuel, envies, délai)</small></label>
+        <textarea class="input" id="projet" name="projet" required minlength="10" aria-describedby="err-projet" placeholder="Ex. : fauteuil de famille, l'assise s'est affaissée et le tissu est déchiré sur l'accoudoir. J'aimerais un velours, idéalement avant Noël."></textarea>
+        <p class="err" id="err-projet" hidden>Décrivez votre projet en quelques mots.</p>
+      </div>
+
+      <div class="frow">
+        <div class="field">
+          <label for="nom">Nom <span class="req" aria-hidden="true">*</span></label>
+          <input class="input" id="nom" name="nom" autocomplete="name" required aria-describedby="err-nom">
+          <p class="err" id="err-nom" hidden>Indiquez votre nom.</p>
+        </div>
+        <div class="field">
+          <label for="ville">Commune</label>
+          <input class="input" id="ville" name="ville" autocomplete="address-level2" placeholder="Lyon 4e, Caluire…">
+        </div>
+        <div class="field">
+          <label for="tel">Téléphone</label>
+          <input class="input" id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel">
+        </div>
+      </div>
+
+      <div class="form-foot">
+        <button class="btn" type="submit">Préparer mon e-mail
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></button>
+        <p>Votre messagerie s'ouvre avec la demande prête à envoyer à <b>contact@velours-et-crin.fr</b>.</p>
+      </div>
+      <p class="status" id="form-status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ INFOS ============ -->
+<section class="sec xs-sec pinked" id="infos" aria-labelledby="infos-title">
+  <div class="wrap infos-grid">
+    <div data-reveal>
+      <p class="sec-num">N° 07 — Infos pratiques</p>
+      <h2 id="infos-title" style="font-size:clamp(2.1rem,1.3rem + 2.8vw,3.9rem)">Venez <em>toucher les tissus.</em></h2>
+      <p class="sec-lead">Six cents références en liasses, du lin brut au lampas tissé à Lyon. Le samedi matin, on prend le temps&nbsp;: venez avec une photo de votre salon.</p>
+      <div class="coords">
+        <div><h3>Adresse</h3><p>18 rue du Bistanclaque<br>69004 Lyon<br><small style="color:var(--ink-soft)">À 5 min du métro Croix-Rousse</small></p></div>
+        <div><h3>Contact</h3><p><a href="tel:+33199004712">01 99 00 47 12</a><br><a href="mailto:contact@velours-et-crin.fr">contact@velours-et-crin.fr</a></p></div>
+        <div style="grid-column:1/-1"><h3>Horaires</h3>
+          <dl class="hours"><dt>Mardi – vendredi</dt><dd>9 h – 12 h 30 · 14 h – 18 h 30</dd><dt>Samedi</dt><dd>9 h – 12 h 30, de préférence sur rendez-vous</dd><dt>Dimanche, lundi</dt><dd>Fermé (on garnit quand même)</dd></dl>
+        </div>
+      </div>
+      <a class="btn" href="#devis">Demander un devis</a>
+    </div>
+    <figure class="map" data-reveal style="--d:.1s">
+      <svg viewBox="0 0 520 420" role="img" aria-label="Plan schématique : l'atelier se trouve sur le plateau de la Croix-Rousse, entre la Saône et le Rhône">
+        <rect width="520" height="420" fill="#ece2cf"/>
+        <g stroke="#d7c9b0" stroke-width="1.2" fill="none">
+          <path d="M150 0L160 420M230 0L238 420M310 0L300 420M380 0L360 420M0 70H520M0 130H520M0 190L520 175M0 250L520 245M0 320L520 330"/>
+        </g>
+        <path d="M120 150C180 120 330 120 400 160L390 230C320 205 190 205 135 230Z" fill="#e2d4b9" opacity=".8"/>
+        <g stroke="#cdb994" stroke-width="1" fill="none"><path d="M140 236l-8 14M158 232l-8 14M176 229l-8 14M194 227l-8 14M212 226l-8 14M230 226l-8 14M248 226l-8 14M266 226l-8 14M284 227l-8 14M302 228l-8 14M320 230l-8 14M338 232l-8 14M356 235l-8 14M374 239l-8 14"/></g>
+        <path d="M68 0C90 60 40 110 70 170C100 230 60 300 110 360C130 385 150 400 170 420" fill="none" stroke="#9fb7b3" stroke-width="26" stroke-linecap="round"/>
+        <path d="M470 0C440 70 470 130 430 200C400 255 380 320 330 420" fill="none" stroke="#9fb7b3" stroke-width="34" stroke-linecap="round"/>
+        <g font-family="Fraunces, Georgia, serif" font-style="italic" fill="#4f6e69" font-size="17">
+          <text x="40" y="250" transform="rotate(-80 40 250)">la Saône</text>
+          <text x="432" y="330" transform="rotate(-62 432 330)">le Rhône</text>
+        </g>
+        <g font-family="DM Mono, monospace" font-size="11" letter-spacing="2" fill="#5a4a3f">
+          <text x="262" y="112" text-anchor="middle">PLATEAU DE LA CROIX-ROUSSE</text>
+          <text x="262" y="276" text-anchor="middle">LES PENTES</text>
+          <text x="262" y="380" text-anchor="middle">PRESQU'ÎLE</text>
+        </g>
+        <circle cx="300" cy="62" r="7" fill="#1d4532"/><text x="314" y="66" font-family="DM Mono, monospace" font-size="10" fill="#1d4532">M</text>
+        <g transform="translate(258 168)">
+          <ellipse cx="0" cy="22" rx="12" ry="4" fill="#2b1f19" opacity=".25"/>
+          <path d="M0 22C-4 12-16 4-16-8A16 16 0 0 1 16-8C16 4 4 12 0 22Z" fill="#8f2d24"/>
+          <circle cy="-8" r="6" fill="#f6efe2"/>
+        </g>
+        <g transform="translate(282 150)">
+          <rect width="150" height="44" rx="10" fill="#fbf7ef" stroke="#2b1f19" stroke-opacity=".2"/>
+          <text x="14" y="20" font-family="Fraunces, Georgia, serif" font-size="15" fill="#2b1f19">Velours &amp; Crin</text>
+          <text x="14" y="35" font-family="DM Mono, monospace" font-size="9.5" fill="#5a4a3f">18 RUE DU BISTANCLAQUE</text>
+        </g>
+      </svg>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <svg class="foot-stamp" viewBox="0 0 140 140" aria-hidden="true">
+        <defs><path id="ring" d="M70 70m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs>
+        <circle cx="70" cy="70" r="66" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="70" cy="70" r="40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 3"/>
+        <text font-family="DM Mono, monospace" font-size="9" letter-spacing="1.75" fill="currentColor"><textPath href="#ring">ATELIER VELOURS &amp; CRIN · TAPISSIERS · LYON · </textPath></text>
+        <text x="70" y="78" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="26" fill="currentColor">V&amp;C</text>
+      </svg>
+      <div>
+        <h2>Votre fauteuil mérite <em>une deuxième vie.</em></h2>
+        <p>Atelier Velours &amp; Crin · 18 rue du Bistanclaque, 69004 Lyon · 01 99 00 47 12</p>
+      </div>
+      <nav class="foot-links" aria-label="Liens de pied de page">
+        <a href="#nuancier">Le nuancier</a>
+        <a href="#avant-apres">Avant / après</a>
+        <a href="#devis">Demander un devis</a>
+        <a href="mailto:contact@velours-et-crin.fr">contact@velours-et-crin.fr</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <p>Commerce fictif · site d'exemple conçu par <a href="../../index.html">DBWeb</a></p>
+      <p>Toutes les illustrations sont dessinées en SVG, sans photo.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  'use strict';
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var euro = function(n){ return new Intl.NumberFormat('fr-FR').format(n) + ' €'; };
+  var num = function(n){ return new Intl.NumberFormat('fr-FR').format(n); };
+
+  /* ---------- Menu mobile ---------- */
+  var toggle = document.querySelector('.nav-toggle'), nav = document.getElementById('nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function(){
+      var open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      nav.classList.toggle('open', !open);
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') { toggle.setAttribute('aria-expanded','false'); nav.classList.remove('open'); }
+    });
+  }
+
+  /* ---------- Apparitions ---------- */
+  var revealables = document.querySelectorAll('[data-reveal], [data-reveal-xs]');
+  if ('IntersectionObserver' in window && !reduced) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: .12 });
+    revealables.forEach(function(el){ io.observe(el); });
+  } else {
+    revealables.forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  /* ---------- Nuancier ---------- */
+  var FABRICS = {
+    velours:   { name:'Velours vert bouteille', ref:'VC-01', compo:'Velours ras 100 % coton · 140 cm · 40 000 tours', price:68, m:2.5, sheen:.95, color:'#1f4835' },
+    lin:       { name:'Lin naturel lavé', ref:'VC-02', compo:'100 % lin tissé dans les Vosges · 140 cm', price:42, m:2.5, sheen:.22, color:'#cdbf9f' },
+    bouclette: { name:'Bouclette crème', ref:'VC-03', compo:'82 % laine, 18 % polyamide · 140 cm', price:79, m:2.5, sheen:.3, color:'#ece3d0' },
+    jouy:      { name:'Toile de Jouy « Les Canuts »', ref:'VC-04', compo:'Coton imprimé · raccord de 64 cm', price:54, m:3, sheen:.3, color:'#f3ebd9' },
+    tennis:    { name:'Rayure tennis marine', ref:'VC-05', compo:'Laine et viscose · 140 cm', price:48, m:2.8, sheen:.45, color:'#1d2a45' },
+    cotele:    { name:'Velours côtelé moutarde', ref:'VC-06', compo:'Grosses côtes 100 % coton · 140 cm', price:58, m:2.5, sheen:.6, color:'#c99434' },
+    lampas:    { name:'Lampas de soie bleu paon', ref:'VC-07', compo:'Soie et coton, tissé à Lyon · 130 cm', price:186, m:3, sheen:1, color:'#1b4c56' },
+    chevron:   { name:'Chevron laine anthracite', ref:'VC-08', compo:'90 % laine, 10 % lin · 140 cm', price:64, m:2.5, sheen:.18, color:'#3e3e41' }
+  };
+  var PAT = { velours:'pt-velours', lin:'pt-lin', bouclette:'pt-boucle', jouy:'pt-jouy', tennis:'pt-tennis', cotele:'pt-cotele', lampas:'pt-lampas', chevron:'pt-chevron' };
+  var LABOUR = { trad: 580, mousse: 380 };
+  var LABOUR_TXT = { trad: 'de main-d’œuvre', mousse: 'de main-d’œuvre' };
+
+  var chair = document.getElementById('chair');
+  var state = { fabric: 'velours', garn: 'trad' };
+  var revealPath = document.getElementById('reveal-path');
+  var anim = null;
+
+  function setFill(cls, id){
+    chair.querySelectorAll('.' + cls).forEach(function(el){ el.setAttribute('fill', 'url(#' + PAT[id] + ')'); });
+  }
+  function moveReveal(y){
+    revealPath.setAttribute('transform', 'translate(0 ' + y + ')');
+  }
+  function dressChair(id){
+    if (!chair) return;
+    chair.style.setProperty('--sheen', FABRICS[id].sheen);
+    document.getElementById('chair-title').textContent = 'Fauteuil Louis-Philippe recouvert de ' + FABRICS[id].name.toLowerCase();
+    if (reduced || !revealPath) { setFill('fa', id); setFill('fb', id); return; }
+    if (anim) { cancelAnimationFrame(anim.raf); clearTimeout(anim.timer); setFill('fa', anim.id); }
+    setFill('fb', id); moveReveal(0);
+    var start = null, dur = 900, dist = 470;
+    var current = { id: id, raf: 0, timer: 0 };
+    var finish = function(){
+      if (anim !== current) return;
+      cancelAnimationFrame(current.raf); clearTimeout(current.timer);
+      setFill('fa', id); moveReveal(0); anim = null;
+    };
+    var step = function(t){
+      if (anim !== current) return;
+      if (start === null) start = t;
+      var p = Math.min(1, (t - start) / dur);
+      var e = p < .5 ? 4*p*p*p : 1 - Math.pow(-2*p + 2, 3) / 2;
+      moveReveal(e * dist);
+      if (p < 1) current.raf = requestAnimationFrame(step); else finish();
+    };
+    anim = current;
+    current.raf = requestAnimationFrame(step);
+    // filet de sécurité : onglet en arrière-plan, rendu sans images…
+    current.timer = setTimeout(finish, dur + 400);
+  }
+
+  function estimate(){
+    var f = FABRICS[state.fabric];
+    var raw = LABOUR[state.garn] + f.m * f.price;
+    return Math.ceil(raw / 10) * 10;
+  }
+  function renderInfo(announce){
+    var f = FABRICS[state.fabric];
+    var tot = estimate();
+    document.getElementById('tag-ref').textContent = 'Réf. ' + f.ref;
+    document.getElementById('tag-name').textContent = f.name;
+    document.getElementById('tag-compo').textContent = f.compo;
+    document.getElementById('tag-price').textContent = euro(f.price);
+    document.getElementById('est-total').textContent = euro(tot);
+    document.getElementById('est-detail').textContent = euro(LABOUR[state.garn]) + ' ' + LABOUR_TXT[state.garn] + ' + ' + num(f.m) + ' m × ' + euro(f.price);
+    var pf = document.getElementById('pill-fabric'), ps = document.getElementById('pill-swatch');
+    if (pf) pf.textContent = f.name;
+    if (ps) ps.style.background = f.color;
+    if (announce) {
+      document.getElementById('conf-live').textContent = f.name + ', ' + f.price + ' euros le mètre. Réfection complète à partir de ' + tot + ' euros.';
+    }
+  }
+
+  var tag = document.getElementById('tag');
+  document.querySelectorAll('input[name="fabric"]').forEach(function(r){
+    r.addEventListener('change', function(){
+      if (!r.checked || !FABRICS[r.value]) return;
+      state.fabric = r.value;
+      dressChair(r.value);
+      renderInfo(true);
+      if (tag && !reduced) { tag.classList.remove('swing'); void tag.offsetWidth; tag.classList.add('swing'); }
+    });
+  });
+  document.querySelectorAll('input[name="garn"]').forEach(function(r){
+    r.addEventListener('change', function(){ if (r.checked) { state.garn = r.value; renderInfo(true); } });
+  });
+  var estCta = document.getElementById('est-cta');
+  if (estCta) estCta.addEventListener('click', function(){
+    var t = document.getElementById('tissu-nuancier'); if (t) t.checked = true;
+    var g2 = document.querySelector('input[name="garnissage"][value="' + (state.garn === 'trad' ? 'Traditionnel (crin et ressorts)' : 'Mousse') + '"]');
+    if (g2) g2.checked = true;
+    var s = document.querySelector('input[name="siege"][value="Fauteuil"]'); if (s) s.checked = true;
+  });
+  // État initial (au cas où le navigateur a mémorisé un autre choix)
+  var checked = document.querySelector('input[name="fabric"]:checked');
+  if (checked && FABRICS[checked.value]) { state.fabric = checked.value; setFill('fa', checked.value); setFill('fb', checked.value); if (chair) chair.style.setProperty('--sheen', FABRICS[checked.value].sheen); }
+  var gchecked = document.querySelector('input[name="garn"]:checked'); if (gchecked) state.garn = gchecked.value;
+  renderInfo(false);
+
+  /* ---------- Avant / après ---------- */
+  var ba = document.getElementById('ba'), range = document.getElementById('ba-range');
+  if (ba && range) {
+    var touched = false, dragging = false;
+    var setPos = function(p){
+      p = Math.max(0, Math.min(100, p));
+      ba.style.setProperty('--pos', p + '%');
+      range.value = Math.round(p);
+      range.setAttribute('aria-valuetext', Math.round(p) + ' % avant, ' + (100 - Math.round(p)) + ' % après');
+    };
+    var fromEvent = function(e){
+      var r = ba.getBoundingClientRect();
+      return (e.clientX - r.left) / r.width * 100;
+    };
+    ba.addEventListener('pointerdown', function(e){
+      if (e.button !== undefined && e.button !== 0) return;
+      dragging = true; touched = true; ba.classList.add('dragging');
+      try { ba.setPointerCapture(e.pointerId); } catch(_){}
+      setPos(fromEvent(e));
+    });
+    ba.addEventListener('pointermove', function(e){ if (dragging) setPos(fromEvent(e)); });
+    var stop = function(){ dragging = false; ba.classList.remove('dragging'); };
+    ba.addEventListener('pointerup', stop); ba.addEventListener('pointercancel', stop);
+    range.addEventListener('input', function(){ touched = true; setPos(+range.value); });
+    setPos(50);
+    // petite démonstration au premier passage
+    if (!reduced && 'IntersectionObserver' in window) {
+      var demo = new IntersectionObserver(function(en){
+        if (!en[0].isIntersecting) return;
+        demo.disconnect();
+        var t0 = null;
+        var run = function(t){
+          if (touched) return;
+          if (t0 === null) t0 = t;
+          var k = (t - t0) / 1600;
+          if (k >= 1) { setPos(50); return; }
+          setPos(50 + Math.sin(k * Math.PI * 2) * 18 * (1 - k));
+          requestAnimationFrame(run);
+        };
+        setTimeout(function(){ requestAnimationFrame(run); }, 500);
+      }, { threshold: .6 });
+      demo.observe(ba);
+    }
+  }
+
+  /* ---------- Vue éclatée : survol de la légende ---------- */
+  var xsFig = document.getElementById('xs-fig'), xsList = document.getElementById('xs-list');
+  if (xsFig && xsList) {
+    xsList.querySelectorAll('li').forEach(function(li){
+      var on = function(){ xsFig.setAttribute('data-active', li.getAttribute('data-l')); };
+      var off = function(){ xsFig.removeAttribute('data-active'); };
+      li.addEventListener('mouseenter', on); li.addEventListener('mouseleave', off);
+      li.addEventListener('focus', on); li.addEventListener('blur', off);
+      li.addEventListener('click', function(){ if (xsFig.getAttribute('data-active') === li.getAttribute('data-l')) off(); else on(); });
+    });
+  }
+
+  /* ---------- Devis : photos ---------- */
+  var MAX = 8, photos = [];
+  var input = document.getElementById('photos'), thumbs = document.getElementById('thumbs'), count = document.getElementById('photo-count'), drop = document.getElementById('drop');
+  function renderCount(msg){
+    if (!count) return;
+    count.textContent = msg || (photos.length ? photos.length + (photos.length > 1 ? ' photos prêtes' : ' photo prête') + ' à joindre à votre e-mail.' : '');
+  }
+  function addFiles(list){
+    var files = Array.prototype.slice.call(list || []);
+    var skipped = 0;
+    files.forEach(function(file){
+      if (!/^image\//.test(file.type)) { skipped++; return; }
+      if (photos.length >= MAX) { skipped++; return; }
+      var item = { file: file, id: Date.now() + '-' + Math.random().toString(36).slice(2) };
+      photos.push(item);
+      var li = document.createElement('li'); li.className = 'thumb'; li.dataset.id = item.id;
+      var img = document.createElement('img'); img.alt = 'Aperçu : ' + file.name;
+      var cap = document.createElement('figcaption'); cap.textContent = file.name;
+      var del = document.createElement('button'); del.type = 'button'; del.innerHTML = '&times;';
+      del.setAttribute('aria-label', 'Retirer la photo ' + file.name);
+      del.addEventListener('click', function(){
+        photos = photos.filter(function(p){ return p.id !== item.id; });
+        li.remove(); renderCount(); if (input) input.focus();
+      });
+      li.appendChild(img); li.appendChild(cap); li.appendChild(del);
+      thumbs.appendChild(li);
+      var reader = new FileReader();
+      reader.onload = function(ev){ img.src = ev.target.result; };
+      reader.onerror = function(){ cap.textContent = file.name + ' (aperçu indisponible)'; };
+      reader.readAsDataURL(file);
+    });
+    if (skipped) {
+      var ok = photos.length + (photos.length > 1 ? ' photos prêtes' : ' photo prête') + ' à joindre. ';
+      renderCount(ok + skipped + (skipped > 1 ? ' fichiers ignorés' : ' fichier ignoré') + ' : images uniquement, 8 au maximum.');
+    } else { renderCount(); }
+  }
+  if (input && thumbs) {
+    input.addEventListener('change', function(){ addFiles(input.files); input.value = ''; });
+    if (drop) {
+      ['dragenter','dragover'].forEach(function(ev){ drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.add('over'); }); });
+      ['dragleave','drop'].forEach(function(ev){ drop.addEventListener(ev, function(e){ e.preventDefault(); drop.classList.remove('over'); }); });
+      drop.addEventListener('drop', function(e){ if (e.dataTransfer) addFiles(e.dataTransfer.files); });
+    }
+  }
+
+  /* ---------- Devis : mailto ---------- */
+  var form = document.getElementById('devis-form'), status = document.getElementById('form-status');
+  function showErr(field, errId, bad){
+    var err = document.getElementById(errId);
+    if (err) err.hidden = !bad;
+    if (field) field.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    return bad;
+  }
+  if (form) form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var siege = form.querySelector('input[name="siege"]:checked');
+    var projet = document.getElementById('projet'), nom = document.getElementById('nom');
+    var firstBad = null;
+    if (showErr(null, 'err-siege', !siege)) firstBad = firstBad || form.querySelector('input[name="siege"]');
+    if (showErr(projet, 'err-projet', projet.value.trim().length < 10)) firstBad = firstBad || projet;
+    if (showErr(nom, 'err-nom', !nom.value.trim())) firstBad = firstBad || nom;
+    if (firstBad) { firstBad.focus(); status.textContent = 'Il manque quelques informations, signalées en rouge.'; return; }
+
+    var garn = form.querySelector('input[name="garnissage"]:checked');
+    var tissu = form.querySelector('input[name="tissu"]:checked');
+    var f = FABRICS[state.fabric];
+    var tissuTxt = !tissu ? 'Non précisé' : (tissu.value === 'nuancier' ? f.name + ' (réf. ' + f.ref + ', vu sur votre nuancier en ligne)' : tissu.value);
+    var lines = [
+      'Bonjour,', '',
+      'Je souhaite un devis pour la réfection d\'un siège.', '',
+      'Type de siège : ' + siege.value,
+      'Garnissage souhaité : ' + (garn ? garn.value : 'Non précisé'),
+      'Tissu : ' + tissuTxt, '',
+      'Mon projet :', projet.value.trim(), ''
+    ];
+    if (photos.length) {
+      lines.push('Photos : je joins ' + photos.length + ' photo' + (photos.length > 1 ? 's' : '') + ' à ce message (' + photos.map(function(p){ return p.file.name; }).join(', ') + ').', '');
+    }
+    lines.push('Nom : ' + nom.value.trim());
+    var ville = document.getElementById('ville').value.trim(), tel = document.getElementById('tel').value.trim();
+    if (ville) lines.push('Commune : ' + ville);
+    if (tel) lines.push('Téléphone : ' + tel);
+    lines.push('', 'Merci,', nom.value.trim());
+    var subject = 'Demande de devis – ' + siege.value + (ville ? ' – ' + ville : '');
+    var href = 'mailto:contact@velours-et-crin.fr?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
+    status.textContent = 'Votre messagerie s\'ouvre avec la demande pré-remplie.' + (photos.length ? ' Pensez à y joindre vos ' + photos.length + ' photo' + (photos.length > 1 ? 's' : '') + ' avant d\'envoyer.' : '') + ' Si rien ne s\'ouvre, écrivez-nous à contact@velours-et-crin.fr.';
+    window.location.href = href;
+  });
+  ['projet','nom'].forEach(function(id){
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('input', function(){ if (el.getAttribute('aria-invalid') === 'true' && el.value.trim()) showErr(el, 'err-' + id, false); });
+  });
+  form && form.querySelectorAll('input[name="siege"]').forEach(function(r){ r.addEventListener('change', function(){ showErr(null, 'err-siege', false); }); });
+})();
+</script>
+</body>
+</html>

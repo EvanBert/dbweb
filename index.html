@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DBWeb · Sites sur mesure pour artisans et commerçants</title>
+<meta name="description" content="Evan Bertic conçoit des sites pour artisans et commerçants indépendants : devis sur photos, réservation, commande. Votre future page d'accueil vous est montrée avant tout engagement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f2eee5; --paper-2:#e9e3d6; --card:#fbf9f4; --ink:#16140f; --ink-2:#2b2822;
+    --muted:#6d685e; --line:rgba(22,20,15,.12); --grid:rgba(22,20,15,.055);
+    --red:#ff4b1f; --red-ink:#c7340f;
+    --serif:"Instrument Serif",Georgia,serif;
+    --sans:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
+    --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+    background-size:32px 32px}
+  a{color:inherit}
+  .wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 40px}
+  .mono{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+  .tag{display:inline-flex;align-items:center;gap:10px;color:var(--red-ink)}
+  .tag:before{content:"";width:22px;height:1px;background:currentColor}
+  h1,h2,h3{font-weight:400;font-family:var(--serif);letter-spacing:-.01em}
+  h2{font-size:clamp(40px,5.2vw,72px);line-height:.98}
+  h2 em,h1 em{color:var(--red);font-style:italic}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid var(--ink);transition:transform .2s,background .2s,color .2s;cursor:pointer;background:none;font-family:var(--sans)}
+  .btn:hover{transform:translateY(-2px)}
+  .btn.full{background:var(--ink);color:var(--paper)}
+  .btn.full:hover{background:var(--red);border-color:var(--red);color:#fff}
+  .btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(4px)}
+  :focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+  /* ---------- en-tête ---------- */
+  header.top{position:sticky;top:0;z-index:20;background:rgba(242,238,229,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:baseline;gap:12px;text-decoration:none}
+  .brand b{font-family:var(--serif);font-size:30px;font-weight:400;letter-spacing:-.02em}
+  .brand b i{color:var(--red)}
+  .brand span{color:var(--muted)}
+  nav.menu{display:flex;gap:30px;font-size:15px;font-weight:500}
+  nav.menu a{text-decoration:none}
+  nav.menu a:hover{color:var(--red-ink)}
+  header.top .btn{padding:10px 18px;font-size:14px}
+
+  /* ---------- héros ---------- */
+  .hero{padding:72px 0 40px}
+  .hero .grid{display:grid;grid-template-columns:1fr 1.08fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(48px,5.3vw,78px);line-height:.96;margin:20px 0 24px}
+  .hero p.lead{font-size:20px;color:var(--ink-2);max-width:500px}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+  .proof{display:flex;gap:28px;margin-top:44px;flex-wrap:wrap}
+  .proof div{border-left:1.5px solid var(--red);padding-left:12px}
+  .proof b{display:block;font-family:var(--serif);font-size:30px;line-height:1;font-weight:400}
+  .proof span{font-size:13.5px;color:var(--muted)}
+
+  /* avant / après */
+  .ba-wrap{position:relative}
+  .ba-label{display:flex;justify-content:space-between;margin-bottom:10px;color:var(--muted)}
+  .ba{--pos:14%;position:relative;aspect-ratio:1.32;border:1.5px solid var(--ink);border-radius:14px;overflow:hidden;background:#fff;box-shadow:12px 12px 0 var(--ink);user-select:none;touch-action:pan-y}
+  .ba>.pane{position:absolute;inset:0}
+  .ba .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0);z-index:2}
+  .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:var(--red);z-index:3;transform:translateX(-1px);pointer-events:none}
+  .ba .handle:after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-size:20px;box-shadow:0 6px 18px rgba(255,75,31,.45)}
+  .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+  @property --pos{syntax:'<percentage>';inherits:true;initial-value:14%}
+  .ba.hint{animation:hint 3s cubic-bezier(.65,0,.35,1) .9s 1}
+  @keyframes hint{0%,100%{--pos:14%}50%{--pos:80%}}
+
+  /* vieux site */
+  .old{font-family:"Times New Roman",Times,serif;background:#0b2a8f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='8' height='8' fill='%230b2a8f'/%3E%3Ccircle cx='2' cy='2' r='1' fill='%23163db8'/%3E%3C/svg%3E");color:#ff0;padding:10px;height:100%;overflow:hidden}
+  .old .t{background:#c0c0c0;color:#000;border:3px outset #fff;padding:6px;text-align:center}
+  .old h4{font-family:"Comic Sans MS","Comic Sans",cursive;color:#d40000;font-size:26px;text-shadow:2px 2px #ff0;margin:2px 0}
+  .old .marq{background:#ff0;color:#d40000;font-weight:bold;font-size:12px;padding:2px 0;margin:6px 0;white-space:nowrap;overflow:hidden}
+  .old .marq span{display:inline-block;animation:marq 9s linear infinite}
+  @keyframes marq{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+  .old table{width:100%;border-collapse:collapse;margin-top:6px}
+  .old td{border:2px ridge #c0c0c0;padding:6px;vertical-align:top;background:#fff;color:#000;font-size:11.5px}
+  .old td.side{width:32%;background:#ffffcc}
+  .old td.side a{display:block;color:#00e;text-decoration:underline;margin:3px 0}
+  .old .ph{height:66px;background:repeating-linear-gradient(45deg,#ddd 0 6px,#bbb 6px 12px);display:grid;place-items:center;color:#555;font-size:10px;margin:4px 0}
+  .old .count{font-family:monospace;background:#000;color:#0f0;padding:1px 4px;display:inline-block;margin-top:5px}
+  .old small{display:block;color:#c0c0c0;font-size:9.5px;margin-top:6px;text-align:center}
+
+  /* nouveau site */
+  .new{background:#1c1712;color:#f4ece0;height:100%;font-family:var(--sans);position:relative;overflow:hidden}
+  .new:before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 85% 20%,#6b3f22 0%,transparent 55%),radial-gradient(80% 60% at 10% 100%,#3a2416,transparent 60%)}
+  .new .nv{position:relative;display:flex;justify-content:space-between;align-items:center;padding:4% 5% 4% 18%;font-size:clamp(8px,1vw,11px)}
+  .new .nv b{font-family:var(--serif);font-weight:400;font-size:clamp(13px,1.6vw,19px);letter-spacing:.01em}
+  .new .nv i{font-style:normal;background:#e8b04a;color:#1c1712;padding:5px 10px;border-radius:99px;font-weight:600}
+  .new .hd{position:relative;padding:3% 0 0 18%;max-width:72%}
+  .new .hd small{font-family:var(--mono);font-size:clamp(7px,.8vw,9px);letter-spacing:.12em;color:#e8b04a}
+  .new .hd h5{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3.8vw,46px);line-height:.95;margin:6px 0 8px}
+  .new .hd h5 em{color:#e8b04a}
+  .new .hd p{font-size:clamp(8px,1vw,11.5px);color:rgba(244,236,224,.75);max-width:92%}
+  .new .hd .b{display:inline-block;margin-top:10px;background:#e8b04a;color:#1c1712;font-weight:600;font-size:clamp(8px,1vw,11px);padding:7px 12px;border-radius:99px}
+  .new .stars{position:absolute;left:18%;bottom:6%;display:flex;gap:10px;align-items:center;font-size:clamp(8px,.95vw,11px);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:7px 10px}
+  .new .stars b{color:#e8b04a;letter-spacing:2px}
+  .new .phone{position:absolute;right:5%;bottom:7%;width:25%;aspect-ratio:.56;background:#f7f1e6;border-radius:12px;border:3px solid #0d0a07;color:#1c1712;padding:7% 2.4% 2%;font-size:clamp(6px,.7vw,8.5px);box-shadow:0 10px 26px rgba(0,0,0,.5)}
+  .new .phone b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(9px,1.1vw,13px);line-height:1.05;margin-bottom:5px}
+  .new .phone .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin:5px 0}
+  .new .phone .thumbs span{aspect-ratio:1;border-radius:4px;background:linear-gradient(135deg,#8a5a36,#3d2617)}
+  .new .phone .thumbs span:nth-child(2){background:linear-gradient(135deg,#a26c3f,#5a3a22)}
+  .new .phone .thumbs span:nth-child(3){background:linear-gradient(135deg,#6d4529,#2c1a0f)}
+  .new .phone .go{background:#1c1712;color:#f7f1e6;text-align:center;border-radius:99px;padding:4px 0;margin-top:4px;font-weight:600}
+  .new .note{position:absolute;z-index:2;display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:clamp(7px,.78vw,10px);color:#fff;background:var(--red);padding:4px 8px;border-radius:99px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+  .new .note b{background:#fff;color:var(--red);width:15px;height:15px;border-radius:50%;display:grid;place-items:center;font-size:9px}
+  .new .n1{position:relative;display:inline-flex;margin-left:8px;vertical-align:middle;top:4px}
+  .new .n2{right:0;bottom:calc(100% + 8px)}
+  .new .n3{left:0;bottom:calc(100% + 8px)}
+  .new .stars{position:absolute}
+  .new .phone .fld{border:1px solid rgba(0,0,0,.12);border-radius:5px;padding:4px 5px;margin:4px 0;background:#fff}
+  .new .phone .est{display:flex;justify-content:space-between;align-items:baseline;margin:6px 0 2px;color:#6d5a48}
+  .new .phone .est strong{font-family:var(--serif);font-weight:400;font-size:clamp(10px,1.2vw,14px);color:#1c1712}
+
+  /* ---------- bandeau défilant ---------- */
+  .ribbon{position:relative;z-index:1;background:var(--ink);color:var(--paper);overflow:hidden;margin-top:56px;border-block:1.5px solid var(--ink)}
+  .ribbon div{display:flex;gap:46px;white-space:nowrap;padding:16px 0;width:max-content;animation:roll 38s linear infinite;font-family:var(--serif);font-size:28px}
+  .ribbon span:nth-child(even){color:var(--red);font-style:italic}
+  @keyframes roll{to{transform:translateX(-50%)}}
+
+  /* ---------- sections ---------- */
+  section{position:relative;z-index:1;padding:120px 0}
+  .head{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:end;margin-bottom:56px}
+  .head p{color:var(--ink-2);font-size:18.5px;max-width:480px}
+
+  /* trois démarches */
+  .uses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .use{background:var(--card);border:1.5px solid var(--ink);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,box-shadow .25s}
+  .use:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--ink)}
+  .use h3{font-size:34px;line-height:1}
+  .use p{color:var(--ink-2);font-size:15.5px}
+  .demo{height:190px;border-radius:12px;background:var(--paper-2);border:1px solid var(--line);position:relative;overflow:hidden}
+  /* démo 1 : photos qui arrivent */
+  .d1 .ph{position:absolute;width:64px;height:64px;border-radius:10px;top:62px;box-shadow:0 6px 16px rgba(0,0,0,.18);animation:drop 4s ease-in-out infinite}
+  .d1 .ph:nth-child(1){left:24%;background:linear-gradient(135deg,#7b5a3c,#3a2818);animation-delay:0s}
+  .d1 .ph:nth-child(2){left:42%;background:linear-gradient(135deg,#a7473a,#5e2018);animation-delay:.35s}
+  .d1 .ph:nth-child(3){left:60%;background:linear-gradient(135deg,#4c6b5a,#21342a);animation-delay:.7s}
+  .d1 .bar{position:absolute;left:18%;right:18%;bottom:24px;height:34px;border-radius:99px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-size:13px;font-weight:600}
+  @keyframes drop{0%{transform:translateY(-120px) rotate(-8deg);opacity:0}20%,80%{transform:none;opacity:1}100%{transform:translateY(10px);opacity:0}}
+  /* démo 2 : créneaux */
+  .d2{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;padding:18px}
+  .d2 span{border-radius:8px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-size:11px;color:var(--muted)}
+  .d2 span.x{background:transparent;color:rgba(0,0,0,.2);text-decoration:line-through}
+  .d2 span.on{background:var(--red);color:#fff;border-color:var(--red);animation:pick 3.2s ease-in-out infinite}
+  @keyframes pick{0%,30%{background:var(--card);color:var(--muted);border-color:var(--line)}40%,100%{background:var(--red);color:#fff;border-color:var(--red)}}
+  /* démo 3 : ticket de commande */
+  .d3 .tk{position:absolute;left:50%;top:18px;width:66%;transform:translateX(-50%);background:#fff;border-radius:8px 8px 0 0;padding:12px 14px;font-family:var(--mono);font-size:11.5px;box-shadow:0 8px 20px rgba(0,0,0,.12);animation:print 5s ease-in-out infinite}
+  .d3 .tk div{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:5px 0}
+  .d3 .tk div:last-child{border:0;font-weight:500;color:var(--red-ink)}
+  .d3 .tk:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:8px;background:radial-gradient(circle at 5px 0,transparent 5px,#fff 5.5px) 0 0/10px 8px}
+  @keyframes print{0%{clip-path:inset(0 0 100% 0)}35%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 0 0 0);opacity:0}}
+
+  /* exemples */
+  .works{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+  .work{display:block;text-decoration:none;background:var(--card);border:1.5px solid var(--ink);border-radius:18px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+  .work:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--red)}
+  .work .shot{aspect-ratio:16/10;background:var(--ink-2) center top/cover;border-bottom:1.5px solid var(--ink);position:relative}
+  .work .shot .fn{position:absolute;left:12px;bottom:12px;background:var(--paper);border:1.5px solid var(--ink);border-radius:99px;padding:5px 10px}
+  .work .tx{padding:20px 22px 24px}
+  .work h3{font-size:32px;line-height:1}
+  .work p{color:var(--muted);font-size:15px;margin-top:6px}
+  .work .go{display:inline-block;margin-top:14px;font-weight:600;border-bottom:2px solid var(--red)}
+  .works-note{margin-top:22px;color:var(--muted)}
+
+  /* méthode */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--ink);border-radius:18px;overflow:hidden;background:var(--card)}
+  .step{padding:30px 26px 34px;border-right:1.5px solid var(--ink);position:relative}
+  .step:last-child{border-right:0}
+  .step .n{font-family:var(--serif);font-size:88px;line-height:.8;color:var(--red)}
+  .step h3{font-size:30px;line-height:1.02;margin:22px 0 10px}
+  .step p{font-size:15.5px;color:var(--ink-2)}
+  .step .d{margin-top:16px;color:var(--muted)}
+
+  /* tarifs */
+  .prices{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+  .price{background:var(--card);border:1.5px solid var(--ink);border-radius:20px;padding:34px;display:flex;flex-direction:column}
+  .price.alt{background:var(--ink);color:var(--paper)}
+  .price.alt .muted,.price.alt li{color:rgba(242,238,229,.75)}
+  .price h3{font-size:38px}
+  .price .amount{display:flex;align-items:baseline;gap:10px;margin:18px 0 4px;flex-wrap:wrap}
+  .price .amount b{font-family:var(--serif);font-weight:400;font-size:76px;line-height:.9}
+  .price .amount span{font-size:17px}
+  .price .muted{color:var(--muted);font-size:15px}
+  .price ul{list-style:none;margin:24px 0 28px;display:grid;gap:10px}
+  .price li{padding-left:28px;position:relative;font-size:15.5px;color:var(--ink-2)}
+  .price li:before{content:"";position:absolute;left:0;top:7px;width:14px;height:8px;border-left:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(-45deg)}
+  .price .btn{margin-top:auto;align-self:flex-start}
+  .price.alt .btn{border-color:var(--paper);color:var(--paper)}
+  .price.alt .btn:hover{background:var(--red);border-color:var(--red)}
+  .guarantee{margin-top:24px;display:flex;gap:22px;align-items:center;border:1.5px dashed var(--ink);border-radius:18px;padding:22px 26px;background:rgba(255,255,255,.4)}
+  .seal{flex:0 0 92px;height:92px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--mono);font-size:10px;line-height:1.25;transform:rotate(-8deg);box-shadow:inset 0 0 0 4px var(--red),inset 0 0 0 6px #fff}
+  .guarantee p{font-size:17px}
+  .guarantee b{font-weight:600}
+
+  /* questions */
+  .faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+  details{border-top:1.5px solid var(--ink);padding:20px 0}
+  details:last-child{border-bottom:1.5px solid var(--ink)}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-size:22px;font-weight:500}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-family:var(--mono);font-size:24px;color:var(--red);transition:transform .2s}
+  details[open] summary:after{transform:rotate(45deg)}
+  details p{margin-top:12px;color:var(--ink-2);max-width:620px}
+
+  /* contact */
+  .contact{background:var(--ink);color:var(--paper);border-radius:28px;padding:64px;display:grid;grid-template-columns:1fr 1fr;gap:56px;position:relative;overflow:hidden}
+  .contact:before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;border:1.5px dashed rgba(255,75,31,.55)}
+  .contact h2{color:var(--paper)}
+  .contact p{color:rgba(242,238,229,.78);margin-top:18px;max-width:440px}
+  .contact .direct{margin-top:30px;display:grid;gap:8px;font-size:16px}
+  .contact .direct a{color:var(--paper);text-decoration:none;border-bottom:1px solid rgba(242,238,229,.3);width:fit-content}
+  form{display:grid;gap:12px;position:relative}
+  .f{display:grid;gap:6px}
+  .f label{color:rgba(242,238,229,.6)}
+  .f input,.f textarea{width:100%;background:rgba(255,255,255,.06);border:1.5px solid rgba(242,238,229,.25);border-radius:12px;padding:13px 14px;color:var(--paper);font:16px var(--sans)}
+  .f input:focus,.f textarea:focus{outline:none;border-color:var(--red)}
+  .f textarea{min-height:96px;resize:vertical}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  form .btn{background:var(--red);border-color:var(--red);color:#fff;justify-self:start;margin-top:6px}
+  form small{color:rgba(242,238,229,.5);font-size:13px}
+
+  footer{position:relative;z-index:1;padding:56px 0 40px;color:var(--muted);font-size:14.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  footer details{border:0;padding:0;max-width:560px}
+  footer summary{font-size:14.5px;font-weight:500;justify-content:flex-start;gap:8px}
+  footer summary:after{font-size:16px}
+  footer details p{font-size:13.5px;color:var(--muted)}
+
+  /* apparition */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *,*:before,*:after{animation:none!important;transition:none!important}
+    .rv{opacity:1;transform:none}
+    html{scroll-behavior:auto}
+  }
+
+  /* ---------- mobile ---------- */
+  @media (max-width:900px){
+    .wrap{padding:0 18px}
+    nav.menu{display:none}
+    header.top .wrap{height:62px}
+    .brand span{display:none}
+    .hero{padding:40px 0 20px}
+    .hero .grid,.head,.faq,.contact,.prices{grid-template-columns:1fr;gap:34px}
+    .hero h1{font-size:54px}
+    .hero p.lead{font-size:18px}
+    .ba{box-shadow:7px 7px 0 var(--ink)}
+    section{padding:80px 0}
+    .uses,.works{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .step{border-right:0;border-bottom:1.5px solid var(--ink)}
+    .step:last-child{border-bottom:0}
+    .price{padding:26px}
+    .price .amount b{font-size:60px}
+    .contact{padding:34px 22px;border-radius:22px}
+    .two{grid-template-columns:1fr}
+    .guarantee{flex-direction:column;align-items:flex-start}
+    .ribbon div{font-size:22px}
+    .new .note{display:none}
+    summary{font-size:19px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><b>DB<i>web</i></b><span class="mono">Sites pour artisans · Evan Bertic</span></a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#exemples">Exemples</a><a href="#methode">Méthode</a><a href="#tarifs">Tarifs</a><a href="#questions">Questions</a>
+    </nav>
+    <a class="btn full" href="#maquette">Ma maquette <span class="arr">→</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-top:72px">
+  <div class="wrap grid">
+    <div>
+      <span class="mono tag">Artisans &amp; commerçants indépendants</span>
+      <h1>Des sites faits comme vous travaillez : <em>à la main, sur mesure.</em></h1>
+      <p class="lead">Je conçois des sites qui transforment une visite en demande de devis, en réservation ou en commande. Et avant de vous demander quoi que ce soit, je vous montre votre future page d’accueil.</p>
+      <div class="cta">
+        <a class="btn full" href="#maquette">Recevoir ma maquette <span class="arr">→</span></a>
+        <a class="btn" href="#exemples">Voir des exemples</a>
+      </div>
+      <div class="proof">
+        <div><b>0 €</b><span>pour voir votre maquette</span></div>
+        <div><b>2 sem.</b><span>pour être en ligne</span></div>
+        <div><b>1 mail</b><span>pour changer un horaire</span></div>
+      </div>
+    </div>
+
+    <div class="ba-wrap">
+      <div class="ba-label mono"><span>← Glissez : avant (2009)</span><span>après (DBWeb)</span></div>
+      <div class="ba hint" id="ba">
+        <div class="pane new" aria-hidden="true">
+          <div class="nv"><b>Cordonnerie Ferrand</b><i>Envoyer une photo</i></div>
+          <div class="hd">
+            <small>CORDONNIER · RENNES · DEPUIS 1987</small>
+            <h5>On répare.<br><em>Vous repartez.</em></h5>
+            <p>Ressemelage, cuir, talons, clés. Montrez-nous votre paire en photo, le prix vous arrive avant de passer.</p>
+            <span class="b">Estimer ma réparation →</span><span class="note n1"><b>1</b>Bouton devis visible</span>
+          </div>
+          <div class="stars"><span class="note n3"><b>3</b>Avis en un coup d’œil</span><b>★★★★★</b>4,9 · 312 avis Google</div>
+          <div class="phone"><span class="note n2"><b>2</b>Photos depuis le téléphone</span><b>Votre paire en 3 photos</b><div class="thumbs"><span></span><span></span><span></span></div><div class="fld">Talon usé, cuir à nourrir.</div><div class="est">Estimation<strong>28 – 35 €</strong></div><div class="go">Envoyer</div></div>
+        </div>
+        <div class="pane before old" aria-hidden="true">
+          <div class="t"><h4>~ CORDONNERIE FERRAND ~</h4><div>Bienvenue sur notre site internet !!!</div></div>
+          <div class="marq"><span>*** NOUVEAU : nous faisons aussi les CLES *** Fermé le lundi *** Bonne année 2011 ***</span></div>
+          <table><tr>
+            <td class="side"><b>MENU</b><a>Accueil</a><a>Qui sommes nous ?</a><a>Nos prestations</a><a>Plan d'accès</a><a>Livre d'or</a><a>Contactez nous</a></td>
+            <td>Bonjour et bienvenue a la cordonnerie FERRAND, artisan depuis 1987. Nous réparons tout type de chaussures.<div class="ph">photo_atelier_2.jpg</div>Pour un devis merci de passer a la boutique aux heures d'ouverture.<br><span class="count">Visiteurs : 004521</span></td>
+          </tr></table>
+          <small>Site optimisé pour Internet Explorer 6 · 800×600 · © 2009</small>
+        </div>
+        <div class="handle"></div>
+        <input type="range" min="0" max="100" value="14" id="ba-range" aria-label="Comparer l’ancien site et le nouveau">
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-hidden="true"><div>
+  <span>Tapissiers</span><span>Luthiers</span><span>Encadreurs</span><span>Cordonniers</span><span>Couteliers</span><span>Ébénistes</span><span>Relieurs</span><span>Restaurateurs</span><span>Fleuristes</span><span>Restaurants</span>
+  <span>Tapissiers</span><span>Luthiers</span><span>Encadreurs</span><span>Cordonniers</span><span>Couteliers</span><span>Ébénistes</span><span>Relieurs</span><span>Restaurateurs</span><span>Fleuristes</span><span>Restaurants</span>
+</div></div>
+
+<section id="demarches">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Un site utile fait <em>une chose</em> très bien.</h2>
+      <p>Pas une vitrine de plus : le chemin le plus court entre un client qui vous cherche et la demande qui arrive dans votre boîte mail, complète, avec ce qu’il vous faut pour répondre.</p>
+    </div>
+    <div class="uses">
+      <article class="use rv">
+        <div class="demo d1" aria-hidden="true"><span class="ph"></span><span class="ph"></span><span class="ph"></span><div class="bar">Demande envoyée ✓</div></div>
+        <span class="mono tag">Devis</span>
+        <h3>Sur photos, depuis le téléphone</h3>
+        <p>Le client montre son fauteuil, sa guitare ou sa paire. Vous chiffrez sans appel, sans aller-retour.</p>
+      </article>
+      <article class="use rv">
+        <div class="demo d2" aria-hidden="true">
+          <span>lun</span><span>mar</span><span>mer</span><span>jeu</span><span>ven</span>
+          <span class="x">9h</span><span>9h</span><span class="x">9h</span><span>9h</span><span class="x">9h</span>
+          <span>14h</span><span class="x">14h</span><span class="on">14h</span><span class="x">14h</span><span>14h</span>
+          <span class="x">17h</span><span>17h</span><span>17h</span><span class="x">17h</span><span>17h</span>
+        </div>
+        <span class="mono tag">Rendez-vous</span>
+        <h3>Réservé en trois clics</h3>
+        <p>Dépôt à l’atelier, stage, essayage ou table : le client choisit un créneau libre, vous recevez la confirmation.</p>
+      </article>
+      <article class="use rv">
+        <div class="demo d3" aria-hidden="true"><div class="tk"><div><span>Bouquet de saison</span><span>45 €</span></div><div><span>Retrait</span><span>sam. 10h</span></div><div><span>Mot</span><span>« Bon anniv »</span></div><div><span>Total</span><span>45 €</span></div></div></div>
+        <span class="mono tag">Commande</span>
+        <h3>Commandé avant de passer</h3>
+        <p>Gâteau, bouquet, plateau : la commande arrive complète, avec la date et l’heure de retrait.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="exemples" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Commerces fictifs, <em>sites bien réels.</em></h2>
+      <p>Chaque exemple a sa fonction phare. Ouvrez-les sur votre téléphone, touchez à tout : c’est ce que vos clients verraient.</p>
+    </div>
+    <div class="works">
+      <a class="work rv" href="exemples/atelier-velours/index.html">
+        <div class="shot" style="background-image:url(exemples/atelier-velours/apercu.jpg)"><span class="fn mono">Changez le tissu en direct</span></div>
+        <div class="tx"><span class="mono tag">Tapissier · Lyon</span><h3>Atelier Velours &amp; Crin</h3><p>Le fauteuil change d’étoffe sous vos yeux, avant/après à glisser, devis avec photos.</p><span class="go">Ouvrir le site →</span></div>
+      </a>
+      <a class="work rv" href="exemples/corde-sensible/index.html">
+        <div class="shot" style="background-image:url(exemples/corde-sensible/apercu.jpg)"><span class="fn mono">Touchez la guitare</span></div>
+        <div class="tx"><span class="mono tag">Luthier · Toulouse</span><h3>Corde Sensible</h3><p>Diagnostic sur une guitare interactive, prix « à partir de », dépôt réservé en ligne.</p><span class="go">Ouvrir le site →</span></div>
+      </a>
+      <a class="work rv" href="exemples/cadre-et-lumiere/index.html">
+        <div class="shot" style="background-image:url(exemples/cadre-et-lumiere/apercu.jpg)"><span class="fn mono">Encadrez votre image</span></div>
+        <div class="tx"><span class="mono tag">Encadreur · Bordeaux</span><h3>Cadre &amp; Lumière</h3><p>Moulure, passe-partout, verre : l’encadrement et son prix se composent en direct.</p><span class="go">Ouvrir le site →</span></div>
+      </a>
+<!-- CHEZ-PAULETTE       <a class="work rv" href="exemples/chez-paulette/index.html">
+        <div class="shot" style="background-image:url(exemples/chez-paulette/apercu.jpg)"><span class="fn mono">Choisissez votre table</span></div>
+        <div class="tx"><span class="mono tag">Bistrot · Nantes</span><h3>Chez Paulette</h3><p>Réservation sur le plan de la salle, ardoise du jour, carte filtrable avec accords vins.</p><span class="go">Ouvrir le site →</span></div>
+      </a> FIN-CHEZ-PAULETTE -->
+    </div>
+    <p class="works-note mono">Noms, adresses et prix inventés pour l’exemple.</p>
+  </div>
+</section>
+
+<section id="methode" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Vous voyez avant <em>de décider.</em></h2>
+      <p>Vous n’achetez pas une promesse : vous voyez votre page d’accueil, puis votre site terminé, avant de payer quoi que ce soit.</p>
+    </div>
+    <div class="steps rv">
+      <div class="step"><div class="n">1</div><h3>Je regarde votre site et votre fiche Google</h3><p>Ce qui fait venir vos clients, et ce qui les fait repartir.</p><div class="d mono">Gratuit</div></div>
+      <div class="step"><div class="n">2</div><h3>Vous recevez votre maquette</h3><p>Votre page d’accueil, sur ordinateur et sur téléphone, avec vos vrais services.</p><div class="d mono">Sous 48 h</div></div>
+      <div class="step"><div class="n">3</div><h3>Un appel de 20 minutes</h3><p>Je reprends vos textes et vos photos. Vous n’avez rien à rédiger.</p><div class="d mono">À votre heure</div></div>
+      <div class="step"><div class="n">4</div><h3>En ligne, vous validez, vous payez</h3><p>Le site est visible sur une adresse de test. Il passe sur la vôtre quand il vous plaît.</p><div class="d mono">2 semaines</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="tarifs" style="padding-top:40px">
+  <div class="wrap">
+    <div class="head rv">
+      <h2>Deux formules, <em>tout compris.</em></h2>
+      <p>Hébergement, nom de domaine, sauvegardes et modifications sont inclus. Pas de devis à rallonge, pas de facture surprise.</p>
+    </div>
+    <div class="prices">
+      <div class="price rv">
+        <span class="mono tag">Classique</span>
+        <h3>Vous payez le site, une fois</h3>
+        <div class="amount"><b>490 €</b><span>à la mise en ligne</span></div>
+        <div class="muted">puis 49 € par mois, sans engagement après un an</div>
+        <ul>
+          <li>Site sur mesure, jusqu’à 5 pages</li>
+          <li>Demande de devis avec photos, réservation ou commande</li>
+          <li>Parfait sur téléphone</li>
+          <li>Fiche Google mise à jour, avec le lien vers votre demande</li>
+          <li>Hébergement, nom de domaine, sauvegardes, sécurité</li>
+          <li>Modifications par simple mail : horaires, photos, textes, prix</li>
+        </ul>
+        <a class="btn full" href="#maquette">Commencer par la maquette <span class="arr">→</span></a>
+      </div>
+      <div class="price alt rv">
+        <span class="mono tag" style="color:#ff8a6b">Sans avance</span>
+        <h3>Rien à sortir aujourd’hui</h3>
+        <div class="amount"><b>89 €</b><span>par mois pendant 12 mois</span></div>
+        <div class="muted">puis 49 € par mois. Le premier mois n’est dû qu’une fois le site en ligne.</div>
+        <ul>
+          <li>Exactement le même site et le même suivi</li>
+          <li>Aucun paiement avant la mise en ligne</li>
+          <li>Idéal pour ne pas toucher à la trésorerie</li>
+          <li>Vous restez propriétaire de votre nom de domaine</li>
+        </ul>
+        <a class="btn" href="#maquette">Commencer par la maquette <span class="arr">→</span></a>
+      </div>
+    </div>
+    <div class="guarantee rv">
+      <div class="seal">SATISFAIT<br>OU<br>RIEN À<br>PAYER</div>
+      <p><b>Vous ne payez qu’une fois le site validé.</b> S’il ne vous convient pas après deux séries de retouches, vous ne devez rien et votre site actuel reste en place.</p>
+    </div>
+  </div>
+</section>
+
+<section id="questions" style="padding-top:40px">
+  <div class="wrap faq">
+    <div class="rv"><h2>Les questions <em>qu’on me pose.</em></h2></div>
+    <div class="rv">
+      <details open><summary>Pourquoi un abonnement mensuel ?</summary><p>Un site doit rester en ligne, sécurisé, sauvegardé et à jour. Les 49 € couvrent l’hébergement, le nom de domaine, la sécurité et surtout les modifications : vous m’écrivez « fermé le 24 », c’est fait dans la journée. Vous n’avez jamais à vous connecter à quoi que ce soit.</p></details>
+      <details><summary>Le site m’appartient-il ?</summary><p>Oui. Le nom de domaine est à votre nom, vos textes et vos photos restent les vôtres. Si vous arrêtez l’abonnement, je vous remets les fichiers du site.</p></details>
+      <details><summary>J’ai déjà un site. On repart de zéro ?</summary><p>On garde ce qui marche : vos textes, vos photos, votre adresse et votre référencement. L’ancien site reste en ligne jusqu’à ce que le nouveau vous plaise.</p></details>
+      <details><summary>Je ne suis pas à l’aise avec l’informatique.</summary><p>C’est le cas de la plupart de mes clients. Un appel, quelques photos par mail, et je m’occupe du reste, y compris de votre fiche Google.</p></details>
+      <details><summary>Vous travaillez où ?</summary><p>Partout en France, à distance. Tout se fait par téléphone et par mail.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="maquette" style="padding-top:20px">
+  <div class="wrap">
+    <div class="contact rv">
+      <div>
+        <span class="mono tag" style="color:#ff8a6b">Votre maquette</span>
+        <h2 style="margin-top:16px">Voyez votre futur site <em>avant tout.</em></h2>
+        <p>Donnez-moi le nom de votre commerce et votre ville. Je prépare une maquette de votre page d’accueil et je vous l’envoie sous 48 heures. Si elle ne vous parle pas, on en reste là.</p>
+        <div class="direct">
+          <a href="mailto:dbweb@ebertic.com">dbweb@ebertic.com</a>
+          <a id="tel" href="#" hidden></a>
+          <span class="mono" style="color:rgba(242,238,229,.5)">Evan Bertic · DBWeb</span>
+        </div>
+      </div>
+      <form id="form" novalidate>
+        <div class="two">
+          <div class="f"><label class="mono" for="c">Votre commerce</label><input id="c" required placeholder="Atelier Dupont"></div>
+          <div class="f"><label class="mono" for="v">Ville</label><input id="v" required placeholder="Nantes"></div>
+        </div>
+        <div class="f"><label class="mono" for="s">Site actuel ou fiche Google (si vous en avez)</label><input id="s" placeholder="www.atelier-dupont.fr"></div>
+        <div class="f"><label class="mono" for="m">Ce que vos clients vous demandent le plus</label><textarea id="m" placeholder="Des devis pour refaire des fauteuils, souvent avec des photos par SMS…"></textarea></div>
+        <button class="btn" type="submit">Recevoir ma maquette <span class="arr">→</span></button>
+        <small>Votre messagerie s’ouvre avec le message prêt à partir.</small>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 DBWeb · Evan Bertic · Sites pour artisans et commerçants</span>
+    <details><summary>Mentions légales</summary><p>Éditeur : Evan Bertic, entrepreneur individuel (DBWeb) — contact : dbweb@ebertic.com. Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Les sites présentés en exemple concernent des commerces fictifs.</p></details>
+  </div>
+</footer>
+
+<script>
+  // Téléphone affiché dès qu'il est renseigné ici.
+  const TELEPHONE = "";
+  if (TELEPHONE) { const t = document.getElementById("tel"); t.hidden = false; t.textContent = TELEPHONE; t.href = "tel:" + TELEPHONE.replace(/\s/g, ""); }
+
+  // Avant / après
+  const ba = document.getElementById("ba"), range = document.getElementById("ba-range");
+  const setPos = v => ba.style.setProperty("--pos", v + "%");
+  range.addEventListener("input", e => { ba.classList.remove("hint"); setPos(e.target.value); });
+  ba.addEventListener("animationend", () => ba.classList.remove("hint"));
+
+  // Apparition au défilement
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll(".rv").forEach(el => io.observe(el));
+
+  // Formulaire : prépare un mail, rien n'est envoyé par le site
+  document.getElementById("form").addEventListener("submit", e => {
+    e.preventDefault();
+    const c = document.getElementById("c"), v = document.getElementById("v");
+    if (!c.value.trim() || !v.value.trim()) { (c.value.trim() ? v : c).focus(); return; }
+    const corps = `Bonjour Evan,\n\nJe voudrais recevoir une maquette pour mon commerce.\n\nCommerce : ${c.value}\nVille : ${v.value}\nSite ou fiche Google : ${document.getElementById("s").value || "—"}\nCe que mes clients demandent le plus : ${document.getElementById("m").value || "—"}\n`;
+    location.href = "mailto:dbweb@ebertic.com?subject=" + encodeURIComponent("Maquette pour " + c.value) + "&body=" + encodeURIComponent(corps);
+  });
+</script>
+</body>
+</html>
