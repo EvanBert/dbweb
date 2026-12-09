@@ -40,17 +40,23 @@
   .langs a{color:var(--faint)}
   .langs a[aria-current]{color:var(--ink);font-weight:600}
 
-  .intro{padding:110px 0 90px;display:grid;grid-template-columns:8fr 4fr;gap:60px;align-items:end}
-  .intro h1{font-size:clamp(30px,3.3vw,46px);line-height:1.14;font-weight:500;letter-spacing:-.022em}
+  .intro{padding:76px 0 110px;display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+  .intro h1{font-size:clamp(30px,3vw,44px);line-height:1.14;font-weight:500;letter-spacing:-.022em}
   .intro h1 .g{color:var(--faint)}
-  .intro p{color:var(--soft);max-width:420px}
+  .intro p{color:var(--soft);max-width:440px;margin-top:26px}
+  .ba-points{list-style:none;counter-reset:pt;display:flex;gap:22px;margin-top:16px;font-size:14px;color:var(--soft)}
+  .ba-points li{counter-increment:pt;display:flex;gap:8px;align-items:baseline}
+  .ba-points li:before{content:counter(pt);flex:0 0 20px;height:20px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-size:12px;color:var(--ink)}
+  .ba-legend .drag{color:var(--ink)}
 
   .works{display:grid;grid-template-columns:1fr 1fr;gap:56px 32px;padding-bottom:16px}
   .work{grid-column:span 2}
   .work.half{grid-column:span 1}
   .work .shot{display:block;background:var(--tint);border-radius:4px;overflow:hidden}
   .work .shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-  .work .shot:hover img{transform:scale(1.015)}
+  .work .shot:hover img{transform:scale(1.025)}
+  .work .cap a:after{content:" →";display:inline-block;transition:transform .25s}
+  .work:hover .cap a:after{transform:translateX(5px)}
   .work .cap{display:grid;grid-template-columns:44px 1fr auto;gap:4px 12px;margin-top:16px;align-items:baseline}
   .work .cap .n{color:var(--faint);font-size:15px}
   .work .cap h2{font-size:19px;font-weight:600}
@@ -69,8 +75,10 @@
   .ba-grid ol li{margin:6px 0}
   @property --pos{syntax:'<percentage>';inherits:true;initial-value:16%}
   .ba{--pos:16%;position:relative;aspect-ratio:1.4;border-radius:4px;overflow:hidden;background:#fff;border:1px solid var(--rule);user-select:none;touch-action:pan-y}
-  .ba.hint{animation:hint 3s cubic-bezier(.65,0,.35,1) .8s 1}
-  @keyframes hint{0%,100%{--pos:16%}50%{--pos:78%}}
+  .ba.hint{animation:hint 3.2s cubic-bezier(.65,0,.35,1) 1}
+  @keyframes hint{0%,100%{--pos:16%}50%{--pos:80%}}
+  .ba.idle .handle:after{animation:nudge 2.6s ease-in-out infinite}
+  @keyframes nudge{0%,70%,100%{transform:translate(-50%,-50%)}80%{transform:translate(-35%,-50%)}90%{transform:translate(-65%,-50%)}}
   .ba>.pane{position:absolute;inset:0}
   .ba .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0);z-index:2}
   .ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;z-index:3;transform:translateX(-1px);pointer-events:none;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
@@ -121,6 +129,9 @@
 
   .prices{border-top:1px solid var(--ink)}
   .row{display:grid;grid-template-columns:4fr 3fr 5fr;gap:40px;padding:26px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+  .row{transition:background .3s,padding .3s}
+  .row:hover{background:var(--tint);padding-left:14px;padding-right:14px}
+  .row.sub h4,.row.sub .amt{color:var(--soft)}
   .row h4{font-size:20px;font-weight:600}
   .row .amt{font-size:28px;font-weight:500;letter-spacing:-.01em}
   .row .amt small{display:block;font-size:15px;color:var(--soft);font-weight:400;letter-spacing:0}
@@ -149,7 +160,26 @@
   footer summary{cursor:pointer}
   footer details p{margin-top:8px}
 
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+  /* animations : le contenu reste visible sans JavaScript (classe .js posée par le script) */
+  @keyframes rise{to{opacity:1;transform:none}}
+  html.js .rise{opacity:0;transform:translateY(20px);animation:rise 1s cubic-bezier(.2,.7,.2,1) forwards}
+  html.js .d2{animation-delay:.12s} html.js .d3{animation-delay:.28s}
+  html.js .up{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  html.js .up.in{opacity:1;transform:none}
+  html.js .prose .up:nth-child(2){transition-delay:.08s} html.js .prose .up:nth-child(3){transition-delay:.16s} html.js .prose .up:nth-child(4){transition-delay:.24s}
+  html.js .qa .up:nth-child(2n){transition-delay:.1s}
+  html.js .work .shot{clip-path:inset(100% 0 0 0);transition:clip-path 1.15s cubic-bezier(.7,0,.2,1)}
+  html.js .work .shot img{transform:scale(1.1);transition:transform 1.7s cubic-bezier(.2,.7,.2,1)}
+  html.js .work.in .shot{clip-path:inset(0 0 0 0)}
+  html.js .work.in .shot img{transform:none}
+  html.js .work.in .shot:hover img{transform:scale(1.025);transition-duration:.6s}
+  html.js .work .cap{opacity:0;transform:translateY(14px);transition:opacity .8s ease .45s,transform .8s cubic-bezier(.2,.7,.2,1) .45s}
+  html.js .work.in .cap{opacity:1;transform:none}
+  html.js .work.half:nth-of-type(odd) .shot{transition-delay:.12s}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}
+    html.js .rise,html.js .up,html.js .work .cap{opacity:1;transform:none}
+    html.js .work .shot{clip-path:none}html.js .work .shot img{transform:none}}
   @media (max-width:860px){
     .wrap{padding:0 20px}
     body{font-size:17px}
@@ -158,7 +188,8 @@
     header nav > a{display:none}
     .langs{border:0;padding:0}
     header .name span{display:none}
-    .intro{grid-template-columns:1fr;gap:26px;padding:56px 0 52px}
+    .intro{grid-template-columns:1fr;gap:34px;padding:40px 0 64px}
+    .ba-points{flex-direction:column;gap:8px}
     .works{grid-template-columns:1fr;gap:44px}
     .work,.work.half{grid-column:span 1}
     .work .cap{grid-template-columns:30px 1fr}
@@ -178,15 +209,46 @@
 <body>
 <div class="wrap">
 
-<header>
+<header class="rise">
   <a class="name" href="../it/">DBWeb <span>— siti per artigiani</span></a>
   <nav aria-label="Menu"><a href="#travaux">Lavori</a><a href="#tarifs">Prezzi</a><a href="#ecrire">Contatti</a><span class="langs"><a href="../" lang="fr" title="Français">FR</a> <a href="../en/" lang="en" title="English">EN</a> <a href="../es/" lang="es" title="Español">ES</a> <a href="../de/" lang="de" title="Deutsch">DE</a> <a href="../it/" lang="it" title="Italiano" aria-current="page">IT</a></span></nav>
 </header>
 
 <main>
 <div class="intro">
-  <h1>Creo siti per artigiani e negozi indipendenti. <span class="g">Siti che portano richieste di preventivo, prenotazioni e ordini.</span></h1>
-  <p>Prima di chiederti qualsiasi cosa, ti mostro la tua futura home page, fatta con i tuoi servizi e le tue foto. <a href="#ecrire">Richiedere la mia</a></p>
+  <div class="intro-tx">
+    <h1 class="rise">Creo siti per artigiani e negozi indipendenti. <span class="g">Siti che portano richieste di preventivo, prenotazioni e ordini.</span></h1>
+    <p class="rise d2">Prima di chiederti qualsiasi cosa, ti mostro la tua futura home page, fatta con i tuoi servizi e le tue foto. <a href="#ecrire">Richiedere la mia</a></p>
+  </div>
+  <div class="intro-ba rise d3">
+      <div class="ba" id="ba">
+        <div class="pane new" aria-hidden="true">
+          <div class="nv"><b>CORDONNERIE FERRAND</b><i>Envoyer une photo</i></div>
+          <div class="bd">
+            <div class="tx">
+              <h5>On répare.<br>Vous repartez.</h5>
+              <p>Ressemelage, cuir, talons, clés, à Rennes depuis 1987. Montrez-nous votre paire en photo : le prix vous arrive avant de passer.</p>
+              <span class="b">Estimer ma réparation</span>
+              <div class="st"><b>★★★★★</b> 4,9 · 312 avis Google</div>
+            </div>
+            <div class="vis"><div class="phone"><b>Votre paire en 3 photos</b><div class="th"><span></span><span></span><span></span></div><div class="f">Talon usé, cuir à nourrir.</div><div class="e">Estimation<strong>28 – 35 €</strong></div><div class="go">Envoyer</div></div></div>
+          </div>
+        </div>
+        <div class="pane before old" aria-hidden="true">
+          <div class="t"><h4>~ CORDONNERIE FERRAND ~</h4><div>Bienvenue sur notre site internet !!!</div></div>
+          <div class="marq">*** NOUVEAU : nous faisons aussi les CLES *** Fermé le lundi ***</div>
+          <table><tr>
+            <td class="side"><b>MENU</b><a>Accueil</a><a>Qui sommes nous ?</a><a>Nos prestations</a><a>Plan d'accès</a><a>Livre d'or</a><a>Contactez nous</a></td>
+            <td>Bonjour et bienvenue a la cordonnerie FERRAND, artisan depuis 1987. Nous réparons tout type de chaussures.<div class="ph">photo_atelier_2.jpg</div>Pour un devis merci de passer a la boutique aux heures d'ouverture.<br><span class="count">Visiteurs : 004521</span></td>
+          </tr></table>
+          <small>Site optimisé pour Internet Explorer 6 · 800×600 · © 2009</small>
+        </div>
+        <div class="handle"></div>
+        <input type="range" min="0" max="100" value="16" id="ba-range" aria-label="Confronta il vecchio sito e il nuovo">
+      </div>
+    <div class="ba-legend"><span>2009</span><span class="drag">← Trascina →</span><span>Oggi</span></div>
+    <ol class="ba-points"><li>Il pulsante del preventivo si vede subito</li><li>Il cliente invia le foto delle scarpe dal telefono</li><li>Le recensioni Google si vedono a colpo d’occhio</li></ol>
+  </div>
 </div>
 
 <div class="works" id="travaux">
@@ -213,84 +275,47 @@
 </div>
 <p class="note">Queste attività sono inventate, ma i siti funzionano davvero (sono in francese). Aprili sul telefono.</p>
 
-<section>
-  <div class="ba-grid">
-    <div>
-      <div class="label">Prima e dopo</div>
-      <h3>Lo stesso calzolaio, quindici anni dopo.</h3>
-      <p>Trascina la barra sull’immagine. Non cambia solo l’aspetto:</p>
-      <ol><li>il pulsante del preventivo si vede subito;</li><li>il cliente invia le foto delle scarpe dal telefono;</li><li>le recensioni Google si vedono a colpo d’occhio.</li></ol>
-    </div>
-    <div>
-      <div class="ba hint" id="ba">
-        <div class="pane new" aria-hidden="true">
-          <div class="nv"><b>CORDONNERIE FERRAND</b><i>Envoyer une photo</i></div>
-          <div class="bd">
-            <div class="tx">
-              <h5>On répare.<br>Vous repartez.</h5>
-              <p>Ressemelage, cuir, talons, clés, à Rennes depuis 1987. Montrez-nous votre paire en photo : le prix vous arrive avant de passer.</p>
-              <span class="b">Estimer ma réparation</span>
-              <div class="st"><b>★★★★★</b> 4,9 · 312 avis Google</div>
-            </div>
-            <div class="vis"><div class="phone"><b>Votre paire en 3 photos</b><div class="th"><span></span><span></span><span></span></div><div class="f">Talon usé, cuir à nourrir.</div><div class="e">Estimation<strong>28 – 35 €</strong></div><div class="go">Envoyer</div></div></div>
-          </div>
-        </div>
-        <div class="pane before old" aria-hidden="true">
-          <div class="t"><h4>~ CORDONNERIE FERRAND ~</h4><div>Bienvenue sur notre site internet !!!</div></div>
-          <div class="marq">*** NOUVEAU : nous faisons aussi les CLES *** Fermé le lundi ***</div>
-          <table><tr>
-            <td class="side"><b>MENU</b><a>Accueil</a><a>Qui sommes nous ?</a><a>Nos prestations</a><a>Plan d'accès</a><a>Livre d'or</a><a>Contactez nous</a></td>
-            <td>Bonjour et bienvenue a la cordonnerie FERRAND, artisan depuis 1987. Nous réparons tout type de chaussures.<div class="ph">photo_atelier_2.jpg</div>Pour un devis merci de passer a la boutique aux heures d'ouverture.<br><span class="count">Visiteurs : 004521</span></td>
-          </tr></table>
-          <small>Site optimisé pour Internet Explorer 6 · 800×600 · © 2009</small>
-        </div>
-        <div class="handle"></div>
-        <input type="range" min="0" max="100" value="16" id="ba-range" aria-label="Confronta il vecchio sito e il nuovo">
-      </div>
-      <div class="ba-legend"><span>2009</span><span>Calzolaio immaginario</span><span>Oggi</span></div>
-    </div>
-  </div>
-</section>
 
 <section>
   <div class="two">
-    <div><div class="label">Come funziona</div><h3>Lo vedi prima di decidere.</h3></div>
+    <div class="up"><div class="label">Come funziona</div><h3>Lo vedi prima di decidere.</h3></div>
     <div class="prose">
-      <p><b>Guardo il tuo sito e la tua scheda Google.</b> Cosa porta i clienti e cosa li fa andare via: un modulo che non accetta foto, orari introvabili, un sito illeggibile sul telefono.</p>
-      <p><b>Ti mando un’anteprima</b> della tua home page, su computer e telefono, con i tuoi servizi reali. Entro 48 ore, senza impegno.</p>
-      <p><b>Ci sentiamo venti minuti.</b> Riprendo i tuoi testi e le tue foto; non devi scrivere niente.</p>
-      <p><b>Il sito è online in due settimane,</b> prima su un indirizzo di prova. Passa al tuo quando ti piace, ed è solo allora che paghi.</p>
+      <p class="up"><b>Guardo il tuo sito e la tua scheda Google.</b> Cosa porta i clienti e cosa li fa andare via: un modulo che non accetta foto, orari introvabili, un sito illeggibile sul telefono.</p>
+      <p class="up"><b>Ti mando un’anteprima</b> della tua home page, su computer e telefono, con i tuoi servizi reali. Entro 48 ore, senza impegno.</p>
+      <p class="up"><b>Ci sentiamo venti minuti.</b> Riprendo i tuoi testi e le tue foto; non devi scrivere niente.</p>
+      <p class="up"><b>Il sito è online in due settimane,</b> prima su un indirizzo di prova. Passa al tuo quando ti piace, ed è solo allora che paghi.</p>
     </div>
   </div>
 </section>
 
 <section id="tarifs">
-  <div class="label">Prezzi</div>
+  <div class="label up">Prezzi</div>
   <div class="prices">
-    <div class="row"><h4>Il sito, pagato una volta</h4><div class="amt">490 €<small>alla pubblicazione, poi 49 € al mese</small></div><p>L’abbonamento è senza vincoli dopo il primo anno.</p></div>
-    <div class="row"><h4>Senza anticipare nulla</h4><div class="amt">89 € al mese<small>per 12 mesi, poi 49 € al mese</small></div><p>Il primo mese si paga solo quando il sito è online. Comodo per non toccare la liquidità.</p></div>
+    <div class="row up"><h4>Sito di una pagina</h4><div class="amt">490 €<small>una tantum, alla pubblicazione</small></div><p>Una pagina curata con l’essenziale: i tuoi servizi, le foto, le recensioni, gli orari e un pulsante per contattarti o chiedere un preventivo.</p></div>
+    <div class="row up"><h4>Sito su misura</h4><div class="amt">1.000 €<small>una tantum, alla pubblicazione</small></div><p>Fino a cinque pagine e una funzione pensata per il tuo mestiere: preventivi con foto, prenotazione sulla pianta, configuratore, menù filtrabile… come negli esempi qui sopra.</p></div>
+    <div class="row up sub"><h4>Poi, l’abbonamento</h4><div class="amt">49 € al mese<small>per entrambe le formule</small></div><p>Hosting, dominio, backup, scheda Google aggiornata e modifiche con una semplice email. Senza vincoli dopo il primo anno.</p></div>
   </div>
-  <p class="incl">In entrambi i casi: <b>un sito su misura fino a cinque pagine</b>, richiesta di preventivo con foto, prenotazione o ordine secondo il tuo mestiere, aggiornamento della scheda Google, hosting, dominio, backup e <b>modifiche con una semplice email</b> (orari, foto, prezzi, testi). Se il sito non ti convince dopo due giri di modifiche, non paghi nulla e il tuo sito attuale resta online.</p>
+  <p class="incl up">Paghi solo quando hai approvato il sito. Se non ti convince dopo due giri di modifiche, non devi nulla e il tuo sito attuale resta online.</p>
 </section>
 
 <section>
-  <div class="label">Domande</div>
+  <div class="label up">Domande</div>
   <div class="qa">
-    <div><h4>Perché un abbonamento?</h4><p>Un sito deve restare online, sicuro e aggiornato. Mi scrivi «chiuso il 24» ed è corretto in giornata, senza che tu debba accedere a niente.</p></div>
-    <div><h4>Il sito è mio?</h4><p>Sì. Il dominio è intestato a te, i tuoi testi e le tue foto restano tuoi. Se smetti, ti consegno i file.</p></div>
-    <div><h4>Ho già un sito.</h4><p>Teniamo quello che funziona: testi, foto, indirizzo. Il vecchio sito resta online finché il nuovo non ti piace.</p></div>
-    <div><h4>Non sono pratico di informatica.</h4><p>Succede alla maggior parte degli artigiani con cui lavoro. Una telefonata, qualche foto via email, e al resto penso io.</p></div>
+    <div class="up"><h4>Perché un abbonamento?</h4><p>Un sito deve restare online, sicuro e aggiornato. Mi scrivi «chiuso il 24» ed è corretto in giornata, senza che tu debba accedere a niente.</p></div>
+    <div class="up"><h4>Il sito è mio?</h4><p>Sì. Il dominio è intestato a te, i tuoi testi e le tue foto restano tuoi. Se smetti, ti consegno i file.</p></div>
+    <div class="up"><h4>Ho già un sito.</h4><p>Teniamo quello che funziona: testi, foto, indirizzo. Il vecchio sito resta online finché il nuovo non ti piace.</p></div>
+    <div class="up"><h4>Non sono pratico di informatica.</h4><p>Succede alla maggior parte degli artigiani con cui lavoro. Una telefonata, qualche foto via email, e al resto penso io.</p></div>
   </div>
 </section>
 
 <div class="contact" id="ecrire">
-  <div>
+  <div class="up">
     <div class="label">Contatti</div>
     <h3>Dimmi il nome della tua attività e ti mando la tua anteprima.</h3>
     <a class="mail" href="mailto:dbweb@ebertic.com">dbweb@ebertic.com</a>
     <p>Ovunque tu sia, via email e telefono. <a id="tel" href="#" hidden></a></p>
   </div>
-  <form id="form" novalidate>
+  <form id="form" class="up" novalidate>
     <div class="fields">
       <div><label for="c">La tua attività</label><input id="c" required autocomplete="organization"></div>
       <div><label for="v">Città</label><input id="v" required autocomplete="address-level2"></div>
@@ -310,12 +335,20 @@
 </div>
 
 <script>
+  document.documentElement.classList.add("js");
   const TELEPHONE = "";
   if (TELEPHONE) { const t = document.getElementById("tel"); t.hidden = false; t.textContent = TELEPHONE; t.href = "tel:" + TELEPHONE.replace(/\s/g, ""); }
 
   const ba = document.getElementById("ba");
-  document.getElementById("ba-range").addEventListener("input", e => { ba.classList.remove("hint"); ba.style.setProperty("--pos", e.target.value + "%"); });
-  ba.addEventListener("animationend", () => ba.classList.remove("hint"));
+  const calme = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let touche = false;
+  document.getElementById("ba-range").addEventListener("input", e => { touche = true; ba.classList.remove("hint", "idle"); ba.style.setProperty("--pos", e.target.value + "%"); });
+  ba.addEventListener("animationend", e => { if (e.animationName === "hint") { ba.classList.remove("hint"); if (!touche) ba.classList.add("idle"); } });
+  if (!calme) setTimeout(() => { if (!touche) ba.classList.add("hint"); }, 1300);
+
+  // apparition au défilement
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: .08 });
+  document.querySelectorAll(".up, .work").forEach(el => io.observe(el));
 
   const M = {"hello": "Buongiorno,", "intro": "Vorrei ricevere un’anteprima per la mia attività.", "shop": "Attività", "city": "Città", "site": "Sito o scheda Google", "need": "Cosa chiedono di più i miei clienti", "subject": "Anteprima per"};
   document.getElementById("form").addEventListener("submit", e => {
